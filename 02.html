@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدرس الثاني: تحقيق الخبر والإنشاء في البسملة والحمدلة ومعاني اللام و«أل» في الحمد | شرح أم البراهين</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-paper: #FAF7F0; --bg-card: #FFFFFF; --bg-soft: #FCFBF7;
+            --bg-callout-navy: #F2F5FA; --bg-callout-gold: #F8F3E6; --bg-callout-sheikh: #EFF6F5;
+            --navy-deep: #1B365D; --navy-medium: #2C4C7E;
+            --gold-muted: #B89342; --gold-light: #DFC994;
+            --teal-sheikh: #1F5E5B; --border-sheikh: #BBD8D5;
+            --green-quran: #184A35; --bg-quran: #F2F7F4; --border-quran: #D5E6DC;
+            --brown-ex: #7D4E1D; --bg-ex: #FDF8EE; --border-ex: #EDE0C4;
+            --red-bad: #8E2828; --bg-bad: #FDF3F3; --border-bad: #ECCACA;
+            --bg-matn: #F8F5EC; --bg-sharh: #F5F7FB; --border-sharh: #CFDCEB;
+            --text-main: #2A2A2A; --text-muted: #5A5A5A;
+            --border-subtle: #E2D9C5; --bg-footer: #F4EFE4;
+            --shadow-soft: 0 4px 20px rgba(27, 54, 93, 0.06);
+            --font-size-base: 19px;
+        }
+        [data-theme="dark"] {
+            --bg-paper: #12151C; --bg-card: #1A1F29; --bg-soft: #212734;
+            --bg-callout-navy: #1E2838; --bg-callout-gold: #2A251B; --bg-callout-sheikh: #192A2A;
+            --navy-deep: #90B4E8; --navy-medium: #7EA5DC;
+            --gold-muted: #D4AE5C; --gold-light: #6E592C;
+            --teal-sheikh: #66C2BD; --border-sheikh: #2C4A49;
+            --green-quran: #7BD9AC; --bg-quran: #172B23; --border-quran: #284C3D;
+            --brown-ex: #F0BC7B; --bg-ex: #2B241A; --border-ex: #4E402B;
+            --red-bad: #F28B8B; --bg-bad: #2E1D1E; --border-bad: #573133;
+            --bg-matn: #242119; --bg-sharh: #1D2532; --border-sharh: #2E3D54;
+            --text-main: #E5E2DA; --text-muted: #A4A9B4;
+            --border-subtle: #2F3746; --bg-footer: #151922;
+            --shadow-soft: 0 6px 24px rgba(0, 0, 0, 0.45);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        body {
+            background-color: var(--bg-paper); color: var(--text-main);
+            font-family: 'Noto Naskh Arabic', 'Traditional Arabic', 'Geeza Pro', 'Arial', serif;
+            font-size: var(--font-size-base); line-height: 1.94; padding: 2rem 1rem;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+        .progress-container { position: fixed; top: 0; left: 0; width: 100%; height: 4px; background: transparent; z-index: 1000; }
+        .progress-bar { height: 100%; width: 0%; background: linear-gradient(to left, var(--gold-muted), #E5C77B); transition: width 0.1s ease-out; }
+        .container { max-width: 940px; margin: 0 auto; background-color: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 12px; box-shadow: var(--shadow-soft); overflow: hidden; }
+        header.lesson-header { background: linear-gradient(135deg, #1B365D 0%, #10213A 100%); color: #FFFFFF; padding: 2.5rem 2.5rem 2rem; text-align: center; border-bottom: 4px solid var(--gold-muted); }
+        .series-badge { display: inline-block; background-color: rgba(184, 147, 66, 0.2); border: 1px solid var(--gold-muted); color: #DFC994; padding: 0.25rem 1rem; border-radius: 20px; font-size: 0.9rem; margin-bottom: 1rem; font-family: 'Amiri', 'Traditional Arabic', serif; }
+        header.lesson-header h1 { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 2.1rem; font-weight: 700; line-height: 1.45; margin-bottom: 0.75rem; color: #FFFFFF; }
+        .lesson-meta { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; font-size: 0.96rem; color: #E0E6ED; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(255, 255, 255, 0.15); }
+        .lesson-meta span strong { color: #DFC994; font-weight: 600; }
+        .toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 0.75rem 2.5rem; background-color: var(--bg-soft); border-bottom: 1px solid var(--border-subtle); position: sticky; top: 0; z-index: 50; }
+        .toolbar-group { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+        .btn { background-color: var(--bg-card); color: var(--navy-deep); border: 1px solid var(--border-subtle); padding: 0.32rem 0.85rem; border-radius: 6px; font-family: inherit; font-size: 0.86rem; cursor: pointer; transition: all 0.2s ease; display: inline-flex; align-items: center; gap: 0.35rem; }
+        .btn:hover, .btn.active { background-color: #1B365D; color: #FFFFFF; border-color: #1B365D; }
+        [data-theme="dark"] .btn:hover, [data-theme="dark"] .btn.active { background-color: var(--gold-muted); color: #12151C; border-color: var(--gold-muted); }
+        main { padding: 2.6rem 2.8rem; }
+        nav.toc { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-right: 4px solid var(--navy-deep); border-radius: 8px; padding: 1.45rem 1.95rem; margin-bottom: 2.5rem; }
+        nav.toc h2 { font-family: 'Amiri', 'Traditional Arabic', serif; color: var(--navy-deep); font-size: 1.45rem; margin-bottom: 0.85rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.45rem; }
+        nav.toc ul { list-style: none; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 0.5rem 1.5rem; }
+        nav.toc li { font-size: 0.96rem; }
+        nav.toc a { color: var(--navy-medium); text-decoration: none; transition: color 0.2s ease; }
+        nav.toc a:hover { color: var(--gold-muted); text-decoration: underline; }
+        section { margin-bottom: 2.8rem; scroll-margin-top: 68px; }
+        h2.section-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.65rem; color: var(--navy-deep); border-bottom: 2px solid var(--gold-light); padding-bottom: 0.45rem; margin-bottom: 1.3rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; }
+        h3.subsection-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.34rem; color: var(--navy-medium); margin: 2rem 0 0.85rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
+        .time-badge { font-family: 'Noto Naskh Arabic', sans-serif; font-size: 0.75rem; font-weight: 600; color: var(--text-muted); background-color: var(--bg-soft); border: 1px solid var(--border-subtle); padding: 0.06rem 0.52rem; border-radius: 12px; direction: ltr; display: inline-block; }
+        p { margin-bottom: 1.1rem; text-align: justify; }
+        ul.content-list, ol.content-list { margin: 0.65rem 1.85rem 1.25rem 0; }
+        ul.content-list li, ol.content-list li { margin-bottom: 0.65rem; text-align: justify; }
+        ul.content-list ul, ol.content-list ul { margin: 0.5rem 1.5rem 0.5rem 0; }
+        .quran { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.18em; color: var(--green-quran); font-weight: 700; background-color: var(--bg-quran); padding: 0.04rem 0.42rem; border-radius: 4px; border: 1px solid var(--border-quran); }
+        .quran-ref { font-size: 0.85em; color: var(--text-muted); font-weight: 500; }
+        .verse { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.12em; color: var(--navy-deep); font-weight: 700; }
+        .term { color: var(--navy-deep); font-weight: 700; }
+        .example { color: var(--brown-ex); font-weight: 600; background-color: var(--bg-ex); padding: 0.03rem 0.36rem; border-radius: 4px; border: 1px solid var(--border-ex); }
+        .example-bad { color: var(--red-bad); font-weight: 600; background-color: var(--bg-bad); padding: 0.03rem 0.36rem; border-radius: 4px; border: 1px solid var(--border-bad); }
+        blockquote.quote-matn, blockquote.quote-sharh { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.16em; font-weight: 700; padding: 0.9rem 1.3rem; margin: 1.05rem 0 1.3rem; border-radius: 6px; }
+        blockquote.quote-matn { color: var(--navy-deep); background-color: var(--bg-matn); border: 1px solid var(--gold-light); border-right: 4px solid var(--gold-muted); }
+        blockquote.quote-sharh { color: var(--navy-deep); background-color: var(--bg-sharh); border: 1px solid var(--border-sharh); border-right: 4px solid var(--navy-deep); }
+        .quote-label { display: inline-block; font-size: 0.78em; font-family: 'Noto Naskh Arabic', sans-serif; padding: 0.05rem 0.55rem; border-radius: 4px; margin-left: 0.5rem; vertical-align: middle; }
+        blockquote.quote-matn .quote-label { background-color: var(--gold-muted); color: #FFFFFF; }
+        blockquote.quote-sharh .quote-label { background-color: #1B365D; color: #FFFFFF; }
+        .callout { border-radius: 8px; padding: 1.15rem 1.45rem; margin: 1.45rem 0; }
+        .callout p:last-child, .callout ul:last-child { margin-bottom: 0; }
+        .callout-navy { background-color: var(--bg-callout-navy); border: 1px solid var(--border-sharh); border-right: 4px solid var(--navy-deep); }
+        .callout-gold { background-color: var(--bg-callout-gold); border: 1px solid var(--gold-light); border-right: 4px solid var(--gold-muted); }
+        .callout-sheikh { background-color: var(--bg-callout-sheikh); border: 1px solid var(--border-sheikh); border-right: 4px solid var(--teal-sheikh); }
+        .callout-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.2rem; font-weight: 700; margin-bottom: 0.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; }
+        .callout-navy .callout-title { color: var(--navy-deep); }
+        .callout-gold .callout-title { color: var(--brown-ex); }
+        .callout-sheikh .callout-title { color: var(--teal-sheikh); }
+        .logic-proof { margin: 1.35rem 0 1.65rem; background-color: var(--bg-card); border: 1px solid var(--border-subtle); border-right: 4px solid var(--navy-deep); border-radius: 8px; overflow: hidden; }
+        .logic-proof-head { background-color: var(--bg-soft); padding: 0.72rem 1.25rem; font-family: 'Amiri', 'Traditional Arabic', serif; font-weight: 700; font-size: 1.15rem; color: var(--navy-deep); border-bottom: 1px solid var(--border-subtle); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; }
+        .proof-type { font-family: 'Noto Naskh Arabic', sans-serif; font-size: 0.78rem; font-weight: 600; color: var(--text-muted); }
+        .proof-line { display: grid; grid-template-columns: 165px 1fr; gap: 0.85rem; padding: 0.68rem 1.25rem; border-bottom: 1px dashed var(--border-subtle); align-items: baseline; }
+        .proof-line:last-of-type { border-bottom: none; }
+        .proof-tag { font-family: 'Amiri', 'Traditional Arabic', serif; font-weight: 700; font-size: 1.02rem; color: var(--navy-medium); }
+        .proof-line.line-invalid .proof-tag { color: var(--red-bad); }
+        .proof-line.line-valid .proof-tag { color: var(--green-quran); }
+        .proof-val { font-size: 0.96rem; line-height: 1.8; }
+        .proof-conclusion { background-color: var(--bg-soft); border-top: 1px solid var(--border-subtle); padding: 0.8rem 1.25rem; font-size: 0.94rem; }
+        .logic-tree { margin: 1.4rem 0 1.7rem; padding: 1.25rem; background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-radius: 8px; }
+        .tree-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-weight: 700; font-size: 1.14rem; color: var(--navy-deep); margin-bottom: 1rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.45rem; }
+        .tree-root-wrap { text-align: center; }
+        .tree-root { display: inline-block; background-color: #1B365D; color: #FFFFFF; padding: 0.42rem 1.4rem; border-radius: 6px; font-family: 'Amiri', 'Traditional Arabic', serif; font-weight: 700; font-size: 1.1rem; }
+        [data-theme="dark"] .tree-root { background-color: var(--gold-muted); color: #12151C; }
+        .tree-stem-wrap { text-align: center; }
+        .tree-stem { width: 2px; height: 13px; background-color: var(--gold-muted); margin: 0 auto; }
+        .tree-aspect { display: inline-block; font-size: 0.82rem; font-weight: 600; color: var(--navy-deep); background-color: var(--bg-card); border: 1px solid var(--border-subtle); padding: 0.08rem 0.8rem; border-radius: 12px; }
+        .tree-branches { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 0.9rem; border-top: 2px solid var(--gold-muted); padding-top: 0.95rem; }
+        .tree-node { background-color: var(--bg-card); border: 1px solid var(--border-subtle); border-top: 3px solid var(--navy-deep); border-radius: 6px; padding: 0.9rem 1rem; }
+        .tree-node.node-gold { border-top-color: var(--gold-muted); }
+        .tree-node-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-weight: 700; font-size: 1.09rem; color: var(--navy-deep); display: block; margin-bottom: 0.3rem; }
+        .tree-node-desc { font-size: 0.91rem; line-height: 1.74; color: var(--text-main); }
+        .tree-subgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr)); gap: 0.6rem; margin-top: 0.75rem; padding-top: 0.7rem; border-top: 1px solid var(--border-subtle); }
+        .tree-leaf { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-right: 3px solid var(--navy-deep); border-radius: 5px; padding: 0.6rem 0.75rem; font-size: 0.88rem; line-height: 1.65; }
+        .tree-leaf.leaf-valid { border-right-color: var(--green-quran); }
+        .tree-leaf.leaf-invalid { border-right-color: var(--red-bad); }
+        .tree-leaf.leaf-gold { border-right-color: var(--gold-muted); }
+        .tree-leaf-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-weight: 700; font-size: 0.99rem; display: block; margin-bottom: 0.18rem; color: var(--navy-deep); }
+        .tree-leaf.leaf-valid .tree-leaf-title { color: var(--green-quran); }
+        .tree-leaf.leaf-invalid .tree-leaf-title { color: var(--red-bad); }
+        .dialectic-flow { margin: 1.35rem 0 1.65rem; border: 1px solid var(--border-subtle); border-radius: 8px; background-color: var(--bg-card); overflow: hidden; }
+        .dialectic-title { background-color: var(--bg-soft); border-bottom: 1px solid var(--border-subtle); padding: 0.75rem 1.25rem; font-family: 'Amiri', 'Traditional Arabic', serif; font-weight: 700; font-size: 1.15rem; color: var(--navy-deep); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; }
+        .dialectic-item { padding: 0.88rem 1.25rem; border-bottom: 1px solid var(--border-subtle); display: grid; grid-template-columns: 170px 1fr; gap: 0.9rem; align-items: baseline; }
+        .dialectic-item:last-child { border-bottom: none; }
+        .dialectic-role { font-family: 'Amiri', 'Traditional Arabic', serif; font-weight: 700; font-size: 1.03rem; padding-right: 0.65rem; border-right: 3px solid var(--navy-deep); color: var(--navy-deep); }
+        .dialectic-item.role-obj .dialectic-role { border-right-color: var(--red-bad); color: var(--red-bad); }
+        .dialectic-item.role-ans .dialectic-role { border-right-color: var(--gold-muted); color: var(--brown-ex); }
+        .dialectic-item.role-sup .dialectic-role { border-right-color: var(--green-quran); color: var(--green-quran); }
+        .dialectic-body { font-size: 0.96rem; line-height: 1.82; }
+        .qa-box { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-right: 4px solid var(--navy-medium); border-radius: 8px; padding: 1.15rem 1.45rem; margin: 1.4rem 0; }
+        .qa-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.18rem; font-weight: 700; color: var(--navy-deep); margin-bottom: 0.65rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; }
+        .qa-question { background-color: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 6px; padding: 0.7rem 1rem; margin-bottom: 0.8rem; font-size: 0.96rem; }
+        .qa-question strong { color: var(--navy-medium); }
+        .qa-answer { font-size: 0.98rem; }
+        .qa-answer p:last-child { margin-bottom: 0; }
+        .summary-block { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 1.35rem 1.65rem; margin: 1.1rem 0 1.5rem; }
+        .summary-axis { margin-bottom: 1.35rem; padding-bottom: 1.15rem; border-bottom: 1px dashed var(--border-subtle); }
+        .summary-axis:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+        .summary-axis-title { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.2rem; font-weight: 700; color: var(--navy-deep); margin-bottom: 0.55rem; display: block; }
+        .summary-axis ul { margin: 0.3rem 1.5rem 0 0; }
+        .summary-axis li { margin-bottom: 0.45rem; font-size: 0.96rem; line-height: 1.82; text-align: justify; }
+        details.quiz-item { background-color: var(--bg-soft); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 0.85rem 1.25rem; margin-bottom: 0.85rem; }
+        details.quiz-item summary { cursor: pointer; font-weight: 700; color: var(--navy-deep); list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+        details.quiz-item summary::after { content: "عرض الإجابة ▾"; font-size: 0.82rem; color: var(--gold-muted); font-weight: 600; white-space: nowrap; }
+        details.quiz-item[open] summary::after { content: "إخفاء الإجابة ▴"; }
+        .quiz-answer { margin-top: 0.8rem; padding-top: 0.8rem; border-top: 1px dashed var(--border-subtle); font-size: 0.95rem; }
+        .closing-box { background: linear-gradient(to bottom, var(--bg-soft), var(--bg-callout-gold)); border: 1px solid var(--gold-muted); border-radius: 8px; padding: 1.75rem 2rem; text-align: center; margin-top: 1.5rem; font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.22rem; color: var(--navy-deep); }
+        .closing-box p { text-align: center; margin-bottom: 0.6rem; }
+        .closing-box p:last-child { margin-bottom: 0; }
+        .lesson-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem; margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border-subtle); }
+        .lesson-nav a { text-decoration: none; color: var(--navy-deep); background-color: var(--bg-soft); border: 1px solid var(--border-subtle); padding: 0.5rem 1.1rem; border-radius: 6px; font-size: 0.92rem; font-weight: 600; transition: all 0.2s ease; }
+        .lesson-nav a:hover { border-color: var(--gold-muted); background-color: var(--bg-ex); }
+        footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.25rem 2.5rem; font-size: 0.88rem; color: var(--text-muted); background-color: var(--bg-footer); border-top: 1px solid var(--border-subtle); }
+        @media (max-width: 768px) {
+            body { padding: 0.75rem 0.5rem; }
+            header.lesson-header { padding: 1.75rem 1.25rem; }
+            header.lesson-header h1 { font-size: 1.6rem; }
+            .toolbar { padding: 0.65rem 1.25rem; position: static; }
+            main { padding: 1.5rem 1.25rem; }
+            nav.toc { padding: 1.25rem; }
+            .proof-line, .dialectic-item { grid-template-columns: 1fr; gap: 0.3rem; }
+            footer { padding: 1rem 1.25rem; justify-content: center; text-align: center; }
+        }
+        @media print {
+            body, [data-theme="dark"] { background-color: #FFFFFF !important; color: #000000 !important; padding: 0; font-size: 12pt; line-height: 1.6; }
+            .container { box-shadow: none; border: none; max-width: 100%; }
+            .toolbar, .progress-container, .no-print, .lesson-nav { display: none !important; }
+            header.lesson-header { background: #FFFFFF !important; color: #000000 !important; border-bottom: 2px solid #000000; padding: 1rem 0; }
+            header.lesson-header h1, .lesson-meta, .lesson-meta span strong, .series-badge { color: #000000 !important; border-color: #000000 !important; }
+            html[data-theme="dark"] { color-scheme: light; }
+            html[data-theme="dark"] body { --bg-paper: #fff; --bg-card: #fff; --bg-soft: #fafafa; --bg-callout-navy: #f2f4f8; --bg-callout-gold: #faf6eb; --bg-callout-sheikh: #eef6f5; --navy-deep: #1B365D; --navy-medium: #2C4C7E; --gold-muted: #92702a; --gold-light: #DFC994; --teal-sheikh: #1F5E5B; --border-sheikh: #BBD8D5; --green-quran: #184A35; --bg-quran: #F2F7F4; --border-quran: #D5E6DC; --brown-ex: #7D4E1D; --bg-ex: #FDF8EE; --border-ex: #EDE0C4; --red-bad: #8E2828; --bg-bad: #FDF3F3; --border-bad: #ECCACA; --bg-matn: #F8F5EC; --bg-sharh: #F4F7FB; --border-sharh: #CFDCEB; --text-main: #222; --text-muted: #555; --border-subtle: #ddd; --bg-footer: #f5f5f5; }
+            details.quiz-item summary::after { display: none; }
+            .callout, blockquote, .closing-box, .qa-box, .logic-tree, .logic-proof, .dialectic-flow, .summary-axis { break-inside: avoid; }
+            a { text-decoration: none; color: #000000; }
+        }
+    </style>
+</head>
+<body>
+<div class="progress-container no-print"><div class="progress-bar" id="progressBar"></div></div>
+<div class="container" id="top">
+    <header class="lesson-header">
+        <div class="series-badge">دروس شرح كتاب «أم البراهين» • علم العقيدة والكلام</div>
+        <h1>الدرس الثاني: تحقيق الخبر والإنشاء في البسملة والحمدلة ومعاني اللام و«أل» في الحمد</h1>
+        <div class="lesson-meta">
+            <span><strong>الكتاب:</strong> شرح الإمام السنوسي على الصغرى (بحاشية الدسوقي)</span>
+            <span><strong>الموضوع:</strong> الخبر والإنشاء في البسملة والحمدلة، ومعاني اللام و«أل» والمضمون والمفهوم</span>
+        </div>
+    </header>
+    <div class="toolbar no-print">
+        <div class="toolbar-group">
+            <button type="button" class="btn" id="btnTheme" onclick="toggleTheme()">الوضع الليلي ☾</button>
+        </div>
+        <div class="toolbar-group">
+            <button type="button" class="btn" onclick="changeFontSize(-1)" title="تصغير الخط">A-</button>
+            <button type="button" class="btn" onclick="changeFontSize(1)" title="تكبير الخط">A+</button>
+            <button type="button" class="btn" onclick="window.print()">طباعة / PDF</button>
+        </div>
+    </div>
+    <main>
+        <nav class="toc" aria-label="فهرس المحتويات">
+            <h2>فهرس مباحث الدرس</h2>
+            <ul>
+                <li><a href="#sec-1">أولاً: التمهيد لمسألة الخبر والإنشاء في البسملة والحمدلة والصلاة</a></li>
+                <li><a href="#sec-2">ثانياً: تحقيق الإمام الدسوقي لمحل الخبرية والإنشائية في البسملة</a></li>
+                <li><a href="#sec-3">ثالثاً: معاني لام الجر و«أل» وتقدير الخبر في جملة الحمدلة</a></li>
+                <li><a href="#sec-4">رابعاً: تحقيق الخبر والإنشاء في الحمدلة والفرق بين المضمون والمفهوم</a></li>
+                <li><a href="#sec-5">خامساً: الأسئلة العلمية واستفسارات الطلبة</a></li>
+                <li><a href="#sec-summary">سادساً: الملخص العلمي المركز</a></li>
+                <li><a href="#sec-quiz">سابعاً: اختبر فهمك</a></li>
+            </ul>
+        </nav>
+
+        <section id="sec-1">
+            <h2 class="section-title">
+                <span>أولاً: التمهيد لمسألة الخبر والإنشاء في البسملة والحمدلة والصلاة</span>
+                <span class="time-badge">00:00:00</span>
+            </h2>
+
+            <p>[غير واضح: 00:00:00] على سيدنا محمد خاتم النبيين، وعلى آله وصحبه أجمعين. اللهم انفعنا بما علمتنا، وعلمنا ما ينفعنا يا كريم.</p>
+
+            <p>في الدرس الماضي مررنا على بعض المسائل التي أثارها الإمام الدسوقي في حاشيته، وبقيت معنا مسألة من الدرس الماضي. هذه المسألة هي ما يُبحث تحت عنوان: <span class="term">البسملة جملة خبرية أم إنشائية؟</span> وكذلك: <span class="term">الحمدلة جملة خبرية أم إنشائية؟</span> وكذلك: <span class="term">جملة الصلاة خبرية أم إنشائية؟</span> وجملة الصلاة من الواضح أنه لا خلاف فيها كما سيأتي.</p>
+
+            <h3 class="subsection-title">
+                <span>١. منشأ التعارض الظاهري في جملة البسملة بين الخبر والإنشاء</span>
+                <span class="time-badge">00:00:44</span>
+            </h3>
+
+            <p>في جملة البسملة، بناءً على ما ورد من النصوص وبناءً على ما نفهم من المقصود من البسملة من طلب التبرك أو طلب الاستعانة بالله سبحانه وتعالى، واضح وجلي في مفهوم البسملة وجود معنى الطلب، ووجود مفهوم يمكن أن نسميه دعاءً، كما في ألفاظ الدعاء أو جمل الدعاء بصورة عامة.</p>
+
+            <p>ولكن مفهوم جملة البسملة مفهوم خبري؛ لأننا — كما سبقت الإشارة إليه بحسب الإعراب وذكر متعلق البسملة الذي يفسر ويوضح البسملة — يؤول مفهوم البسملة ومعناها إلى قولنا: <span class="example">أؤلف أو أبتدئ بسم الله الرحمن الرحيم</span>، أو: <span class="example">ابتدائي وتأليفي بسم الله الرحمن الرحيم</span>. هذه الجملة بهذا المعنى واضح فيها أنها إخبار؛ أي أني أخبر بأن ابتدائي كان بالاستعانة ببسم الله الرحمن الرحيم.</p>
+
+            <h3 class="subsection-title">
+                <span>٢. الفرق الجوهري بين النسبة الخبرية والنسبة الإنشائية وسبب الخلاف</span>
+                <span class="time-badge">00:02:17</span>
+            </h3>
+
+            <p>الجملة الخبرية دائماً تكون حاكية عن نسبة، وهنا بهذا المفهوم الذي سلف هناك نسبة وقعت الحكاية عنها بجملة البسملة؛ أي أني في الواقع ابتدأت هذا العمل أو هذا الفعل ببسم الله الرحمن الرحيم، أو بذكر التلفظ ببسم الله الرحمن الرحيم. هذا المعنى من هذه الجهة واضح أنه إخبار؛ أي هناك واقعة أو نسبة حكمية واقعة حكيت عنها بقولي مثلاً: <span class="example">أؤلف بسم الله الرحمن الرحيم</span>، أو <span class="example">أكتب بسم الله الرحمن الرحيم</span>، ونحو ذلك. فمن هذه الجهة يقال: البسملة خبرية اللفظ، أو البسملة جملة خبرية؛ أي إسناد وقع ثم هذا الإسناد له متعلقات؛ فلنقل إن الإسناد الذي وقع هنا هو الإخبار عن التأليف، ثم هذا التأليف له متعلق فهمناه من قولنا: «بسم الله الرحمن الرحيم»، متبركاً ببسم الله الرحمن الرحيم أو مستعيناً ببسم الله الرحمن الرحيم.</p>
+
+            <p>لكن هذا المعنى يعارضه ما نفهمه من معنى الطلب، من معنى طلب التبرك، من معنى يمكن أن نعبر عنه بأن الذي أتى بالبسملة يدعو الله سبحانه وتعالى بأن يبارك له هذا العمل، توسلاً أو بمصاحبة اسمه سبحانه وتعالى. وهذا المعنى الذي هو طلب يوجب أن نقول إن في البسملة إنشاءً؛ لأن <span class="term">النسبة الخبرية</span> هي النسبة التي تحصل في الواقع ثم تقع الحكاية عنها، وأما النسبة التي لا تحصل في الواقع بل يأتي اللفظ منشئاً لها فهي <span class="term">النسبة الإنشائية</span>. وبالتالي الخبر يكون حكاية عن نسبة، والإنشاء يكون إنشاءً وتأسيساً لنسبة، إيقاعاً للنسبة؛ فالجملة الإنشائية هي التي توقع وتنشئ النسبة. هذا هو مدخل لما سيذكره الشيخ في هذا البحث.</p>
+
+            <p>هنا بعض الأئمة جاء وقال: جملة البسملة خبرية، ملاحظاً الجزء الأول من البسملة، باعتبار أن الجزء الأول من البسملة وفق التقدير السابق — وهو ذكر المتعلق: <span class="example">أؤلف بسم الله الرحمن الرحيم</span> — صريح في الإخبار. ثم هذا التقدير واجب، بمعنى أن الفعل المحذوف هذا في حكم الموجود، وبالتالي نحن راعيناه، فقلنا بناءً على هذا إن البسملة فيها إخبار بأن التأليف طُلب له كذا وكذا.</p>
+
+            <p>لكن إذا اعتُرض على هذا بأن الاستعانة طلب، وبأن المصاحبة مع التبرك تتضمن أو تشير إلى الطلب، فإذاً هذا مفهوم إنشائي. هذا النظر إلى أمرين مختلفين، وجهتين مختلفتين في البسملة، هو الذي أنشأ هذا الخلاف الموجود في البسملة: هل هي جملة خبرية أم هي جملة إنشائية؟ فبحسب ظاهر اللفظ هي جملة خبرية، وبحسب المتعلق — وأن هذا المتعلق بحسب مفهوم حرف الجر هنا الاستعانة أو المصاحبة ونحو ذلك بحسب المعنى الذي نقصده لأجل البسملة — هناك معنى إنشائي.</p>
+        </section>
+
+        <section id="sec-2">
+            <h2 class="section-title">
+                <span>ثانياً: تحقيق الإمام الدسوقي لمحل الخبرية والإنشائية في البسملة</span>
+                <span class="time-badge">00:07:45</span>
+            </h2>
+
+            <h3 class="subsection-title">
+                <span>١. القول المشهور ومخالفة الدسوقي له بتفكيك الجملة إلى مقيد وقيد</span>
+                <span class="time-badge">00:07:45</span>
+            </h3>
+
+            <p>في كلام الشيخ الدسوقي يقول:</p>
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «بقي شيء آخر، وهو تحقيق الخبر والإنشاء في الجملة المقدرة بها البسملة من قولنا: أؤلف مستعيناً أو متبركاً بسم الله»</blockquote>
+
+            <p>كلامه إلى هنا يشير إلى أن هناك خلافاً عند العلماء في خبرية البسملة أو إنشائيتها، والشيخ هنا يريد تحقيق ذلك الخلاف؛ لأن منهم من جاء وقال: البسملة جملة خبرية من حيث اللفظ، وإنشائية من حيث المعنى؛ فجعل جميع جملة البسملة خبرية، ولكنه قال: بما أن هذه البسملة مجلوبة لأجل طلب التبرك أو طلب الاستعانة، فالجملة من حيث المعنى إنشائية؛ فجمع بين الوجهين: خبرية في اللفظ وإنشائية في المعنى.</p>
+
+            <p>الإمام الدسوقي رضي الله تعالى عنه له تقرير آخر، ولم يرتضِ هذا التقرير المشهور لبعض الأئمة في بعض الحواشي أو الكتب من إسناد الخبرية إلى اللفظ والإنشائية إلى المعنى، كما وقع أيضاً في الحمدلة. قال الشيخ الدسوقي:</p>
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «وحاصله أن قولنا: متبركاً أو مستعيناً، حال من فاعل أؤلف»</blockquote>
+
+            <p>أي: طالباً للتبرك، طالباً للاستعانة، وهذا حال من فاعل «أؤلف»؛ يعني قيداً، وهذا القيد لا بد منه؛ لأنه إذا قيل: حال من كذا، فدائماً الأحوال تكون قيوداً للعامل. فأنا أقول مثلاً: <span class="example">أسير راجلاً</span>؛ فـ«أسير» فعل، و«راجلاً» هذا قيد لهذا العامل، لهذا الفعل، قيد للمسير. و«أبتدئ مستعيناً»؛ «مستعيناً» حال، والحال قيد لهذا العامل، لهذا الفعل؛ كما يقال: الأحوال قيود للعوامل وصفات لصاحب الحال. فصاحب الحال في قولنا <span class="example">أسير راجلاً</span> هو الفاعل؛ لأن «راجلاً» حال من فاعل السير، فالسائر متصف بكونه راجلاً، و«راجلاً» قيد لهذا المسير للفعل.</p>
+
+            <p>هنا يقول الشيخ:</p>
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «وقد تقرر أن الحال قيد في عاملها، فها هنا مقيد وقيد»</blockquote>
+
+            <p>أي تقرر في علم النحو أن الحال قيد في عاملها، أي في الفعل الذي عمل في هذه الحال أو في الاسم الذي له معنى الفعل — يعني في المشتق بعبارة عامة — الذي عمل في الحال؛ فها هنا <span class="term">مقيد</span> وهو العامل (الفعل)، و<span class="term">قيد</span> وهو الحال.</p>
+
+            <h3 class="subsection-title">
+                <span>٢. حد الخبر وحد الإنشاء وتطبيقهما على جزأي الجملة</span>
+                <span class="time-badge">00:11:25</span>
+            </h3>
+
+            <p>قال الدسوقي:</p>
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «والأول خبر لصدق حد الخبر عليه، وهو ما يتحقق مدلوله بدون ذكر داله»</blockquote>
+
+            <p>الأول — الذي هو المقيد، وهو الفعل العامل — هو الخبر؛ لأن مفهوم الخبر يصدق عليه؛ إذ مفهوم الخبر بعبارة واضحة: اللفظ الذي يكون حكاية عن نسبة، وهنا العامل الذي هو الفعل «أؤلف» يحكي عن نسبة.</p>
+
+            <p>وفي الأخبار يقال: لدينا <span class="term">مدلول</span> ولدينا <span class="term">دال</span>؛ فالمدلول معنى الخبر، كما أقول: <span class="example">زيد قائم</span>، <span class="example">زيد عالم</span>، فهذا المدلول واقع في نفس الأمر، واقع في الواقع، وجاء هذا الخبر الذي هو قولي «زيد عالم» حكاية عنه؛ فالمدلول واقع ولا يحتاج في وقوعه إلى اللفظ الدال عليه، بل جاء اللفظ حكاية اختيارية عن هذا المدلول الذي قد وقع. فيقول: «ما يتحقق مدلوله بدون ذكر داله». فاللفظ الذي يكون مدلوله متحققاً بدون اللفظ نفسه، بدون ذكر داله، هذا هو مفهوم الخبر.</p>
+
+            <p>وفي مقابله <span class="term">الإنشاء</span>: لا يتحقق مدلوله إلا بلفظ، إلا بذكر داله؛ فأنا لا أفهم الدعاء إلا من اللفظ، ولا يقع الدعاء، ولا يقع مثلاً قولي <span class="example">اعمل</span> أو <span class="example">اترك</span>، أو التمني: <span class="example">يا ليت كذا</span>؛ فلا يقع التمني — هذا المدلول الذي هو التمني — إلا بهذا اللفظ وهو قولي مثلاً: «يا ليت». هذا فرق ما بين الخبر والإنشاء.</p>
+
+            <p>فالشيخ يقول:</p>
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «ولا شك أن التأليف يتحقق خارجاً بدون ذكر أؤلف»</blockquote>
+
+            <p>أي التأليف الذي هو مدلول قولي «أؤلف» يتحقق خارجاً بدون ذكر «أؤلف»، ثم يأتي هذا اللفظ حكاية عنه. ثم قال:</p>
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «والثاني إنشاء لصدق حد الإنشاء عليه، وهو ما يتحقق مدلوله بذكر داله فقط»</blockquote>
+
+            <p>والثاني هنا أي القيد الذي هو الحال؛ كما في أنواع الطلب الكثيرة: التمني، والترجي، والاستفهام، والأمر، والنهي؛ فكل ذلك لا يتحقق مدلوله إلا بذكر اللفظ، فيأتي اللفظ منشئاً للمدلول. وطبعاً نقول هنا «اللفظ» باعتبار أن كلامنا في الجمل، وإلا يُتصور أن يكون الإنشاء بغير لفظ، كما في الإشارة بالقيام ونحو ذلك.</p>
+
+            <div class="callout callout-navy">
+                <span class="callout-title">
+                    <span>تحرير اصطلاحي: الفرق بين الخبر والإنشاء وحدّ كلٍّ منهما عند الدسوقي</span>
+                    <span class="time-badge">00:11:57</span>
+                </span>
+                <p><strong>الخبر:</strong> ما يتحقق مدلوله بدون ذكر داله؛ فيكون اللفظ حكاية اختيارية عن نسبة أو مدلول واقع في نفس الأمر (نحو «أؤلف»، فإن التأليف يتحقق خارجاً بدون ذكر هذا اللفظ).</p>
+                <p><strong>الإنشاء:</strong> ما يتحقق مدلوله بذكر داله فقط؛ فيأتي اللفظ منشئاً للمدلول وموقعاً للنسبة (نحو «مستعيناً» أو «متبركاً» المراد بهما طلب العون والتبرك).</p>
+            </div>
+
+            <p>قال الشيخ الدسوقي:</p>
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «ولا شك أن كلاً من الاستعانة والتبرك لا يتحقق مدلوله بدون ذكر اللفظ الدال عليه، وهو قولنا: مستعيناً أو متبركاً»</blockquote>
+
+            <p>فهنا مفهوم طلب التبرك مفهوم إنشائي، ومفهوم طلب الاستعانة مفهوم إنشائي، فإذاً هذا المفهوم لم يتحقق هنا إلا بهذا القيد. إذاً يخلص الشيخ من هنا إلى أن جملة البسملة تتكون من جزأين: جزء خبري وجزء إنشائي؛ لا أن مجموع البسملة جملة خبرية ثم معناها إنشائي، بل يقول: هناك خبر وإنشاء في جملة واحدة.</p>
+
+            <h3 class="subsection-title">
+                <span>٣. رفع الاستشكالين والرد على القول بإنشائية الجملة بتمامها</span>
+                <span class="time-badge">00:16:15</span>
+            </h3>
+
+            <p>قال:</p>
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «فقد اتضح لك محل الخبرية والإنشائية في جملة البسملة، وسقط استشكال كونها إنشائية بأن شأن الإنشاء أن لا يتحقق مدلوله بدون ذكر اللفظ الدال عليه، والأمر هنا ليس كذلك لتحقق التأليف بدون ذكر أؤلف»</blockquote>
+
+            <p>أي محل الخبرية هو الجزء الأول، ومحل الإنشائية هو القيد المعبر عنه بالحال في جملة البسملة. فيكون هذا تحقيقاً من الشيخ الدسوقي رضي الله تعالى عنه للخلاف الذي جرى في البسملة، كأنه يريد أن يرفع هذا الخلاف بأن يقول: كلا هذين القولين صحيح؛ بأن البسملة خبرية باعتبار صدر البسملة وبدايتها، والبسملة إنشائية باعتبار عجزها (باعتبار اللفظ الدال على الحال). ثم قال:</p>
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «وسقط استشكال كونها خبرية بأن الخبر شأنه تحقق مدلوله بدون ذكر اللفظ الدال عليه، وما هنا ليس كذلك؛ لأن الاستعانة مثلاً لا يتحقق مدلولها بدون ذكر اللفظ الدال عليه. والقول بأن الجملة بتمامها إنشائية تبعاً لإنشاء المتعلق غير سديد لكونه فضلة»</blockquote>
+
+            <p>بهذا الكلام الأخير يرد على من جاء وقال: جملة البسملة تحمل جوهراً لا بد منه باعتبار مفهوم الباء، ومفهوم الباء باعتبار أن معناها المصاحبة أو التبرك أو الاستعانة، هذا المعنى هو جوهري ومضمون البسملة — وسيأتي الكلام عن مضمون الجملة — ومضمون البسملة دار على هذا المعنى؛ فإذاً نقول: <span class="example-bad">إن البسملة إنشائية لأن مضمونها دار على مفهوم الاستعانة، والاستعانة مفهوم إنشائي فالبسملة إنشائية</span> (وهذا القول مردود عند الدسوقي غير سديد).</p>
+
+            <p>الشيخ يقول: هذا كلام غير صحيح؛ لماذا؟ لأن متعلق البسملة — أي المعنى الذي عُبّر به عن مفهوم الباء وهو الاستعانة — معبّر عنه بصيغة الحال أو باعتبار كونه حالاً، والحال ليس ركناً في الجملة، فلا يصح أن يكون مفهوم الجملة قائماً أو مبنياً على فضلة؛ لأن مفهوم الجملة يجب أن يبنى على أركان: على المسند والمسند إليه، الفعل والفاعل، لا على الأحوال ولا على المفاعيل بصورة عامة؛ لذلك رد الشيخ هذا القول بهذا الاعتبار.</p>
+
+            <p>لأن فريقاً من الناس يأتي ويقول: جملة البسملة خبرية من حيث اللفظ، ولا اعتبار للإنشاء الذي كان في المتعلق، أو الإنشاء الذي كان في التقدير الذي فُسّر به متعلق حرف الجر؛ فقال: <span class="example">أؤلف مستعيناً</span>، فـ«مستعيناً» هنا حال، والحال ليس جزءاً يكون عمدة في الجملة، فإذاً لا يتوقف مضمون الخبر على هذا المتعلق. فإذاً الخبر يدور على الفعل والفاعل، وقد عُبّر عنهما بقولنا: <span class="example">أؤلف</span> أو <span class="example">أبتدئ</span>، أو <span class="example">ابتدائي كائن</span> إذا أردنا أن نقول إن جملة البسملة جملة اسمية. وأما متعلق الجار والمجرور المعبر عنه بالحال هنا فيكون <span class="term">فضلة</span>، والفضلة لا يدور عليها الكلام فلا يكون جزءاً عمدة. فكأن الشيخ يقول: إذا أردت أن تحكم على الجملة بأنها خبرية فيجب أن يكون هذا الحكم قائماً على العمدة في الكلام (مبتدأ وخبر، أو فعل وفاعل)، وأما إذا وُجد شيء من الفضلات في الخبر — الأمور الزائدة التي هي من تتمة الكلام كالمفاعيل والأحوال — وكان شيء من هذه المعاني إنشائياً، فلنقل في رأي الشيخ الدسوقي إن ذلك الأمر الفضلة (الحال مثلاً) إنشائي، ولا يؤثر هذا على مجموع الجملة.</p>
+
+            <div class="callout callout-gold">
+                <span class="callout-title">
+                    <span>تحرير محل الخبر والإنشاء في البسملة (المقيد والقيد والفضلة)</span>
+                    <span class="time-badge">00:18:10</span>
+                </span>
+                <p>يميز الإمام الدسوقي في الجملة المقدرة <span class="example">أؤلف مستعيناً أو متبركاً بسم الله</span> بين عنصرين:</p>
+                <ul class="content-list">
+                    <li><strong>المقيَّد (العمدة — الفعل «أؤلف»):</strong> <span class="term">خبر</span>، لتحقق مدلوله (التأليف) خارجاً بدون ذكر داله.</li>
+                    <li><strong>القيد (الفضلة — الحال «مستعيناً / متبركاً»):</strong> <span class="term">إنشاء</span>، لأن الاستعانة والتبرك طلب، ومدلوله لا يتحقق إلا بذكر اللفظ الدال عليه.</li>
+                </ul>
+                <p>وبهذا التقسيم يسقط الإشكالان الواردان على جعلها خبرية مطلقاً أو إنشائية مطلقاً، ولا تصير الجملة بتمامها إنشائية تبعاً لإنشاء المتعلق لكون المتعلق <span class="term">فضلة</span>، والحكم على مجموع الجملة إنما يُبنى على العمدة.</p>
+            </div>
+        </section>
+
+        <section id="sec-3">
+            <h2 class="section-title">
+                <span>ثالثاً: معاني لام الجر و«أل» وتقدير الخبر في جملة الحمدلة</span>
+                <span class="time-badge">00:21:45</span>
+            </h2>
+
+            <p>هذا بحث آخر في جملة الحمدلة. وفي صلب الشرح سيأتي الإمام السنوسي ويعرّف لنا الحمد، وهناك سيكون عودة إلى الكلام في الحمد من حيث المعنى، والفرق بينه وبين الشكر، والخلاف الذي دار بين الأئمة حول هذه المسألة. أما في جملة الحمدلة هنا فهناك بحثان: البحث الأول في مفهوم لام الجر في قولنا «الحمد لله»، والبحث الثاني في مسألة الخبرية والإنشاء، والفرق بين الخبرية والإنشاء في جملة الحمدلة والخبرية والإنشاء في جملة البسملة.</p>
+
+            <h3 class="subsection-title">
+                <span>١. معاني لام الجر الثلاثة في قولنا «الحمد لله» وضابط كل منها</span>
+                <span class="time-badge">00:22:47</span>
+            </h3>
+
+            <p>الحمد من حيث مفهوم اللام: لام الجر محتملة لأن يقال: «الحمد لله» أي الحمد مختص بالله (<span class="term">لام الاختصاص</span>)، أو الحمد مملوك لله (<span class="term">لام الملك</span>)، أو الحمد مستحق لله (<span class="term">لام الاستحقاق</span>). فما الفرق بين هذه المعاني الثلاثة؟</p>
+
+            <p>الفرق بين هذه المعاني الثلاثة — وبناءً عليها سنقول إن «أل» للاستغراق أو للعهد أو للجنس — أن الاختصاص أو الملك أو الاستحقاق يكون بحسب <span class="term">مدخول اللام</span> و<span class="term">مصاحب هذه اللام</span>؛ يعني مدخول اللام هو اللفظ الذي دخلت عليه هذه اللام، ومصاحب اللام هو اللفظ الذي جاء قبل حرف اللام؛ فأنا أقول: <span class="example">الكتاب لزيد</span>، <span class="example">الحمد لله</span>؛ فمدخول اللام هنا مثلاً «زيد»، و«الكتاب» مصاحب لهذه اللام على عبارة الحواشي.</p>
+
+            <p>هنا يقال كالآتي:</p>
+            <ul class="content-list">
+                <li><strong>لام الاستحقاق:</strong> لام الجر إذا كانت واقعة بين <span class="term">معنىً وذات</span>، فاللام هنا لام الاستحقاق، كما في هذا المثال أو كما يمكن أن يُحمل عليه الحمدلة؛ لأن هنا «الحمد» معنى ومدخول اللام ذات، فإذاً يصح أن نقول إن اللام هنا للاستحقاق. أو يقال مثلاً: <span class="example">العلم لزيد</span>، <span class="example">الشرف لعمرو</span>، فاللام هنا لام الاستحقاق، دخلت بين معنى وبين ذات، واللام وقعت على هذه الذات أو دخلت عليها، وكانت الذات مدخولاً لهذه اللام.</li>
+                <li><strong>لام الاختصاص:</strong> متى نقول إن اللام هنا للاختصاص؟ في الأغلب لام الاختصاص تقع بين <span class="term">ذاتين</span> ولكن مدخول اللام لا يصح أن يَملك، كما يقال مثلاً: <span class="example">البياض للجدار</span>، <span class="example">السرج للدابة</span>؛ فمدخول اللام — ما دخلت عليه اللام — لا يصح منه أن يملك، ليس عاقلاً مثلاً. فاللام إذا وقعت بين ذاتين ولم يكن مدخولها ممن يملك نقول: اللام هنا لام الاختصاص؛ أو دخلت على من يصح منه الملك ولكن المصاحب لهذه اللام لا يصح أن يُملك، يعني مثلاً يمكن أن يقال: <span class="example">هذا الولد لزيد</span>؛ زيد يصح أن يملك ولكن الولد لا يُملك على وجه الحقيقة، فيقال اللام هنا للاختصاص مع أنها دخلت بين ذاتين.</li>
+                <li><strong>لام الملك:</strong> بقي لام الملك؛ ولام الملك تقع بين ذاتين أو بين أمرين مدخولها يصح أن يملك والمصاحب للمدخول أيضاً يُملك. لذلك غلب في كلامهم أن لام الملك تقع بين ذاتين، بأن يقال: <span class="example">الكتاب لزيد</span> أي ملك له. هذا هو مفهوم مادة الاختصاص ومادة الاستحقاق ومادة الملك.</li>
+            </ul>
+
+            <h3 class="subsection-title">
+                <span>٢. معاني «أل» في «الحمد»: العهد والاستغراق والجنس</span>
+                <span class="time-badge">00:27:29</span>
+            </h3>
+
+            <p>يقول الشيخ الدسوقي عند قوله «الحمد لله»:</p>
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «قوله: الحمد لله. الكلام على الحمدلة كالكلام على البسملة في الاشتهار، ولكن لا بأس بالتعرض لشيء، وهو أن (أل) في الحمد قيل إنها للعهد»</blockquote>
+
+            <p>المقصود بـ<span class="term">أل العهدية</span> هنا أنها تشير إلى أمر معهود، كأن أقول مثلاً: <span class="example">الكتاب لزيد</span>، وأنا أقصد بالكتاب هنا الكتاب المعهود الذي جرى الكلام عليه أو الذي يتعارفه المتكلم والمخاطب؛ وهنا إما أن يكون عهداً ذكرياً أو عهداً لفظياً، يعني أن يكون هذا الذي دخلت عليه «أل» قد سبق الكلام عليه أو يُفهم من سياق الكلام المراد مما دخلت عليه «أل». وهنا إذا قيل «الحمد لله» — وأنا فقط أشير إلى المعاني التي أشار إليها الشيخ وبعد ذلك ينطلق الذهن فيختار أو يتأمل هذه المعاني المحتملة — فإذا قيل إنها <span class="term">للعهد</span> فمعناه أن المراد بالحمد حمد مخصوص أشير إليه بـ«أل»، بأن يقال: «الحمد لله» أي حمد الله لنفسه، أو الحمد الكامل، أو الحمد التام، أو حمد الله في كتابه لنفسه، أو حمد الأنبياء لله سبحانه وتعالى؛ فأُعيّن المراد بالحمد فيكون في هذه الحالة حمداً معهوداً، فيُفسر بحمد الله لنفسه أو بالحمد المذكور في كتابه ونحو ذلك.</p>
+
+            <p>ثم قال:</p>
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «وقيل للاستغراق»</blockquote>
+
+            <p><span class="term">أل الاستغراقية</span> قد يراد بها الاستغراق، كما في قوله تعالى: <span class="quran">﴿إِنَّ الْإِنسَانَ لَفِي خُسْرٍ﴾</span> <span class="quran-ref">[العصر: ٢]</span>؛ فـ«أل» هنا للاستغراق بدليل الاستثناء بعد ذلك: <span class="quran">﴿إِلَّا الَّذِينَ آمَنُوا﴾</span> <span class="quran-ref">[العصر: ٣]</span>. فـ«أل» إذا أريد بها الاستغراق في الحمد فيكون مفهوم الحمد هنا <span class="example">كل حمد</span>؛ يعني كل حمد سواء كان حمد الله نفسه، أو حمد الأنبياء لله، أو حمد العبيد لله، أو حمد الحوادث لله، إلى آخر ما يشير إليه الشيخ.</p>
+
+            <p>ثم قال:</p>
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «وقيل للجنس»</blockquote>
+
+            <p><span class="term">أل الجنسية</span> إذا قيل إن «الحمد» للجنس فمعناه جنس الحمد ثابت لله، ويستلزم هذا أن يكون كل حمد ثابتاً لله.</p>
+
+            <h3 class="subsection-title">
+                <span>٣. تقدير الخبر من مواد الاختصاص والاستحقاق والمِلك بناءً على معنى «أل»</span>
+                <span class="time-badge">00:30:55</span>
+            </h3>
+
+            <p>قال الدسوقي:</p>
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «وعلى الأول، فالمعهود إما حمد الله، وعليه فيقدر الخبر من مادة الاختصاص أو الاستحقاق»</blockquote>
+
+            <p>لماذا إذا كان المعهود حمد الله قُدّر الخبر من مادة الاختصاص أو الاستحقاق؟ لأن حمد الله سبحانه وتعالى أمر من حيث الحقيقة لا يُملك؛ قديم، حمد الله لنفسه قديم، وبالتالي لا يصح حمل اللام هنا على الملك؛ لأننا قلنا في مفهوم لام الملك بصورة عامة هي ما يكون مصاحب مدخول اللام مما يُملك.</p>
+
+            <p>ولماذا نقول «يقدر الخبر»؟ لأن هنا الخبر شبه جملة، وشبه الجملة لا بد من تعلقه بفعل أو ما فيه معنى الفعل كما يقول النحاة؛ فأقول: <span class="example">زيد في الدار</span>، فـ«في الدار» لا بد من تعلقه بفعل أو بما فيه معنى الفعل، فأنا أقدر إما: زيد <span class="example">مستقر</span> في الدار، أو <span class="example">استقر</span> في الدار، أو <span class="example">يستقر</span> في الدار. لكنهم جروا على أنه في حال ما لم يمكن تقدير متعلق مخصوص أو لم يتعين نُقدّره بالكينونة العامة، متعلق عام، فنقول: <span class="example">كائن</span> في الدار، <span class="example">مستقر</span> في الدار، <span class="example">ثابت</span> في الدار، <span class="example">حاصل</span> في الدار. وهنا الشيخ يقول: بناءً على أن شبه الجملة لا بد له من متعلق، فما الذي نقدره؟ يقول: بحسب مفهوم اللام؛ كما في الباء، فمتعلق باء الجر قدرناه بحسب مفهوم حرف الجر وبحسب حال الفعل الذي جعل الفاعل البسملة له، فقلنا: <span class="example">أؤلف</span> و<span class="example">أعلم</span> و<span class="example">أسافر</span> ونحو ذلك.</p>
+
+            <p>هنا القصد أن الشيخ ما اكتفى بأن يقول: نقول في «الحمد لله»: الحمد كائن لله أو الحمد ثابت لله — ولنا أن نقدر ذلك نحوياً — ولكن لأن مفهوم اللام كان إما الاختصاص وإما الاستحقاق عيّنا هذا الفعل أو ما فيه معنى الفعل، فقلنا: <span class="example">مختص</span> بالله، <span class="example">مستحق</span> لله، <span class="example">مملوك</span> لله، ونحو ذلك. فالحاصل أن المتعلق إما عام أو خاص، وهنا خاص باعتبار مفهوم اللام؛ لذلك قال: فيُقدر الخبر من مادة الاختصاص، لا من مطلق الكينونة أو الاستقرار أو الثبوت ونحو ذلك.</p>
+
+            <p>وإذا قيل: «الحمد مختص بالله»، أي الحمد القديم — حمد الله لنفسه — مختص بالله، يعني حمد الله لنفسه حقيقةً هو ثناء الله على نفسه، ومجازاً ثناء الله على عبيده أو ثناء الله على فعله لأن ذلك يؤول إلى أن يكون ثناءً عليه. أو الاستحقاق: الحمد مختص بالله أو مستحق لله.</p>
+
+            <p>ثم قال:</p>
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «ولا يصح تقديره من مادة المِلك بكسر الميم لأن حمد الله قديم، والقديم لا يملك»</blockquote>
+
+            <p>كلام الشيخ هنا مبني على حمل المِلك على الحقيقة؛ لأن الملكية أو المالكية تعني أن يكون المملوك في قبضة القدرة، وبناءً على ذلك ما يكون مملوكاً يكون متعلقاً للقدرة، والقديم — كلامه سبحانه وتعالى الذي منه المحامد القديمة — لا يصح أن يكون متعلقاً للقدرة، فإذاً لا يصح أن نقول إن <span class="example-bad">الحمد القديم مملوك لله</span> (وهذا تقدير مردود على الحقيقة)، فلا يصح تقدير المتعلق من مادة المِلك. إلا على تأويل ذكره بعضهم، بمعنى أن المحامد كلها ترجع إليه سبحانه وتعالى وأن الله سبحانه وتعالى محمود بها؛ فإذا أمكن التأويل أو القول بأن مفهوم الملكية هنا هو الرجوع إليه سبحانه وتعالى وأن هذا هو مفهوم المِلك، فيمكن على هذا التقدير أن نقول إن لام الجر هنا تفيد الملك وإننا يمكن أن نقدر المتعلق من مادة المِلك.</p>
+
+            <div class="logic-proof">
+                <div class="logic-proof-head">
+                    <span>عرض تحريري للاستدلال: امتناع تقدير الخبر من مادة المِلك في حمد الله القديم</span>
+                    <span class="proof-type">الرموز: م١، م٢ = المقدمتان | ∴ = النتيجة</span>
+                </div>
+                <div class="proof-line">
+                    <span class="proof-tag">م١ (المقدمة الأولى):</span>
+                    <span class="proof-val">حمد الله لنفسه قديم، والملكية الحقيقية تعني أن يكون المملوك في قبضة القدرة ومتعلقاً لها.</span>
+                </div>
+                <div class="proof-line">
+                    <span class="proof-tag">م٢ (المقدمة الثانية):</span>
+                    <span class="proof-val">القديم (كلام الله الذي منه المحامد القديمة) لا يصح أن يكون متعلقاً للقدرة، فالقديم لا يُملك.</span>
+                </div>
+                <div class="proof-conclusion">
+                    <strong>∴ النتيجة:</strong> لا يصح تقدير الخبر في «الحمد لله» (إذا كان المعهود حمد الله وحده) من مادة المِلك على الحقيقة، إلا على تأويل رجوع المحامد كلها إليه سبحانه وتعالى.
+                </div>
+            </div>
+
+            <p>ثم انتقل الشيخ إلى الاحتمال الثاني في المعهود فقال:</p>
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «وإما حمد من يعتد به، وهو حمد الله وحمد أنبيائه وحمد أوليائه، وعليه فيصح تقدير الخبر من مادة المِلك كما يصح تقديره من مادة الاختصاص والاستحقاق؛ لأن المعهود حينئذ هو الهيئة المجتمعة من حمد الله وحمد غيره، وهي مركبة من قديم وهو حمد الله وحادث وهو حمد غيره»</blockquote>
+
+            <p>هذا في مقابل الاحتمال الأول في المعهود: إما حمد الله نفسه، أو حمد من يعتد به فيكون شاملاً لحمد الله لنفسه وحمد أنبيائه وعبيده له. والكلام هنا في قضية ومسألة ومفهوم اعتباري، لا أن القديم في نفس الأمر يمكن أن يتركب مع الحادث، ولكن هنا مفهوم اعتباري كانت بعض متعلقاته قديمة وبعض متعلقاته حادثة، فنحن ننظر إلى هذا المفهوم الاعتباري ونصفه بالحدوث أو نقول هو حادث، فإذاً يُملك.</p>
+
+            <p>ثم قال — وفي هذا الموضع نوع تسامح وتجوز —:</p>
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «والمركب من القديم والحادث حادث، والحادث يصح تعلق المِلك به. وكذا يصح تقدير الخبر من أي مادة من المواد الثلاث المذكورة على جعل (أل) للاستغراق أو الجنس»</blockquote>
+
+            <p>أي يصح تقدير الخبر من مادة المِلك والاختصاص والاستحقاق على جعل «أل» للاستغراق — أي كل حمد قديماً وحادثاً — أو الجنس، أي جنس الحمد قديماً وحادثاً.</p>
+
+            <div class="logic-tree">
+                <div class="tree-title">
+                    <span>تشجير معاني «أل» في «الحمد لله» وتقدير الخبر من المواد الثلاث</span>
+                    <span class="time-badge">00:27:29</span>
+                </div>
+                <div class="tree-root-wrap"><span class="tree-root">دلالة «أل» في «الحمد لله»</span></div>
+                <div class="tree-stem-wrap">
+                    <div class="tree-stem"></div>
+                    <span class="tree-aspect">من حيث المراد بـ«أل» وتقدير الخبر من مواد (الاختصاص / الاستحقاق / المِلك)</span>
+                    <div class="tree-stem"></div>
+                </div>
+                <div class="tree-branches">
+                    <div class="tree-node">
+                        <span class="tree-node-title">١. أل العهدية</span>
+                        <div class="tree-node-desc">الإشارة إلى حمد مخصوص معهود في الذهن أو السياق، وله احتمالان:</div>
+                        <div class="tree-subgrid">
+                            <div class="tree-leaf leaf-invalid">
+                                <span class="tree-leaf-title">أ. حمد الله لنفسه</span>
+                                يصح: مادة الاختصاص أو الاستحقاق.<br>
+                                يمتنع: مادة المِلك حقيقةً (لأن حمد الله قديم والقديم لا يُملك).
+                            </div>
+                            <div class="tree-leaf leaf-valid">
+                                <span class="tree-leaf-title">ب. حمد من يعتد به</span>
+                                حمد الله وأنبيائه وأوليائه؛ فيصح تقدير المواد الثلاث (لأن الهيئة المركبة من قديم وحادث حادثة اعتباراً، والحادث يُملك).
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tree-node node-gold">
+                        <span class="tree-node-title">٢. أل الاستغراقية</span>
+                        <div class="tree-node-desc">بمعنى: كل حمد (قديماً وحادثاً).<br>يصح تقدير الخبر من أي مادة من المواد الثلاث: المِلك والاختصاص والاستحقاق.</div>
+                    </div>
+                    <div class="tree-node node-gold">
+                        <span class="tree-node-title">٣. أل الجنسية</span>
+                        <div class="tree-node-desc">بمعنى: جنس الحمد (الشامل للقديم والحادث).<br>يصح تقدير الخبر من أي مادة من المواد الثلاث: المِلك والاختصاص والاستحقاق.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sec-4">
+            <h2 class="section-title">
+                <span>رابعاً: تحقيق الخبر والإنشاء في الحمدلة والفرق بين المضمون والمفهوم</span>
+                <span class="time-badge">00:39:16</span>
+            </h2>
+
+            <h3 class="subsection-title">
+                <span>١. جهة الإخبار وجهة الإنشاء في الحمدلة وصلاحيتها للخبرية لفظاً ومعنى</span>
+                <span class="time-badge">00:39:16</span>
+            </h3>
+
+            <p>الآن ننتقل إلى البحث الذي يشبه البحث السابق في قضية البسملة وكونها إنشائية أو خبرية. جملة الحمد معناها ومفهومها الثناء، الذكر بخير، على النحو الذي سيأتي تفصيله. فأنا حين أقول: <span class="example">الحمد لله</span> — كل ثناء ثابت لله، كل المحامد ثابتة لله — فجملة الحمد فيها جهة إخبار؛ جهة الإخبار هذه في ظاهر العبارة معناها أن جميع المحامد ثابتة لله، جميع المحامد مختصة بالله، فأنا أخبر عن حقيقة ثابتة أو أحكي عن نسبة ثابتة وهي أن المحامد ثابتة لله.</p>
+
+            <p>لكن هذا الخبر ليس هو المقصود بحسب الظاهر أيضاً من الإتيان بجملة الحمدلة في مثل هذا المقام؛ لأن المقصود أن يكون المصنف المتكلم المتلفظ بلفظ الحمدلة هو نفسه أيضاً مثنياً على الله سبحانه وتعالى، منشئاً للحمد، منشئاً للثناء؛ كما قيل نظيره في البسملة أن يكون المقصود طلباً (طلب الاستعانة وطلب التبرك) فكانت هناك جهة إنشائية حلّها الشيخ الدسوقي بالوجه الذي سلف.</p>
+
+            <p>في جملة الحمدلة المطلوب في هذا المقام أن ينشئ المتكلم أو المتلفظ بلفظ الحمدلة الثناء على الله، أن يكون هو مثنياً على الله سبحانه وتعالى، لا مخبراً لمجرد الإخبار بأن المحامد ثابتة لله؛ مع أن هذه الجملة الخبرية تحتمل هذا المعنى، أي يحتمل في قولي «الحمد لله» — لا في مثل هذا المقام بل بصورة عامة — أن يُقصد بها حكاية هذه النسبة الثابتة وهي أن جميع المحامد مختصة أو ثابتة أو مستحقة لله سبحانه وتعالى. فباعتبار مدلولها اللفظي الحمدلة خبر، جملة خبرية من مبتدأ وخبر: «الحمد» مبتدأ، والخبر شبه الجملة.</p>
+
+            <p>يقول الشيخ الدسوقي:</p>
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «ثم إن جملة الحمدلة يصح أن تكون خبرية لفظاً ومعنى ويحصل الحمد بها»</blockquote>
+
+            <p>لنقل إن الكلام فيها كالآتي: جملة الحمدلة لا شك في أنها خبرية من حيث اللفظ، لكن هل يصح أن تكون من حيث المعنى بخلاف ذلك؟ هذا هو البحث هنا. فإما أن يقال: جملة الحمدلة خبرية لفظاً ومعنى، «ويحصل الحمد بها» أي يحصل الثناء بها؛ يعني حكاية الحمد حمد.</p>
+
+            <h3 class="subsection-title">
+                <span>٢. دفع الاعتراض: «الإخبار عن حصول الشيء ليس ذلك الشيء»</span>
+                <span class="time-badge">00:43:25</span>
+            </h3>
+
+            <p>الشيخ يقول: كونها خبرية من حيث اللفظ والمعنى لا يفوت المقصود، ولا يُعترض عليه بنحو ما يقال مثلاً: أنا إذا قلت <span class="example-bad">زيد عالم</span> أو <span class="example-bad">قام زيد</span> فلا يعني أن المخبر متصف بالقيام ولا يعني أن المخبر متصف بالعلم؛ لأن لديهم قاعدة تقول: «الإخبار عن حصول الشيء ليس ذلك الشيء»، أي لا يعني الاتصاف بذلك الشيء بعبارة أخرى؛ فالإخبار عن عالمية زيد لا يعني الاتصاف بالعالمية، وهذا أمر ظاهر واضح. ولكن هذا الأمر ليس قاعدة مطردة؛ يعني الإخبار عن الشيء ليس ذلك الشيء (أو لا يتصف بذلك الشيء إذا ما أردنا أن نقرب العبارة المرادة) لا يكون دائماً كذلك، بمعنى أن الإخبار عن الشيء غالباً لا يكون ذلك الشيء، ولكنه قد يكون ذلك الشيء؛ هذا هو الذي يريد تقريره هنا.</p>
+
+            <p>لذلك أورد اعتراضاً — والاعتراض هنا واقع على أننا لو حملنا الحمدلة على أنها جملة خبرية في اللفظ وخبرية أيضاً من حيث المعنى، فهذا يفوت المقصود؛ والشيخ قال قبل قليل إن هذا لا يفوت المقصود، وإن هذا الإخبار يتضمن أيضاً الثناء، لأن المقصود من جملة الحمدلة الثناء على الله، والإخبار عن أن تلك المحامد ثابتة لله يتضمن الثناء على الله من قِبَل المتكلم نفسه؛ فالإخبار هنا يختلف عن الإخبار بالجمل من نحو: الله عالم، زيد عالم، ونحو هذه الأخبار — قال الدسوقي:</p>
+
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «ولا يقال: الإخبار عن حصول الشيء ليس ذلك الشيء، لأنا نقول: لا نسلم أنه كذلك مطلقاً، وإنما يكون كذلك إذا كان الإخبار ليس من جزئيات المخبر عنه، كما في: قام زيد، فإن الإخبار بالقيام ليس من جزئياته»</blockquote>
+
+            <p>فكل هذه الجمل الخبرية — مثل: زيد عالم، الله عالم، الله واحد، الله قديم — يكون الإخبار عنها ليس متضمناً للاتصاف بها، أو نفس الخبر غير داخل فيها، ليس من مصاديقها. وكيف يكون ليس من جزئياته؟ هنا الخبر هو «قام زيد»، وإخباري أنا بـ«قام زيد» ليس من جزئيات «قام زيد»؛ هناك مباينة ظاهرة، فإخباري بـ«قام زيد» ليس متضمناً في قولي «قام زيد»، ليس داخلاً في مضمون أو في معنى «قام زيد»، فالمباينة ثابتة بين الإخبار وبين الخبر. لكن قد يكون الإخبار داخلاً في مضمون الخبر. قال الدسوقي:</p>
+
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «أما إذا كان الإخبار عن الشيء من جزئياته فلا يكون كذلك، كما في قولنا: الخبر يحتمل الصدق والكذب، وكون الإخبار فيما نحن فيه من هذا القبيل ظاهر لصدق تعريف الحمد عليه، فهو ثناء»</blockquote>
+
+            <p>لماذا في قولنا <span class="example">الخبر يحتمل الصدق والكذب</span>؟ لأن «الخبر يحتمل الصدق والكذب» جملة يدخل تحتها نفس هذا الإخبار، فإخباري أيضاً داخل تحت مفهوم هذه الجملة. وكيف صدق تعريف الحمد على «الحمد لله»؟ الحمد هو كما قلنا الثناء بخير، وقولي <span class="example">الحمد لله</span> هو ثناء بخير، فالحكاية عن ثبوت المحامد لله هو ثناء بخير فيدخل تحت مفهوم الحمد.</p>
+
+            <p>فالإخبار عن الشيء هنا... [تقطع في الصوت: 00:49:13 - 00:49:21] ...المثال الذي ذكره الشيخ قوله... [تقطع في الصوت: 00:49:26 - 00:49:33] ...الخبر يحتمل الصدق والكذب...</p>
+
+            <p>يعني الشيخ يقول: <span class="example">أما إذا كان الإخبار عن الشيء من جزئياته</span>؛ أي مثلاً أنا أقول: «الخبر يحتمل الصدق والكذب»، فخبري هذا الذي أطلقته داخل تحت قولي «خبر»، فيكون محتملاً للصدق والكذب أيضاً، هذا هو المستثنى هنا. قال: «فلا يكون كذلك كما في قولنا: الخبر يحتمل الصدق والكذب، وكون الإخبار فيما نحن فيه من هذا القبيل ظاهر لصدق تعريف الحمد عليه، فهو ثناء. ويصح أن تكون إنشائية».</p>
+
+            <div class="dialectic-flow">
+                <div class="dialectic-title">
+                    <span>مسار المناظرة في كفاية الحمدلة الخبرية لتحقيق الثناء</span>
+                    <span class="time-badge">00:44:51</span>
+                </div>
+                <div class="dialectic-item role-obj">
+                    <span class="dialectic-role">الاعتراض</span>
+                    <div class="dialectic-body">الإخبار عن حصول الشيء ليس ذلك الشيء؛ فلو كانت الحمدلة خبرية لفظاً ومعنى لفات المقصود منها وهو إنشاء الثناء.</div>
+                </div>
+                <div class="dialectic-item role-ans">
+                    <span class="dialectic-role">المنع</span>
+                    <div class="dialectic-body">لا نسلم أن الإخبار عن حصول الشيء ليس ذلك الشيء مطلقاً.</div>
+                </div>
+                <div class="dialectic-item role-sup">
+                    <span class="dialectic-role">سند المنع والتفصيل</span>
+                    <div class="dialectic-body">إنما يكون كذلك إذا كان الإخبار ليس من جزئيات المخبر عنه (كـ«قام زيد»، فإن الإخبار بالقيام ليس من جزئيات القيام)؛ أما إذا كان الإخبار عن الشيء من جزئياته فلا يكون كذلك (كما في قولنا: «الخبر يحتمل الصدق والكذب»)، وكون الإخبار في «الحمد لله» من هذا القبيل ظاهر لصدق تعريف الحمد عليه، فهو ثناء.</div>
+                </div>
+            </div>
+
+            <h3 class="subsection-title">
+                <span>٣. كون الحمدلة إنشائية وإيراد الإشكال على إنشاء الاختصاص أو الاستحقاق</span>
+                <span class="time-badge">00:50:51</span>
+            </h3>
+
+            <p>هنا بحث آخر. في الكلام الأول يقول الشيخ: جملة الحمدلة خبرية في اللفظ والمعنى ومع ذلك يقع بها المقصود من ذكر الثناء على الله، ولا نحتاج إلى تأويل كون جملة الحمدلة إنشائية، ولا نحتاج إلى أن نحملها على الإنشاء لتحقيق المقصود. فكأن الشيخ يقول هكذا: المقصود من الحمد يقع حتى لو كان الحمد خبراً لفظاً ومعنى، ويقع فيما إذا كان الحمد جملة إنشائية من باب أولى. لذلك قال في بداية الكلام: «ثم إن جملة الحمدلة يصح أن تكون خبرية لفظاً ومعنى ويحصل الحمد بها، ويصح أن تكون إنشائية» أي من حيث المعنى.</p>
+
+            <p>وجملة الحمد إذا كانت إنشائية فمعنى حمد الحامد أنه يقول: أنشئ الثناء على الله، أنشئ الحمد لله. لكن الشيخ يقدر أن «أل» هنا كانت إما للعهد أو للاستغراق، وهناك الحمد يشمل الحمد القديم أو يشمل المحامد كلها أو يشمل حمد من يعتد به من الملائكة والنبيين والصالحين؛ وكل ذلك لا يمكن أن ينشأ من العبد، فكيف يقال إن جملة الحمد إنشائية؟</p>
+
+            <p>هنا يقال: جملة الحمد إنشائية أي هي خبرية في اللفظ ولكن إنشائية من حيث المعنى؛ لأن المقصود منها إنشاء الحمد. وبناءً على هذا قال بعضهم: إنها إنشائية من حيث العرف أو من حيث الاصطلاح الشرعي، بمعنى أن الشارع وضع جملة الحمد لإنشاء الثناء أو لإنشاء الحمد؛ فكأنهم يقولون: إنشائية من حيث المعنى ولكن شرعاً، كالشارع الذي وضع هذه الجملة لإنشاء المعنى فتكون جملة الحمد حتى من حيث اللفظ إنشائية باعتبار مراد الشارع أو وضع الشارع. لكن على أي حال آل معنى الحمد كما قلنا إلى أن العبد ينشئ المحامد.</p>
+
+            <p>فهل هذا المعنى مستقيم؟ الشيخ ذكره بهذه الطريقة ليورد عليه إشكالاً يحرك به الأذهان. الإشكال ما هو؟ أنا إذا جئت وقلت إن مفهوم الحمد معناه لغةً جميع المحامد مستحقة لله، ولكن هنا في هذا المقام باعتبار الوضع الشرعي وباعتبار المعنى الذي يُقصد في مثل هذه الصيغة كأن جملة الحمدلة شابهت الوضع الشرعي لصيغ العقود: <span class="example">بعتُ</span> و<span class="example">اشتريتُ</span>؛ فكما أن «بعتُ» جملة فعلية خبرية من حيث اللفظ ولكن الشرع جعلها أو وضعها لتكون جملة إنشائية لإنشاء البيع ولإنشاء العقد، فالحمدلة من هذا القبيل.</p>
+
+            <p>لكن الشيخ يقول:</p>
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «واستشكل بأنه لا يمكن من العبد أن ينشئ اختصاص الله بالمحامد أو استحقاقه إياها»</blockquote>
+
+            <p>هذا الاستشكال من الشيخ ليترتب عليه بيان مفهوم الحمد على الحقيقة؛ أي ليس المقصود أن هذا إشكال حقيقي بالفعل وارد على جملة الحمدلة، بل تمهيد على طريقة <span class="term">الفنقلة</span>. يقول الشيخ: قلتم إن جملة الحمد إنشائية من حيث المعنى، أو أنها موضوعة شرعاً لإنشاء المعنى فتكون صيغة لفظية إنشائية باعتبار مراد الشارع أو وضع الشارع، لكن ما معناها في هذه الحالة؟ الذي يتبادر أن العبد ينشئ الحمد، لكن ما معنى إنشاء الحمد؟ مفهوم الحمدلة: الحمد مختص بالله؛ فهل معنى هذا أن <span class="example-bad">العبد ينشئ اختصاص الله بالمحامد أو ينشئ استحقاقه لهذه المحامد</span>؟ هذا كلام مشكل ولا يستقيم.</p>
+
+            <h3 class="subsection-title">
+                <span>٤. تحرير المراد بالفرق بين «مضمون الجملة» و«مفهوم الجملة» وحل الإشكال</span>
+                <span class="time-badge">00:56:40</span>
+            </h3>
+
+            <p>هذا الإشكال أورده الشيخ ليوضح المراد بالضبط من كونها إنشائية. وفي هذا المقام يقال الآتي: نحن في الجملة لدينا ما يسمى <span class="term">مفهوم الجملة</span>، ولدينا في مقابل مفهوم الجملة ما يسمى بـ<span class="term">مضمون الجملة</span>؛ فأنا أقول مثلاً: <span class="example">قام زيد</span>، <span class="example">زيد عالم</span>، وفي هذه الجملة مضمون ومفهوم.</p>
+
+            <p><strong>مضمون الجملة:</strong> هو المعنى الأساسي فيها الذي يمكن أن نعبر عنه كما يقال بالمصدر؛ يعني مثلاً: <span class="example">قام زيد</span>، <span class="example">علم زيد</span>، <span class="example">زيد عالم</span>، مضمون الجملة — أي ما سيقت الجملة لإثباته — هو المصدر الذي يمكن أن نعبر عنه مثلاً بـ«علم زيد»، هذا مضمون الجملة. ومضمون الجملة في قولي <span class="example">قام زيد</span>: قيام زيد. ومضمون الجملة في قولي <span class="example">ضرب زيد عمراً</span>: ضرب زيد. وفي <span class="example">ضُرِب عمرو</span>: ضرب عمرو، لكن باعتبار أن عمراً مضروب، على تأويل كونه موصوفاً باسم المفعول.</p>
+
+            <p>لكن على أي حال مفهوم الجملة شيء ومضمون الجملة شيء آخر. وحتى نتعامل مع العبارات بهذا النحو: مضمون الجملة هو المصدر المتصيد المأخوذ من مادة الإخبار في هذه الجملة، مادة الإسناد في هذه الجملة؛ أو المصدر المتصيد الذي تقع الإضافة بينه وبين المحكوم عليه، كما قلنا مثلاً هنا في «قام زيد»: المحكوم به القيام والمحكوم عليه زيد، وفي «زيد قام» حكمنا على زيد بأنه قام، فنشتق مصدراً أو ننتزعه من مادة الفعل هنا ونعبر عنه بالقيام ونضيفه إلى الفاعل، فنقول «قيام زيد» على سبيل المثال.</p>
+
+            <p>وهل من شرطه أن يكون دائماً على نحو هذه الجملة المجردة؟ لا، باعتبار مفهوم الجملة؛ فعلى سبيل المثال لدينا أحياناً في الجملة حال كما في جملة البسملة، ففي جملة البسملة أنا أقول: <span class="example">أبتدئ مستعيناً</span>، فمضمون جملة البسملة: استعانتي في تأليفي ببسم الله، هذا هو المضمون الذي أريد إثباته؛ كأني أقول: هنا فائدة جوهرية في الجملة الخبرية تؤخذ من الحال، أو تؤخذ من الفعل والفاعل والمبتدأ والخبر على النحو الذي سلف. فإذا كانت جملة من فعل وفاعل نأخذ المصدر ونضيفه إلى الفاعل مثلاً: قيام زيد، علم زيد؛ وإذا كانت هناك معانٍ أخرى أفادتها المفاعيل مثلاً أو الأحوال ونحو ذلك فنراعي هذا، ففي الحال مثلاً نقول إن المدار على نحو <span class="example">سرت راكباً</span>، فمضمون الجملة هو ركوبي في المسير؛ والمقصود هنا محتوى الجملة الذي يراد إيصاله، هذا هو مضمون الجملة.</p>
+
+            <p><strong>أما مفهوم الجملة:</strong> فهو ثبوت ذلك المضمون؛ فأنا أقول مثلاً: «قيام زيد» هذا مضمون الجملة، لكن «قيام زيد ثابت» الذي أفادته الجملة نفسها بمراعاة الإسناد، نقول: هذا مفهوم الجملة.</p>
+
+            <div class="callout callout-navy">
+                <span class="callout-title">
+                    <span>تحرير اصطلاحي: الفرق بين مضمون الجملة ومفهوم الجملة</span>
+                    <span class="time-badge">00:56:40</span>
+                </span>
+                <p><strong>مضمون الجملة:</strong> هو المصدر المتصيد المأخوذ من مادة الإسناد والمضاف إلى المحكوم عليه (مع مراعاة القيود المؤثرة كالأحوال والمفاعيل عند الحاجة)؛ ففي «قام زيد» المضمون هو «قيام زيد»، وفي «الحمد لله» المضمون هو «اختصاص الله بالمحامد» أو «استحقاقه لها».</p>
+                <p><strong>مفهوم الجملة:</strong> هو ثبوت ذلك المضمون (إسناد الثبوت إليه)؛ ففي «قام زيد» المفهوم هو «ثبوت قيام زيد»، وفي «الحمد لله» المفهوم هو «ثبوت ذلك الاختصاص لله».</p>
+            </div>
+
+            <p>فما أثر هذا على هذه المسألة؟ فيما قاله الشيخ: «واستشكل بأنه لا يمكن من العبد أن ينشئ اختصاص الله بالمحامد أو استحقاقه إياها»؛ يعني كأن المستشكل يقول: أنا لا أتصور أن هناك معنى صحيحاً فيما إذا حملنا الحمدلة على كونها إنشائية أو قلنا بإنشائية جملة الحمدلة. قال الدسوقي:</p>
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «وأجيب بأن المراد بكونها إنشائية أنها لإنشاء الثناء بمضمونها لا أنها لإنشاء مضمونها»</blockquote>
+
+            <p>هذا اعتراض، والجواب عن هذا الاعتراض ببيان المراد؛ يعني كأن المجيب يقول: ما فهمته أيها المستشكل لم يكن مرادنا، بل مرادنا كذا وكذا؛ فهذا <span class="term">جواب بتحرير المراد</span> كما يقال في آداب البحث. وكأن الشيخ يقول: مضمون جملة الحمدلة استحقاق الله للمحامد، هذا مضمونها، لكن المراد من جملة الحمدلة هو إثبات هذا المفهوم أو إنشاء الثناء بمضمونها، لا إنشاء هذا المضمون لأن المضمون مسلَّم أنه يستحيل إنشاؤه. فكأنه يقول: اختلط عليك أيها المستشكل الفرق بين مضمون جملة الحمد ومفهوم جملة الحمد؛ فمضمون جملة الحمد لا يراد إنشاؤه بجملة الحمد.</p>
+
+            <p>ثم قال الدسوقي:</p>
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «ومضمون هذه الجملة الاختصاص المذكور إن قدر الخبر من مادة الاختصاص، أو الاستحقاق المذكور إن قدر من مادة الاستحقاق»</blockquote>
+
+            <p>فنقول إذاً: مضمون جملة الحمد اختصاص الله بالمحامد، أو استحقاق الله لتلك المحامد. فالإنشاء الذي قلناه في جملة الحمد لم يتعلق بالمضمون، بل تعلق بالمفهوم. قال:</p>
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «وأما مفهومها فهو ثبوت ذلك الاختصاص لله. وظاهر أن المضمون المذكور لا يمكن من العبد إنشاؤه، بخلاف الثناء بمضمونها، أي ذكر تلك الجملة والإتيان بها، فهو ممكن»</blockquote>
+
+            <p>فإذاً إنشاء الثناء يعني إنشاء مفهوم جملة الحمد، ومفهوم جملة الحمد هو ثبوت ذلك الاختصاص لله ونحو ذلك. لأن الثناء بمضمونها يتوقف على أن يتلفظ العبد بجملة الحمدلة؛ أما مضمونها فلم تُسق جملة الحمدلة لإنشاء المضمون لأنه كما هو ظاهر ثابت في نفس الأمر والواقع.</p>
+
+            <p>ثم ختم فقال:</p>
+            <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «وعلى هذا فحمد الشارح هو الإتيان بتلك الجملة»</blockquote>
+
+            <p>المعبر عنه بإنشاء مفهوم جملة الحمد، وهو بعبارة ثالثة: إنشاء الثناء بجملة الحمد. فكأني أقول هكذا: أنا أريد أن أنشئ ثناءً، وإنشاء الثناء هذا يكون بالذكر وبالتلفظ والإتيان بجملة الحمد، فأكون منشئاً لمفهوم جملة الحمد الذي هو ثبوت ذلك الحمد بمعنى أنه ثناء بمضمون ذلك الحمد. فقوله: «وعلى هذا فحمد الشارح» — الذي هو المفسر بكونه إنشاءً — «هو الإتيان بتلك الجملة» على النحو الذي سار: الإتيان بها، ذكرها، التلفظ بها، كتابتها، لا إنشاء نفس مضمون الجملة؛ فنُقدّر لفظ «مضمون» لأن هذا هو الذي سيق له الكلام.</p>
+
+            <div class="dialectic-flow">
+                <div class="dialectic-title">
+                    <span>مسار المناظرة في استشكال إنشائية جملة الحمدلة</span>
+                    <span class="time-badge">00:55:21</span>
+                </div>
+                <div class="dialectic-item role-obj">
+                    <span class="dialectic-role">الاستشكال (الاعتراض)</span>
+                    <div class="dialectic-body">لا يمكن من العبد أن ينشئ اختصاص الله بالمحامد أو استحقاقه إياها، فكيف تكون جملة الحمدلة إنشائية؟</div>
+                </div>
+                <div class="dialectic-item role-ans">
+                    <span class="dialectic-role">الجواب بتحرير المراد</span>
+                    <div class="dialectic-body">المراد بكونها إنشائية أنها لإنشاء الثناء بمضمونها لا لإنشاء مضمونها؛ فالمضمون (الاختصاص أو الاستحقاق) يستحيل إنشاؤه وهو ثابت في نفس الأمر، أما مفهومها (ثبوت ذلك الاختصاص لله) وإنشاء الثناء بمضمونها — أي ذكر تلك الجملة والإتيان بها — فممكن، وعليه فحمد الشارح هو الإتيان بتلك الجملة.</div>
+                </div>
+            </div>
+
+            <p>وصلى الله على سيدنا محمد وعلى آله وصحبه أجمعين.</p>
+        </section>
+
+        <section id="sec-5">
+            <h2 class="section-title">
+                <span>خامساً: الأسئلة العلمية واستفسارات الطلبة</span>
+                <span class="time-badge">01:07:34</span>
+            </h2>
+
+            <div class="qa-box">
+                <div class="qa-title">
+                    <span>السؤال الأول: سبب عدول الدسوقي إلى حدّ الخبر دون رسمه، وشموله للقضايا الكاذبة والممتنعة</span>
+                    <span class="time-badge">01:07:42</span>
+                </div>
+                <div class="qa-question">
+                    <strong>السؤال:</strong> ذكر الدسوقي أن حد الخبر هو «ما يتحقق مدلوله بدون ذكر داله»، فلماذا عدل عن التعريف المشهور وهو «ما يحتمل الصدق والكذب»؟ ثم أليس هذا التعريف غير جامع لأن عندنا أخباراً عن قضايا كاذبة لا يتحقق مدلولها حتى ولو لم نذكر دالها، وعلى فرض أن المراد ما يمكن أن يتحقق مدلوله، فعندنا أخبار عن قضايا ممتنعة مثل «شريك الباري موجود» وفيها احتمال صدق وكذب ومع ذلك لا يتحقق مدلولها؟
+                </div>
+                <div class="qa-answer">
+                    <p>نعم. العدول هنا لمناسبة التفريق بين الخبر والإنشاء من حيث الحاجة إلى اللفظ وعدم الحاجة إلى اللفظ. والذي قيل في نحو هذا المقام — وهذا أظن سيذكره الشيخ لاحقاً في تعريف الخبر — أن الخبر له تعريف <span class="term">رسمي</span> كما يقال وتعريف <span class="term">حدّي</span>؛ فتعريفه الرسمي هو «ما يحتمل الصدق والكذب»، وهذا أمر يتصف به الخبر لأن الخبر كما قيل عبارة عن حكاية، أو كما عبر الشيخ يتحقق مدلوله بدون لفظ، ولأن الخبر كذلك فهو يحتمل الصدق والكذب. فالعدول هنا عدول إلى الحد لا الرسم، أو اكتفاء بذكر الحد لا الرسم، والحاجة إليه ماسة في هذا المقام لأن الكلام في الحاجة إلى اللفظ فيما يتعلق بالإنشاء وعدم الحاجة إلى اللفظ فيما يتعلق بالخبر.</p>
+                    <p>أما أن التعريف غير جامع: فالمسائل المذكورة هنا ذكرتها بعض الكتب البلاغية ونحوها في شأن ما لا يمكن تحققه؛ فتعريف الخبر بحيث يكون شاملاً للخبر الصادق والكاذب يمكن أن يجري فيه شيء من التأويل حتى ندخل الأخبار الكاذبة، لأن الخبر الكاذب على الأقل في دعوى صاحبه تحقق مدلوله بدون اللفظ ثم جاء الخبر حكاية عنه، فعلى الأقل يمكن أن يُكتفى بهذه الدعوى لتصحيح الخبر.</p>
+                </div>
+            </div>
+
+            <div class="qa-box">
+                <div class="qa-title">
+                    <span>السؤال الثاني: معنى عبارة «الإخبار عن حصول الشيء ليس ذلك الشيء» ومثال الخبر</span>
+                    <span class="time-badge">01:10:38</span>
+                </div>
+                <div class="qa-question">
+                    <strong>السؤال:</strong> في قول الدسوقي: «ولا يقال: الإخبار عن حصول الشيء ليس ذلك الشيء، لأنا نقول: لا نسلم أنه كذلك» لأنه قد يكون الإخبار عن الشيء من جزئياته؛ فالعبارة غير واضحة، إذ إن الإخبار عن حصول الشيء لا بد أن يكون غير الشيء نفسه لأن عندنا الشيء وحكايته، وحكايته تحمل معنى زائداً عن الشيء نفسه. ثم إنه مثّل بقولنا «الخبر يحتمل الصدق والكذب»، وأنا أفهم أن الإخبار عن الخبر هو قولي: «الخبر يحتمل الصدق والكذب»، فقولي هو الموضوع و«الخبر يحتمل الصدق والكذب» هو المحمول، فهذا غير مفهوم الخبر، فما المراد؟ وكيف نصيغ العبارة صياغة تسلم من الخدش؟
+                </div>
+                <div class="qa-answer">
+                    <p>صحيح، صحيح. لو ركزنا في المقصود من البحث أولاً، ثم نظرنا هل تنطبق العبارة عليه أم لا: الإشكال ورد على جملة الحمدلة؛ الشيخ قال في البداية إنها كافية في تحقيق المقصود من الحمد. وبعد ذلك لما أورد الإشكال، فحاصل هذا الإشكال أن قول القائل «الحمد لله» لا يعني اتصاف القائل بكونه حامداً — مسلماً أن هذا هو المراد — أي كما عبّر غير المصنف: الإخبار عن أمر لا يستلزم اتصاف المخبر بذلك الأمر.</p>
+                    <p>فهنا المقصود من الكلام أني حين أقول «الحمد لله» هل يعني هذا اتصافي بمضمون هذا الخبر أو بأني حامد؟ وهل يصح أن يقال إني حامد؟ الجواب عند المصنف طبعاً: نعم. فإذا قيل له لا يلزم منه ذلك بقولهم: «الإخبار عن حصول الشيء ليس ذلك الشيء»، فالمقصود من العبارة: <span class="term">الإخبار عن حصول شيء لا يستلزم اتصاف المخبر بذلك الشيء</span>، يعني أن المخبر غير داخل في هذه القضية. هذا واضح جداً أنه المقصود؛ لأنه يريد أن يقول: خبري الذي هو «الحمد لله» يستلزم اتصافي بكوني حامداً، دون خبري الذي هو «قام زيد» فإنه لا يستلزم اتصافي بالقيام؛ فأُفرّق بين نوعين من الخبر: خبر يجعلني متصفاً بما يستلزمه هذا الخبر، وخبر لا يستلزم الاتصاف.</p>
+                    <p>ففي جملة «الخبر يحتمل الصدق والكذب» — وهي العبارة فيها إشكال أنا أتفق معك في ذلك، لكن نلتفت إلى هذا المقصود ثم نؤول عبارة الشيخ إليها لأنه واضح جداً أن هذا هو المقصود — فحين يقول <span class="example">الخبر يحتمل الصدق والكذب</span>، فمن مصاديق الخبر «قام زيد» و«لم يقم» ونحو ذلك، ومن مصاديق الخبر أيضاً نفس هذه الجملة وهي «الخبر يتصف بالصدق والكذب»؛ أي كأني أقول: «الخبر يحتمل الصدق والكذب» يدخل فيه جميع الأخبار بما فيها هذا الخبر نفسه الذي عُبّر به عن هذه القضية، فهو متصف أيضاً باحتمال الصدق والكذب؛ فنبني عبارة الشيخ على هذا المقصود.</p>
+                    <p>وعند إعادة الصياغة نقول مثلاً: <span class="term">الإخبار عن حصول شيء لا يستلزم الاتصاف به</span>. وإن حُمل المراد بالإخبار على القول الحاكي عن الخبر، فعبارة الدسوقي: «الإخبار عن حصول الشيء ليس ذلك الشيء» يصح كلامه بها أيضاً؛ لكن واضح جداً أن المراد أمر آخر، وكأن الشيخ تسامح في العبارة، وهذه العبارة دارجة في الكتب فكأنهم تناقلوها دون تحرير والله أعلم، ويمكن أن يُعبّر عن المعنى المقصود بعبارة تسلم عن الخدش كما يقال.</p>
+                </div>
+            </div>
+
+            <div class="callout callout-sheikh">
+                <span class="callout-title">
+                    <span>تنبيه منهجي حول العبارات المتناقلة في الحواشي</span>
+                    <span class="time-badge">01:16:19</span>
+                </span>
+                <p>قد تجري في الكتب والحواشي عبارات متناقلة يتسامح العلماء في صياغتها الحرفية اعتماداً على وضوح المقصود العلمي، كعبارة «الإخبار عن حصول الشيء ليس ذلك الشيء»؛ فالطالب المحقق يتبين أولاً المقصود العلمي الذي سيق له الاستدلال، ثم يؤول العبارة عليه أو يصوغها بعبارة تسلم عن الخدش.</p>
+            </div>
+
+            <div class="qa-box">
+                <div class="qa-title">
+                    <span>السؤال الثالث: وجه كون «مستعيناً» في البسملة إنشاءً لا خبراً عند الدسوقي</span>
+                    <span class="time-badge">01:17:16</span>
+                </div>
+                <div class="qa-question">
+                    <strong>السؤال:</strong> لم يرتضِ الدسوقي القول في البسملة إنها خبرية لفظاً وإنشائية معنى، ويرى أن بعضها خبري وبعضها إنشائي (لفظة «مستعيناً»)، ولكن كيف تكون «مستعيناً» إنشائية مع أني أخبر عن نفسي أنني مستعين، وهذا حسب تعريفه قد يتحقق بدون تلفظ؛ إذ يمكن أن أستعين بالله وأبدأ مستعيناً من غير تلفظ، أم إن المراد بها «أطلب الاستعانة» بدلالة الألف والسين والتاء على الطلب؟
+                </div>
+                <div class="qa-answer">
+                    <p>نعم، هذا كلامك ككلام من يرى أن البسملة خبرية لفظاً ومعنى، وأن المتلفظ بالبسملة مخبر بأنه مبتدئ ومخبر بأنه في ابتدائه مستعين. لكن الشيخ وكثير من الأئمة لما قرروا ذلك قالوا: الاستعانة هنا <span class="term">طلب للعون</span> كما هو تفسيرها اللفظي — بدلالة الألف والسين والتاء على الطلب، يعني: أبتدئ طالباً العون — فهذه الاستعانة فيها نوع دعاء أو نوع طلب، بل هي طلب بحد ذاته. فكأنه يقول: لا يمكن للمبسمل أن يدعي أنه قد وقعت الإعانة له بالفعل في البسملة لأن هذا فيه دعوى لا يمكن أن تقع، لكن أن يقول: أنا في عملي هذا طلبت العون فهذا صحيح.</p>
+                    <p>وخاصة إذا قيل إنه أوقع البسملة في ابتداء هذا الفعل؛ فهذه الاستعانة — أي طلب العون مع تلفظه — لم تقع قبل تلفظه بالبسملة، فيصدق عليها تعريف الإنشاء من هذه الناحية، إذ ما وقع مفهومها إلا بهذا اللفظ، ولم تكن حاصلة من قبل، فليس فيها حكاية نسبة.</p>
+                </div>
+            </div>
+
+            <div class="qa-box">
+                <div class="qa-title">
+                    <span>السؤال الرابع: اجتماع لام الاستحقاق ولام الاختصاص في «الحمد لله»، وضابط لام الملك</span>
+                    <span class="time-badge">01:20:54</span>
+                </div>
+                <div class="qa-question">
+                    <strong>السؤال:</strong> ذكرتم أن لام الاستحقاق تقع بين الذات والمعنى، ولام الاختصاص تقع فيما لا يصح أن يُملك؛ فهل يمكن أن تجتمعا في مثل «الحمد لله» حيث تقع اللام بين ذات ومعنى ولا يصح أن يُملك إذا حُمل الحمد على القديم؟ وهل يُشترط في لام الملك أن تقع بين ذاتين؟
+                </div>
+                <div class="qa-answer">
+                    <p>نعم صحيح، صحيح؛ إذا حُمل الحمد على القديم فلا يصح أن يُملك (فيجتمع فيه الاستحقاق والاختصاص). ومعنى هذا أنه يمكن أن يُستدرك على ما مر أنه ليس من شرط لام الملك أو الاختصاص أن تقع بين ذاتين، بل الشرط في لام الملك فقط أن تقع على ما يصح أن يَملك ويكون مصاحبها يصح أن يُملك، فهذا هو الضابط فيها. يعني ليس الشرط أن تكون بين ذاتين، لكن المراد إذا ما وقعت هذه العبارة في كتب القوم — «تقع بين ذاتين» — أن تقع بين شيئين: الأول يصح أن يُملك والثاني يصح أن يَملك.</p>
+                </div>
+            </div>
+
+            <div class="callout callout-gold">
+                <span class="callout-title">
+                    <span>تنقيح الضابط الكلي في معاني لام الجر</span>
+                    <span class="time-badge">01:21:57</span>
+                </span>
+                <p>ليس الشرط في لام الملك أو الاختصاص هو الوقوع بين ذاتين باعتبار الذاتية المحضة؛ وإنما الضابط في <span class="term">لام الملك</span> أن يكون مدخولها ممن يصح أن يَملك ومصاحبها مما يصح أن يُملك (وهو المراد بقولهم: بين ذاتين)، وإذا اختل أحد الأمرين كانت اللام للاختصاص، وإذا وقعت بين معنى وذات صلحت للاستحقاق، وقد تجتمع مع الاختصاص إذا لم يصح تملك المعنى كالحمد القديم.</p>
+            </div>
+        </section>
+
+        <section id="sec-summary">
+            <h2 class="section-title">سادساً: الملخص العلمي المركز</h2>
+            <div class="summary-block">
+                <div class="summary-axis">
+                    <span class="summary-axis-title">المحور الأول: تحقيق الخبر والإنشاء في جملة البسملة</span>
+                    <ul>
+                        <li><strong>منشأ الخلاف:</strong> ظاهر التقدير في البسملة (<span class="example">أؤلف بسم الله</span>) إخبار بحكاية نسبة واقعة، بينما المقصود منها طلب التبرك والاستعانة، وهو معنى إنشائي يوقع النسبة باللفظ.</li>
+                        <li><strong>مذهب الدسوقي:</strong> لم يرتضِ القول المشهور إن البسملة خبرية لفظاً إنشائية معنى؛ بل فرّق الجملة إلى <span class="term">مقيد</span> («أؤلف») وهو خبر لأن مدلوله يتحقق بدون ذكر داله، و<span class="term">قيد</span> («مستعيناً أو متبركاً» حالاً) وهو إنشاء لأن مدلوله يتحقق بذكر داله فقط، وبذلك يسقط استشكال كونها إنشائية أو خبرية.</li>
+                        <li><strong>دفع إلحاق الكل بالإنشاء:</strong> لا يصح جعل الجملة بتمامها إنشائية تبعاً لإنشاء المتعلق؛ لأن الحال <span class="term">فضلة</span>، وحكم الجملة إنما يُبنى على العمدة (الفعل والفاعل أو المبتدأ والخبر) لا على الفضلات.</li>
+                    </ul>
+                </div>
+                <div class="summary-axis">
+                    <span class="summary-axis-title">المحور الثاني: معاني اللام و«أل» وتقدير الخبر في الحمدلة</span>
+                    <ul>
+                        <li><strong>معاني لام الجر:</strong> تأتي للاستحقاق (بين معنى وذات)، وللاختصاص (حيث لا يصح التملك من المدخول أو المصاحب)، وللملك (حيث يصح في المدخول أن يَملك وفي المصاحب أن يُملك)، وقد يجتمع الاستحقاق والاختصاص في نحو الحمد القديم.</li>
+                        <li><strong>أثر معاني «أل» في تقدير الخبر:</strong> على العهد إن أُريد حمد الله لنفسه قُدر الخبر من الاختصاص أو الاستحقاق وامتنع الملك لأن القديم لا يُملك (إلا بتأويل رجوع المحامد إليه)؛ وإن أُريد حمد من يعتد به (الله وأنبياؤه وأولياؤه) جازت المواد الثلاث لأن الهيئة المجتمعة من قديم وحادث تُنَزَّل منزلة الحادث اعتباراً فيتعلق بها الملك. وكذلك تجوز المواد الثلاث إذا كانت «أل» للاستغراق أو الجنس.</li>
+                    </ul>
+                </div>
+                <div class="summary-axis">
+                    <span class="summary-axis-title">المحور الثالث: تحقيق الخبر والإنشاء في الحمدلة والفرق بين المضمون والمفهوم</span>
+                    <ul>
+                        <li><strong>الوجه الأول (خبرية لفظاً ومعنى):</strong> يصح بقاء الحمدلة على الخبرية لفظاً ومعنى مع حصول الثناء بها؛ ولا يُعترض بأن الإخبار عن الشيء ليس ذلك الشيء، لأن ذلك إنما يصح إذا لم يكن الإخبار من جزئيات المخبر عنه (كـ«قام زيد»)، بخلاف ما كان من جزئياته (كـ«الخبر يحتمل الصدق والكذب» و«الحمد لله»، لصدق تعريف الحمد عليه).</li>
+                        <li><strong>الوجه الثاني (إنشائية معنى):</strong> يصح أن تكون إنشائية، ودُفع استشكال أن العبد لا ينشئ اختصاص الله بالمحامد بالتفريق بين <span class="term">مضمون الجملة</span> (المصدر المتصيد: الاختصاص أو الاستحقاق، وهو ثابت يستحيل إنشاؤه) و<span class="term">مفهوم الجملة</span> (ثبوت ذلك الاختصاص لله)؛ فالمراد إنشاء الثناء بمضمونها — أي ذكر الجملة والإتيان بها — لا إنشاء نفس مضمونها.</li>
+                    </ul>
+                </div>
+                <div class="summary-axis">
+                    <span class="summary-axis-title">المحور الرابع: محصلات الأسئلة العلمية الملحقة بالدرس</span>
+                    <ul>
+                        <li>عدول الدسوقي إلى «ما يتحقق مدلوله بدون ذكر داله» عدول إلى الحد دون الرسم («ما يحتمل الصدق والكذب») لبيان حاجة الإنشاء إلى اللفظ دون الخبر، ويدخل الخبر الكاذب بتأويل تحقق مدلوله في دعوى صاحبه.</li>
+                        <li>الصياغة السالمة من الخدش للاعتراض في الحمدلة هي: «الإخبار عن حصول شيء لا يستلزم الاتصاف به».</li>
+                        <li>وجه إنشائية «مستعيناً» أن المراد بها طلب العون المقارن للتلفظ، لا الإخبار بوقوع الإعانة فعلاً.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="sec-quiz">
+            <h2 class="section-title">سابعاً: اختبر فهمك</h2>
+
+            <details class="quiz-item">
+                <summary>١. كيف خالف الإمام الدسوقي القول المشهور في خبرية البسملة وإنشائيتها؟ وكيف رفع الإشكالين الواردين؟</summary>
+                <div class="quiz-answer">
+                    <p>لم يرتضِ القول بأن البسملة بتمامها خبرية لفظاً وإنشائية معنى؛ بل فرّق أجزاء الجملة المقدرة («أؤلف مستعيناً بسم الله») إلى <span class="term">مقيد</span> وهو الفعل «أؤلف» فهو خبر لصدق حد الخبر عليه (تحقق التأليف خارجاً بدون ذكر داله)، و<span class="term">قيد</span> وهو الحال «مستعيناً» فهو إنشاء لصدق حد الإنشاء عليه (عدم تحقق طلب الاستعانة إلا بذكر داله). وبذلك سقط استشكال كونها إنشائية لتحقق التأليف بدون ذكر «أؤلف»، وسقط استشكال كونها خبرية لأن الاستعانة لا يتحقق مدلولها بدون ذكر اللفظ الدال عليها.</p>
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٢. لماذا ردّ الدسوقي القول بأن جملة البسملة بتمامها إنشائية تبعاً لإنشاء المتعلق؟</summary>
+                <div class="quiz-answer">
+                    <p>لأن المتعلق المعبّر عنه بلفظ «مستعيناً» أو «متبركاً» وقع <span class="term">حالاً</span>، والحال في النحو <span class="term">فضلة</span> وليس ركناً عمدة في الكلام؛ وحكم الجملة بالخبرية أو الإنشائية إنما يدور على العمدة (المسند والمسند إليه / الفعل والفاعل)، لا على الفضلات كالأحوال والمفاعيل.</p>
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٣. متى يمتنع تقدير الخبر في «الحمد لله» من مادة المِلك، ومتى يصح تقديره من المواد الثلاث؟</summary>
+                <div class="quiz-answer">
+                    <p>يمتنع تقدير الخبر من مادة المِلك (بكسر الميم على الحقيقة) إذا جُعلت «أل» للعهد وأُريد بالمعهود <span class="term">حمد الله لنفسه فقط</span>؛ لأن حمد الله قديم والقديم لا يدخل تحت القدرة فلا يُملك (إلا بتأويل أن المراد رجوع المحامد كلها إليه). ويصح تقدير الخبر من المواد الثلاث (المِلك والاختصاص والاستحقاق) إذا أُريد بالمعهود <span class="term">حمد من يعتد به</span> (لأن الهيئة المجتمعة من قديم وحادث تُنَزَّل منزلة الحادث اعتباراً فيتعلق بها الملك)، وكذا إذا جُعلت «أل» للاستغراق أو للجنس.</p>
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٤. كيف دفع الدسوقي اعتراض أن الإخبار في «الحمد لله» لا يحصل به الثناء استناداً إلى قاعدة «الإخبار عن حصول الشيء ليس ذلك الشيء»؟</summary>
+                <div class="quiz-answer">
+                    <p>منع الدسوقي إطلاق هذه القاعدة وفصّل: بأن الإخبار عن الشيء إنما لا يكون ذلك الشيء إذا لم يكن الإخبار من جزئيات المخبر عنه (نحو «قام زيد»، فإن الإخبار بالقيام ليس من جزئيات القيام)؛ أما إذا كان الإخبار من جزئيات المخبر عنه فلا يكون كذلك (نحو «الخبر يحتمل الصدق والكذب»)، و«الحمد لله» من هذا القبيل لصدق تعريف الحمد (الثناء بخير) على نفس الإخبار به، فيكون ثناءً.</p>
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٥. ما الفرق بين «مضمون الجملة» و«مفهوم الجملة» الذي حُلّ به استشكال إنشائية الحمدلة؟</summary>
+                <div class="quiz-answer">
+                    <p><span class="term">مضمون الجملة</span> هو المصدر المتصيد من مادة الإسناد والمضاف إلى المحكوم عليه (وهو هنا اختصاص الله بالمحامد أو استحقاقه لها)، وهذا لا يمكن للعبد إنشاؤه؛ أما <span class="term">مفهوم الجملة</span> فهو ثبوت ذلك الاختصاص لله. والمراد بكون الحمدلة إنشائية أنها لإنشاء الثناء بمضمونها — أي الإتيان بتلك الجملة والتلفظ بها وكتابتها — لا لإنشاء نفس مضمونها.</p>
+                </div>
+            </details>
+        </section>
+
+        <div class="closing-box">
+            <p>تقريباً هذه المباحث اللفظية التي نكتفي بها في بداية الكتاب المتعلقة بالبسملة والحمد، وفي مباحث تتعلق بالحمد ستأتي في صلب الكتاب إن شاء الله تعالى.</p>
+            <p>في أمان الله، والدعاء مسؤول من الجميع.</p>
+        </div>
+
+        <nav class="lesson-nav no-print" aria-label="التنقل بين الدروس">
+            <a href="01.html">→ الدرس السابق (01)</a>
+            <a href="#top">العودة لأعلى الدرس</a>
+            <a href="03.html">الدرس التالي (03) ←</a>
+        </nav>
+    </main>
+    <footer>
+        <span>تفريغ علمي للدرس الثاني من شرح كتاب «أم البراهين (شرح الإمام السنوسي على الصغرى بحاشية الدسوقي)»</span>
+        <button type="button" class="btn no-print" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">العودة إلى الأعلى</button>
+    </footer>
+</div>
+<script>
+    window.addEventListener('scroll', () => {
+        const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
+        const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+        document.getElementById('progressBar').style.width = scrolled + '%';
+    });
+    function readPreference(key) {
+        try { return localStorage.getItem(key); } catch (_) { return null; }
+    }
+    function savePreference(key, value) {
+        try { localStorage.setItem(key, String(value)); } catch (_) {}
+    }
+    function toggleTheme() {
+        const html = document.documentElement;
+        const btn = document.getElementById('btnTheme');
+        if (html.getAttribute('data-theme') === 'dark') {
+            html.removeAttribute('data-theme'); savePreference('lessonTheme', 'light'); btn.textContent = 'الوضع الليلي ☾'; btn.classList.remove('active');
+        } else {
+            html.setAttribute('data-theme', 'dark'); savePreference('lessonTheme', 'dark'); btn.textContent = 'الوضع النهاري ☀'; btn.classList.add('active');
+        }
+    }
+    let currentFontSize = 19;
+    const savedSize = Number(readPreference('lessonFontSize'));
+    if (savedSize >= 15 && savedSize <= 26) currentFontSize = savedSize;
+    document.documentElement.style.setProperty('--font-size-base', currentFontSize + 'px');
+    if (readPreference('lessonTheme') === 'dark') toggleTheme();
+    function changeFontSize(delta) {
+        currentFontSize = Math.min(26, Math.max(15, currentFontSize + delta));
+        savePreference('lessonFontSize', currentFontSize);
+        document.documentElement.style.setProperty('--font-size-base', currentFontSize + 'px');
+    }
+    let printQuizStates = null;
+    window.addEventListener('beforeprint', () => {
+        if (printQuizStates !== null) return;
+        printQuizStates = Array.from(document.querySelectorAll('details.quiz-item'), el => [el, el.open]);
+        printQuizStates.forEach(([el]) => { el.open = true; });
+    });
+    window.addEventListener('afterprint', () => {
+        if (printQuizStates === null) return;
+        printQuizStates.forEach(([el, wasOpen]) => { el.open = wasOpen; });
+        printQuizStates = null;
+    });
+</script>
+</body>
+</html>
