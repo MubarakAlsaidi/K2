@@ -1582,7 +1582,7 @@
 
     <footer>
         <span>تفريغ علمي للدرس الثاني من شرح كتاب «أم البراهين (شرح الإمام السنوسي على الصغرى بحاشية الدسوقي)»</span>
-        <button type="button" class="btn no-print" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">العودة إلى الأعلى ↑</button>
+        <div class="toolbar-group no-print">     <span id="lessonNav" class="toolbar-group"></span>     <button type="button" class="btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">العودة إلى الأعلى ↑</button> </div>
     </footer>
 </div>
 
@@ -1794,6 +1794,29 @@
             }
         } catch (e) {}
         updateReadingState();
+    })();
+    // إنشاء أزرار التنقل بين الدروس تلقائياً حسب اسم الملف
+    (function setupLessonNav() {
+        const totalLessons = 54;
+        const navWrap = document.getElementById('lessonNav');
+        const match = window.location.pathname.match(/(\d+)(?:\.html)?\/?$/i);
+        if (!navWrap || !match) return;
+
+        const current = parseInt(match[1], 10);
+        const pad = n => String(n).padStart(2, '0');
+        const toAr = s => String(s).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+
+        let buttons = '';
+        if (current > 1) {
+            const prev = pad(current - 1);
+            buttons += `<a href="${prev}.html" class="btn">→ الدرس السابق (${toAr(prev)})</a>`;
+        }
+        buttons += `<a href="index.html" class="btn">فهرس الدروس</a>`;
+        if (current < totalLessons) {
+            const next = pad(current + 1);
+            buttons += `<a href="${next}.html" class="btn">الدرس التالي (${toAr(next)}) ←</a>`;
+        }
+        navWrap.innerHTML = buttons;
     })();
 </script>
 </body>
