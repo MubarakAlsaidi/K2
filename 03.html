@@ -1,0 +1,1914 @@
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدرس الثالث: استثناء الحمد في مسألة الإخبار، وشرح خطبة الكتاب من «الواسع الجود» إلى «الغني القدوس» | شرح أم البراهين</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* 1. الوضع النهاري */
+        :root {
+            --bg-paper: #FAF7F0;
+            --bg-card: #FFFFFF;
+            --bg-soft: #FCFBF7;
+            --bg-callout-navy: #F2F5FA;
+            --bg-callout-gold: #F8F3E6;
+            --bg-callout-sheikh: #EFF6F5;
+            --navy-deep: #1B365D;
+            --navy-medium: #2C4C7E;
+            --gold-muted: #B89342;
+            --gold-light: #DFC994;
+            --teal-sheikh: #1F5E5B;
+            --border-sheikh: #BBD8D5;
+            --green-quran: #184A35;
+            --bg-quran: #F2F7F4;
+            --border-quran: #D5E6DC;
+            --brown-ex: #7D4E1D;
+            --bg-ex: #FDF8EE;
+            --border-ex: #EDE0C4;
+            --red-bad: #8E2828;
+            --bg-bad: #FDF3F3;
+            --border-bad: #ECCACA;
+            --bg-matn: #F8F5EC;
+            --bg-sharh: #F5F7FB;
+            --border-sharh: #CFDCEB;
+            --text-main: #2A2A2A;
+            --text-muted: #5A5A5A;
+            --border-subtle: #E2D9C5;
+            --bg-footer: #F4EFE4;
+            --shadow-soft: 0 4px 20px rgba(27, 54, 93, 0.06);
+            --font-size-base: 20px;
+            --line-height-base: 2.15;
+            --main-max-width: 44.5rem;
+        }
+
+        /* 2. الوضع الليلي */
+        [data-theme="dark"] {
+            --bg-paper: #12151C;
+            --bg-card: #1A1F29;
+            --bg-soft: #212734;
+            --bg-callout-navy: #1E2838;
+            --bg-callout-gold: #2A251B;
+            --bg-callout-sheikh: #192A2A;
+            --navy-deep: #90B4E8;
+            --navy-medium: #7EA5DC;
+            --gold-muted: #D4AE5C;
+            --gold-light: #6E592C;
+            --teal-sheikh: #66C2BD;
+            --border-sheikh: #2C4A49;
+            --green-quran: #7BD9AC;
+            --bg-quran: #172B23;
+            --border-quran: #284C3D;
+            --brown-ex: #F0BC7B;
+            --bg-ex: #2B241A;
+            --border-ex: #4E402B;
+            --red-bad: #F28B8B;
+            --bg-bad: #2E1D1E;
+            --border-bad: #573133;
+            --bg-matn: #242119;
+            --bg-sharh: #1D2532;
+            --border-sharh: #2E3D54;
+            --text-main: #E5E2DA;
+            --text-muted: #A4A9B4;
+            --border-subtle: #2F3746;
+            --bg-footer: #151922;
+            --shadow-soft: 0 6px 24px rgba(0, 0, 0, 0.45);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            background-color: var(--bg-paper);
+            color: var(--text-main);
+            font-family: 'Amiri', 'Noto Naskh Arabic', 'Traditional Arabic', serif;
+            font-size: var(--font-size-base);
+            line-height: var(--line-height-base);
+            padding: 2rem 1rem 4rem;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+
+        /* شريط التقدم الرفيع */
+        .progress-container {
+            position: fixed; top: 0; left: 0; width: 100%; height: 3px;
+            background: transparent; z-index: 1000;
+        }
+        .progress-bar {
+            height: 100%; width: 0%;
+            background: linear-gradient(to left, var(--gold-muted), #E5C77B);
+            transition: width 0.1s ease-out;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 14px;
+            box-shadow: var(--shadow-soft);
+        }
+
+        /* الترويسة */
+        header.lesson-header {
+            background: linear-gradient(135deg, #1B365D 0%, #10213A 100%);
+            color: #FFFFFF;
+            padding: 2.6rem 2.25rem 2.1rem;
+            text-align: center;
+            border-bottom: 4px solid var(--gold-muted);
+            border-radius: 13px 13px 0 0;
+        }
+        .series-badge {
+            display: inline-block;
+            background-color: rgba(184, 147, 66, 0.2);
+            border: 1px solid var(--gold-muted);
+            color: #DFC994;
+            padding: 0.22rem 1.1rem;
+            border-radius: 999px;
+            font-size: 0.88rem;
+            margin-bottom: 0.9rem;
+            font-family: 'Noto Naskh Arabic', serif;
+        }
+        header.lesson-header h1 {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 2.15rem;
+            font-weight: 700;
+            line-height: 1.45;
+            margin-bottom: 0.65rem;
+            color: #FFFFFF;
+        }
+        .lesson-meta {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.5rem;
+            font-size: 0.94rem;
+            color: #E0E6ED;
+            margin-top: 1rem;
+            padding-top: 0.95rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            font-family: 'Noto Naskh Arabic', serif;
+        }
+        .lesson-meta span strong { color: #DFC994; font-weight: 600; }
+
+        /* شريط الأدوات الذكي */
+        .sticky-bar {
+            position: sticky;
+            top: 0;
+            z-index: 90;
+            background-color: var(--bg-soft);
+            border-bottom: 1px solid var(--border-subtle);
+            font-family: 'Noto Naskh Arabic', serif;
+            transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+            will-change: transform;
+        }
+        .sticky-bar.toolbar-hidden {
+            transform: translateY(-100%);
+        }
+        .toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.65rem;
+            padding: 0.68rem 1.75rem;
+        }
+        .toolbar-group { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; }
+
+        .btn {
+            background-color: var(--bg-card);
+            color: var(--navy-deep);
+            border: 1px solid var(--border-subtle);
+            padding: 0.3rem 0.78rem;
+            border-radius: 7px;
+            font-family: inherit;
+            font-size: 0.83rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.18s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.32rem;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+        .btn:hover, .btn.active {
+            background-color: #1B365D;
+            color: #FFFFFF;
+            border-color: #1B365D;
+        }
+        [data-theme="dark"] .btn:hover, [data-theme="dark"] .btn.active {
+            background-color: var(--gold-muted);
+            color: #12151C;
+            border-color: var(--gold-muted);
+        }
+
+        /* شريط الموضع الحالي الهادئ */
+        .location-strip {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            padding: 0.32rem 1.75rem;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-subtle);
+            background-color: var(--bg-card);
+        }
+        .location-current {
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        .location-dot {
+            width: 7px; height: 7px;
+            border-radius: 50%;
+            background-color: var(--gold-muted);
+            flex-shrink: 0;
+        }
+        .location-label { color: var(--navy-deep); font-weight: 600; }
+
+        /* الفهرس التفاعلي */
+        .toc-panel {
+            display: none;
+            background-color: var(--bg-soft);
+            border-bottom: 1px solid var(--border-subtle);
+            padding: 1.25rem 2rem 1.45rem;
+            font-family: 'Noto Naskh Arabic', serif;
+            font-size: 0.89rem;
+            max-height: 62vh;
+            overflow-y: auto;
+        }
+        .toc-panel.open { display: block; animation: fadeIn 0.2s ease; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
+
+        .toc-header-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 0.85rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+        .toc-title {
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: var(--navy-deep);
+        }
+
+        .toc-tree {
+            list-style: none;
+            max-width: 38rem;
+            margin: 0 auto;
+        }
+        .toc-tree ul {
+            list-style: none;
+            margin-right: 1.15rem;
+            padding-right: 0.85rem;
+            border-right: 1.5px solid var(--border-subtle);
+        }
+        .toc-tree li {
+            margin: 0.18rem 0;
+        }
+        .toc-tree a {
+            display: flex;
+            align-items: baseline;
+            gap: 0.45rem;
+            color: var(--text-main);
+            text-decoration: none;
+            padding: 0.24rem 0.65rem;
+            border-radius: 6px;
+            border-right: 2.5px solid transparent;
+            transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+        }
+        .toc-tree a:hover {
+            background-color: var(--bg-card);
+            color: var(--navy-deep);
+        }
+        .toc-tree a.active-toc {
+            background-color: var(--bg-ex);
+            border-right-color: var(--gold-muted);
+            color: var(--navy-deep);
+            font-weight: 700;
+        }
+        .toc-l1 > a {
+            font-weight: 700;
+            font-size: 0.94rem;
+            color: var(--navy-deep);
+            margin-top: 0.35rem;
+        }
+        .toc-l1 > a::before {
+            content: "◈";
+            font-size: 0.72rem;
+            color: var(--gold-muted);
+        }
+        .toc-l2 > a {
+            font-weight: 600;
+            font-size: 0.87rem;
+            color: var(--brown-ex);
+        }
+        .toc-l2 > a::before {
+            content: "—";
+            color: var(--gold-muted);
+            font-weight: 400;
+        }
+
+        /* شريط متابعة القراءة المحفوظة */
+        .resume-banner {
+            display: none;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            background-color: var(--bg-ex);
+            border: 1px solid var(--border-subtle);
+            border-right: 4px solid var(--gold-muted);
+            border-radius: 8px;
+            padding: 0.65rem 1rem;
+            margin-bottom: 1.75rem;
+            font-family: 'Noto Naskh Arabic', serif;
+            font-size: 0.86rem;
+        }
+        .resume-banner.show { display: flex; }
+        .resume-info strong { color: var(--navy-deep); }
+        .resume-actions { display: flex; gap: 0.45rem; align-items: center; }
+
+        /* متن الدرس والشرح */
+        main {
+            max-width: var(--main-max-width);
+            margin: 0 auto;
+            padding: 2.5rem 2.25rem 3rem;
+            transition: max-width 0.25s ease;
+        }
+        [id] { scroll-margin-top: 105px; }
+
+        section { margin-bottom: 2.6rem; }
+
+        p {
+            margin-bottom: 1.2rem;
+            text-align: justify;
+        }
+
+        /* البسملة والزخرفة التراثية الخفيفة */
+        .basmala-wrap {
+            text-align: center;
+            margin-bottom: 1.75rem;
+        }
+        .matn-basmala {
+            font-size: 1.48rem;
+            font-weight: 700;
+            color: var(--teal-sheikh);
+            margin-bottom: 0.35rem;
+        }
+        .ornament-svg {
+            display: block;
+            margin: 0 auto;
+            color: var(--gold-muted);
+            opacity: 0.78;
+        }
+
+        /* تدرّج العناوين مع الفاصل الزخرفي الرصين */
+        .section-head-wrap {
+            margin: 2.6rem 0 1.45rem;
+            text-align: center;
+        }
+        h2.matn-section {
+            font-size: 1.44rem;
+            font-weight: 700;
+            color: var(--navy-deep);
+            margin-bottom: 0.4rem;
+            line-height: 1.5;
+        }
+
+        h3.matn-subsection {
+            font-size: 1.22rem;
+            font-weight: 700;
+            color: var(--brown-ex);
+            margin: 2rem 0 0.95rem;
+            padding-right: 0.85rem;
+            border-right: 3px solid var(--gold-muted);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.55rem;
+        }
+
+        .time-badge {
+            font-family: 'Noto Naskh Arabic', sans-serif;
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            padding: 0.04rem 0.5rem;
+            border-radius: 12px;
+            direction: ltr;
+            display: inline-block;
+        }
+
+        ul.content-list, ol.content-list {
+            margin: 0.65rem 1.75rem 1.25rem 0;
+        }
+        ul.content-list li, ol.content-list li {
+            margin-bottom: 0.65rem;
+            text-align: justify;
+        }
+        ul.content-list ul, ol.content-list ul {
+            margin: 0.5rem 1.5rem 0.5rem 0;
+        }
+
+        .quran {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.14em;
+            color: var(--green-quran);
+            font-weight: 700;
+            background-color: var(--bg-quran);
+            padding: 0.04rem 0.42rem;
+            border-radius: 4px;
+            border: 1px solid var(--border-quran);
+        }
+        .quran-ref {
+            font-size: 0.84em;
+            color: var(--text-muted);
+            font-weight: 500;
+            font-family: 'Noto Naskh Arabic', sans-serif;
+        }
+        .verse {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.12em;
+            color: var(--navy-deep);
+            font-weight: 700;
+        }
+        .term { color: var(--navy-deep); font-weight: 700; }
+        .example {
+            color: var(--brown-ex);
+            font-weight: 700;
+            background-color: var(--bg-ex);
+            padding: 0.04rem 0.38rem;
+            border-radius: 4px;
+            border: 1px solid var(--border-ex);
+        }
+        .example-bad {
+            color: var(--red-bad);
+            font-weight: 700;
+            background-color: var(--bg-bad);
+            padding: 0.04rem 0.38rem;
+            border-radius: 4px;
+            border: 1px solid var(--border-bad);
+        }
+
+        /* اقتباسات المتن والنقل */
+        blockquote.quote-matn, blockquote.quote-sharh {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.12em;
+            font-weight: 700;
+            padding: 0.95rem 1.25rem;
+            margin: 1.1rem 0 1.35rem;
+            border-radius: 8px;
+        }
+        blockquote.quote-matn {
+            color: var(--navy-deep);
+            background-color: var(--bg-matn);
+            border: 1px solid var(--gold-light);
+            border-right: 4px solid var(--gold-muted);
+        }
+        blockquote.quote-sharh {
+            color: var(--navy-deep);
+            background-color: var(--bg-sharh);
+            border: 1px solid var(--border-sharh);
+            border-right: 4px solid var(--navy-deep);
+        }
+        .quote-label {
+            display: inline-block;
+            font-size: 0.74em;
+            font-family: 'Noto Naskh Arabic', sans-serif;
+            padding: 0.06rem 0.6rem;
+            border-radius: 5px;
+            margin-left: 0.5rem;
+            vertical-align: middle;
+        }
+        blockquote.quote-matn .quote-label { background-color: var(--gold-muted); color: #FFFFFF; }
+        blockquote.quote-sharh .quote-label { background-color: #1B365D; color: #FFFFFF; }
+
+        /* الصناديق التوضيحية والفوائد */
+        .callout {
+            border-radius: 8px;
+            padding: 1.15rem 1.35rem;
+            margin: 1.45rem 0;
+        }
+        .callout p:last-child, .callout ul:last-child { margin-bottom: 0; }
+        .callout-navy {
+            background-color: var(--bg-callout-navy);
+            border: 1px solid var(--border-sharh);
+            border-right: 4px solid var(--navy-deep);
+        }
+        .callout-gold {
+            background-color: var(--bg-callout-gold);
+            border: 1px solid var(--gold-light);
+            border-right: 4px solid var(--gold-muted);
+        }
+        .callout-sheikh {
+            background-color: var(--bg-callout-sheikh);
+            border: 1px solid var(--border-sheikh);
+            border-right: 4px solid var(--teal-sheikh);
+        }
+        .callout-title {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.18rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .callout-navy .callout-title { color: var(--navy-deep); }
+        .callout-gold .callout-title { color: var(--brown-ex); }
+        .callout-sheikh .callout-title { color: var(--teal-sheikh); }
+
+        /* صندوق القياس */
+        .logic-proof {
+            margin: 1.35rem 0 1.65rem;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-right: 4px solid var(--navy-deep);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .logic-proof-head {
+            background-color: var(--bg-soft);
+            padding: 0.72rem 1.25rem;
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-weight: 700;
+            font-size: 1.14rem;
+            color: var(--navy-deep);
+            border-bottom: 1px solid var(--border-subtle);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .proof-type {
+            font-family: 'Noto Naskh Arabic', sans-serif;
+            font-size: 0.76rem;
+            font-weight: 600;
+            color: var(--text-muted);
+        }
+        .proof-line {
+            display: grid;
+            grid-template-columns: 155px 1fr;
+            gap: 0.85rem;
+            padding: 0.65rem 1.25rem;
+            border-bottom: 1px dashed var(--border-subtle);
+            align-items: baseline;
+        }
+        .proof-line:last-of-type { border-bottom: none; }
+        .proof-tag {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-weight: 700;
+            font-size: 1.02rem;
+            color: var(--navy-medium);
+        }
+        .proof-line.line-invalid .proof-tag { color: var(--red-bad); }
+        .proof-line.line-valid .proof-tag { color: var(--green-quran); }
+        .proof-val { font-size: 0.96rem; line-height: 1.85; }
+        .proof-conclusion {
+            background-color: var(--bg-soft);
+            border-top: 1px solid var(--border-subtle);
+            padding: 0.8rem 1.25rem;
+            font-size: 0.95rem;
+        }
+
+        /* الشجرة المنطقية */
+        .logic-tree {
+            margin: 1.4rem 0 1.7rem;
+            padding: 1.25rem;
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+        }
+        .tree-title {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-weight: 700;
+            font-size: 1.14rem;
+            color: var(--navy-deep);
+            margin-bottom: 1rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+            border-bottom: 1px solid var(--border-subtle);
+            padding-bottom: 0.45rem;
+        }
+        .tree-root-wrap { text-align: center; }
+        .tree-root {
+            display: inline-block;
+            background-color: #1B365D;
+            color: #FFFFFF;
+            padding: 0.42rem 1.4rem;
+            border-radius: 6px;
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-weight: 700;
+            font-size: 1.08rem;
+        }
+        [data-theme="dark"] .tree-root { background-color: var(--gold-muted); color: #12151C; }
+        .tree-stem-wrap { text-align: center; }
+        .tree-stem { width: 2px; height: 13px; background-color: var(--gold-muted); margin: 0 auto; }
+        .tree-aspect {
+            display: inline-block;
+            font-family: 'Noto Naskh Arabic', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--navy-deep);
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            padding: 0.08rem 0.8rem;
+            border-radius: 12px;
+        }
+        .tree-branches {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+            gap: 0.9rem;
+            border-top: 2px solid var(--gold-muted);
+            padding-top: 0.95rem;
+        }
+        .tree-node {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-top: 3.5px solid var(--navy-deep);
+            border-radius: 8px;
+            padding: 0.9rem 1rem;
+        }
+        .tree-node.node-gold { border-top-color: var(--gold-muted); }
+        .tree-node-title {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-weight: 700;
+            font-size: 1.09rem;
+            color: var(--navy-deep);
+            display: block;
+            margin-bottom: 0.3rem;
+        }
+        .tree-node-desc { font-size: 0.92rem; line-height: 1.8; color: var(--text-main); }
+        .tree-subgrid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr));
+            gap: 0.6rem;
+            margin-top: 0.75rem;
+            padding-top: 0.7rem;
+            border-top: 1px solid var(--border-subtle);
+        }
+        .tree-leaf {
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-right: 3px solid var(--navy-deep);
+            border-radius: 6px;
+            padding: 0.6rem 0.75rem;
+            font-size: 0.89rem;
+            line-height: 1.75;
+        }
+        .tree-leaf.leaf-valid { border-right-color: var(--green-quran); }
+        .tree-leaf.leaf-invalid { border-right-color: var(--red-bad); }
+        .tree-leaf.leaf-gold { border-right-color: var(--gold-muted); }
+        .tree-leaf-title {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-weight: 700;
+            font-size: 1rem;
+            display: block;
+            margin-bottom: 0.18rem;
+            color: var(--navy-deep);
+        }
+        .tree-leaf.leaf-valid .tree-leaf-title { color: var(--green-quran); }
+        .tree-leaf.leaf-invalid .tree-leaf-title { color: var(--red-bad); }
+        .tree-path-result {
+            margin-top: 0.85rem;
+            padding: 0.65rem 1rem;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-right: 3px solid var(--gold-muted);
+            border-radius: 5px;
+            font-size: 0.91rem;
+        }
+
+        /* مسار المناظرة */
+        .dialectic-flow {
+            margin: 1.35rem 0 1.65rem;
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+            background-color: var(--bg-card);
+            overflow: hidden;
+        }
+        .dialectic-title {
+            background-color: var(--bg-soft);
+            border-bottom: 1px solid var(--border-subtle);
+            padding: 0.75rem 1.25rem;
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-weight: 700;
+            font-size: 1.14rem;
+            color: var(--navy-deep);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .dialectic-item {
+            padding: 0.88rem 1.25rem;
+            border-bottom: 1px solid var(--border-subtle);
+            display: grid;
+            grid-template-columns: 165px 1fr;
+            gap: 0.9rem;
+            align-items: baseline;
+        }
+        .dialectic-item:last-child { border-bottom: none; }
+        .dialectic-role {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-weight: 700;
+            font-size: 1.03rem;
+            padding-right: 0.65rem;
+            border-right: 3px solid var(--navy-deep);
+            color: var(--navy-deep);
+        }
+        .dialectic-item.role-obj .dialectic-role { border-right-color: var(--red-bad); color: var(--red-bad); }
+        .dialectic-item.role-ans .dialectic-role { border-right-color: var(--gold-muted); color: var(--brown-ex); }
+        .dialectic-item.role-sup .dialectic-role { border-right-color: var(--green-quran); color: var(--green-quran); }
+        .dialectic-body { font-size: 0.96rem; line-height: 1.88; }
+
+        /* صناديق الأسئلة العلمية واستفسارات الطلبة */
+        .qa-box {
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-right: 4px solid var(--navy-medium);
+            border-radius: 8px;
+            padding: 1.15rem 1.45rem;
+            margin: 1.4rem 0;
+        }
+        .qa-title {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.18rem;
+            font-weight: 700;
+            color: var(--navy-deep);
+            margin-bottom: 0.65rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .qa-question {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 6px;
+            padding: 0.75rem 1rem;
+            margin-bottom: 0.85rem;
+            font-size: 0.96rem;
+        }
+        .qa-question strong { color: var(--navy-medium); }
+        .qa-answer { font-size: 0.98rem; }
+        .qa-answer p:last-child { margin-bottom: 0; }
+
+        /* الملخص العلمي المركز */
+        .summary-block {
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+            padding: 1.35rem 1.65rem;
+            margin: 1.1rem 0 1.5rem;
+        }
+        .summary-axis {
+            margin-bottom: 1.35rem;
+            padding-bottom: 1.15rem;
+            border-bottom: 1px dashed var(--border-subtle);
+        }
+        .summary-axis:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+        .summary-axis-title {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.18rem;
+            font-weight: 700;
+            color: var(--navy-deep);
+            margin-bottom: 0.55rem;
+            display: block;
+        }
+        .summary-axis ul { margin: 0.3rem 1.5rem 0 0; }
+        .summary-axis li { margin-bottom: 0.5rem; font-size: 0.96rem; line-height: 1.88; text-align: justify; }
+
+        /* تدريبات المراجعة */
+        details.quiz-item {
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+            padding: 0.85rem 1.25rem;
+            margin-bottom: 0.85rem;
+        }
+        details.quiz-item summary {
+            cursor: pointer;
+            font-weight: 700;
+            color: var(--navy-deep);
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+        details.quiz-item summary::after {
+            content: "عرض الإجابة ▾";
+            font-family: 'Noto Naskh Arabic', sans-serif;
+            font-size: 0.8rem;
+            color: var(--gold-muted);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        details.quiz-item[open] summary::after { content: "إخفاء الإجابة ▴"; }
+        .quiz-answer {
+            margin-top: 0.8rem;
+            padding-top: 0.8rem;
+            border-top: 1px dashed var(--border-subtle);
+            font-size: 0.96rem;
+            line-height: 1.9;
+        }
+        .quiz-answer p:last-child { margin-bottom: 0; }
+
+        /* الخاتمة والتكليف */
+        .closing-box {
+            background: linear-gradient(to bottom, var(--bg-soft), var(--bg-callout-gold));
+            border: 1px solid var(--gold-muted);
+            border-radius: 8px;
+            padding: 1.65rem 1.85rem;
+            text-align: center;
+            margin-top: 1.85rem;
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.18rem;
+            color: var(--navy-deep);
+        }
+        .closing-box p { text-align: center; margin-bottom: 0.55rem; }
+        .closing-box p:last-child { margin-bottom: 0; }
+
+        .assignment-box {
+            background-color: var(--bg-callout-navy);
+            border: 1px solid var(--border-sharh);
+            border-right: 4px solid var(--navy-deep);
+            border-radius: 8px;
+            padding: 1.2rem 1.5rem;
+            margin-top: 1.5rem;
+        }
+        .assignment-title {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.18rem;
+            font-weight: 700;
+            color: var(--navy-deep);
+            margin-bottom: 0.45rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .assignment-box p:last-child { margin-bottom: 0; }
+
+        /* شريط التنقل بين الدروس */
+        .lesson-nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 0.75rem;
+            margin-top: 1.75rem;
+            padding-top: 1.25rem;
+            border-top: 1px solid var(--border-subtle);
+            font-family: 'Noto Naskh Arabic', serif;
+        }
+
+        /* التذييل */
+        footer {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            padding: 1.2rem 2.25rem;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            background-color: var(--bg-footer);
+            border-top: 1px solid var(--border-subtle);
+            border-radius: 0 0 13px 13px;
+            font-family: 'Noto Naskh Arabic', serif;
+        }
+
+        @media (max-width: 768px) {
+            body { padding: 0.65rem 0.4rem 3.5rem; }
+            header.lesson-header { padding: 1.85rem 1.25rem 1.5rem; }
+            header.lesson-header h1 { font-size: 1.65rem; }
+            .toolbar { padding: 0.6rem 0.85rem; }
+            .location-strip { padding: 0.3rem 0.85rem; }
+            .toc-panel { padding: 1.05rem 1.15rem; }
+            main { padding: 1.75rem 1.15rem 2.25rem; }
+            h2.matn-section { font-size: 1.28rem; }
+            .proof-line, .dialectic-item { grid-template-columns: 1fr; gap: 0.3rem; }
+            footer { padding: 1rem 1.25rem; justify-content: center; text-align: center; }
+        }
+
+        @media print {
+            body, [data-theme="dark"] {
+                background-color: #FFFFFF !important;
+                color: #000000 !important;
+                padding: 0;
+                font-size: 12pt;
+                line-height: 1.7;
+            }
+            .container { box-shadow: none; border: none; max-width: 100%; }
+            .sticky-bar, .progress-container, .resume-banner, .lesson-nav, .no-print { display: none !important; }
+            header.lesson-header {
+                background: #FFFFFF !important;
+                color: #000000 !important;
+                border-bottom: 2px solid #000000;
+                padding: 1rem 0;
+            }
+            header.lesson-header h1, .lesson-meta, .lesson-meta span strong, .series-badge {
+                color: #000000 !important;
+                border-color: #000000 !important;
+            }
+            main { max-width: 100%; padding: 1.25rem 0; }
+            details.quiz-item summary::after { display: none; }
+            .callout, blockquote, .closing-box, .assignment-box, .qa-box, .logic-tree, .logic-proof, .dialectic-flow, .summary-axis {
+                break-inside: avoid;
+                border-color: #666666 !important;
+                background: #FFFFFF !important;
+            }
+            .ornament-svg { color: #000000 !important; }
+        }
+    </style>
+</head>
+<body>
+<div class="progress-container no-print"><div class="progress-bar" id="progressBar"></div></div>
+
+<div class="container" id="top">
+    <header class="lesson-header">
+        <div class="series-badge">دروس «أم البراهين» • علم العقيدة والكلام</div>
+        <h1>الدرس الثالث: استثناء الحمد في مسألة الإخبار، وشرح خطبة الكتاب من «الواسع الجود» إلى «الغني القدوس»</h1>
+        <div class="lesson-meta">
+            <span><strong>الكتاب:</strong> شرح الإمام السنوسي على الصغرى (بحاشية الدسوقي)</span>
+            <span><strong>الموضوع:</strong> استثناء الحمد في الإخبار، ومعاني الأسماء الحسنى والتنزيه في استهلال الكتاب</span>
+        </div>
+    </header>
+
+    <div class="sticky-bar no-print" id="stickyBar">
+        <div class="toolbar">
+            <div class="toolbar-group">
+                <button type="button" class="btn" id="btnToc" onclick="toggleToc()">فهرس الدرس ☰</button>
+                <button type="button" class="btn" id="btnTheme" onclick="toggleTheme()">الوضع الليلي ☾</button>
+            </div>
+            <div class="toolbar-group">
+                <button type="button" class="btn" onclick="changeFontSize(-1)" title="تصغير الخط">A-</button>
+                <button type="button" class="btn" onclick="changeFontSize(1)" title="تكبير الخط">A+</button>
+                <button type="button" class="btn" id="btnLineHeight" onclick="cycleLineHeight()" title="تبديل تباعد الأسطر">التباعد: مريح</button>
+                <button type="button" class="btn" id="btnWidth" onclick="cycleWidth()" title="تبديل عرض العمود">العرض: قياسي</button>
+                <button type="button" class="btn" onclick="window.print()">طباعة / PDF</button>
+            </div>
+        </div>
+
+        <div class="location-strip">
+            <div class="location-current">
+                <span class="location-dot"></span>
+                <span>الموضع الحالي:</span>
+                <span class="location-label" id="currentLocationLabel">مُستهلّ الدرس</span>
+            </div>
+        </div>
+
+        <nav class="toc-panel" id="tocPanel" aria-label="فهرس مباحث الدرس">
+            <div class="toc-header-row">
+                <span class="toc-title">فهرس مباحث الدرس</span>
+                <button type="button" class="btn" onclick="toggleToc()">إغلاق ✕</button>
+            </div>
+            <ul class="toc-tree">
+                <li class="toc-l1">
+                    <a href="#sec-1" onclick="closeTocOnSelect()">أولاً: الافتتاح وتحرير قاعدة «الإخبار عن حصول الشيء ليس ذلك الشيء»</a>
+                    <ul>
+                        <li class="toc-l2"><a href="#sec-1-1" onclick="closeTocOnSelect()">١. الفرق بين الحاكي والمحكي وتنزيل القاعدة على الأخبار</a></li>
+                        <li class="toc-l2"><a href="#sec-1-2" onclick="closeTocOnSelect()">٢. استثناء مسألة الحمد وتقريب اندراج الخبر في نفسه</a></li>
+                    </ul>
+                </li>
+                <li class="toc-l1">
+                    <a href="#sec-2" onclick="closeTocOnSelect()">ثانياً: الشروع في الكتاب: «الحمد لله الواسع الجود والعطاء»</a>
+                    <ul>
+                        <li class="toc-l2"><a href="#sec-2-1" onclick="closeTocOnSelect()">١. الحمد المطلق والمقيد وأثر تقييد الحكم بالمشتق</a></li>
+                        <li class="toc-l2"><a href="#sec-2-2" onclick="closeTocOnSelect()">٢. معنى اسم الله «الواسع» لغةً وعرفاً وشرعاً عند الحاشية والغزالي</a></li>
+                        <li class="toc-l2"><a href="#sec-2-3" onclick="closeTocOnSelect()">٣. التحليل النحوي لـ«الواسع الجود» وتفسير الجود والعطاء</a></li>
+                    </ul>
+                </li>
+                <li class="toc-l1">
+                    <a href="#sec-3" onclick="closeTocOnSelect()">ثالثاً: «الذي شهد بوجوب وجوده ووحدانيته وعظيم جلاله وجوب افتقار الكائنات كلها»</a>
+                    <ul>
+                        <li class="toc-l2"><a href="#sec-3-1" onclick="closeTocOnSelect()">١. معنى «الشهادة» وصرفها إلى الدلالة العقلية القاطعة</a></li>
+                        <li class="toc-l2"><a href="#sec-3-2" onclick="closeTocOnSelect()">٢. تقسيم الصفات إلى عقلية ونقلية ومدار التوقف على المعجزة</a></li>
+                        <li class="toc-l2"><a href="#sec-3-3" onclick="closeTocOnSelect()">٣. مفهوم «الجلال» والجمع بين الإطلاق العام ومقابل الجمال</a></li>
+                        <li class="toc-l2"><a href="#sec-3-4" onclick="closeTocOnSelect()">٤. لفظ «الكائنات» بين كان التامة والناقصة، ومنع اللفظ الموهم، وفائدة «كلها»</a></li>
+                    </ul>
+                </li>
+                <li class="toc-l1">
+                    <a href="#sec-4" onclick="closeTocOnSelect()">رابعاً: «العزيز الذي عز ملكه عن أن يكون له شريك»</a>
+                    <ul>
+                        <li class="toc-l2"><a href="#sec-4-1" onclick="closeTocOnSelect()">١. الوجه النحوي ومعنى «العزيز» وضوابطه عند الغزالي</a></li>
+                        <li class="toc-l2"><a href="#sec-4-2" onclick="closeTocOnSelect()">٢. المراتب العقدية عند الإمام الغزالي ومركزية قاعدة التنزيه</a></li>
+                        <li class="toc-l2"><a href="#sec-4-3" onclick="closeTocOnSelect()">٣. معنى «عز ملكه»، والاستبداد بالقدرة، وتقديم «جل» على «عز»</a></li>
+                    </ul>
+                </li>
+                <li class="toc-l1">
+                    <a href="#sec-5" onclick="closeTocOnSelect()">خامساً: «الرحيم الرحمن الذي عمت نعمه العوالم كلها»</a>
+                    <ul>
+                        <li class="toc-l2"><a href="#sec-5-1" onclick="closeTocOnSelect()">١. نكتة تقديم «الرحيم» على «الرحمن» وخلاف ترتيب البسملة</a></li>
+                        <li class="toc-l2"><a href="#sec-5-2" onclick="closeTocOnSelect()">٢. إشكال شمول النعمة للكفر والمعاصي والوجوه الثلاثة في حله</a></li>
+                        <li class="toc-l2"><a href="#sec-5-3" onclick="closeTocOnSelect()">٣. المبحث اللغوي في جمع «العوالم» ولفظ «النعماء»</a></li>
+                    </ul>
+                </li>
+                <li class="toc-l1">
+                    <a href="#sec-6" onclick="closeTocOnSelect()">سادساً: «الواسع الكريم المنفرد بالإيجاد» وعجز العباد عن الشكر</a>
+                    <ul>
+                        <li class="toc-l2"><a href="#sec-6-1" onclick="closeTocOnSelect()">١. براعة الاستهلال وتكرار «الواسع» مقروناً بـ«الكريم»</a></li>
+                        <li class="toc-l2"><a href="#sec-6-2" onclick="closeTocOnSelect()">٢. وجه العموم في «المنفرد بالإيجاد» والرد على المعتزلة</a></li>
+                    </ul>
+                </li>
+                <li class="toc-l1">
+                    <a href="#sec-7" onclick="closeTocOnSelect()">سابعاً: «الغني القدوس» والتنزيه عن الأغراض والأعوان والوكلاء والوزراء</a>
+                    <ul>
+                        <li class="toc-l2"><a href="#sec-7-1" onclick="closeTocOnSelect()">١. معنى «الغني» وصلته بالقيام بالنفس وتفرّع «القدوس» عليه</a></li>
+                        <li class="toc-l2"><a href="#sec-7-2" onclick="closeTocOnSelect()">٢. منهج الغزالي في الأدب اللفظي عند التنزيه</a></li>
+                        <li class="toc-l2"><a href="#sec-7-3" onclick="closeTocOnSelect()">٣. علاقة «فلا وصول إلى شيء من فضله إلا بمحض فضله» بالغني القدوس</a></li>
+                        <li class="toc-l2"><a href="#sec-7-4" onclick="closeTocOnSelect()">٤. التنزيه عن الأغراض والأعوان والوكلاء والوزراء</a></li>
+                    </ul>
+                </li>
+                <li class="toc-l1">
+                    <a href="#sec-8" onclick="closeTocOnSelect()">ثامناً: الأسئلة العلمية واستفسارات الطلبة</a>
+                    <ul>
+                        <li class="toc-l2"><a href="#sec-8-1" onclick="closeTocOnSelect()">السؤال الأول: عبارة الدسوقي في التشكيك بالعظمة مقابل الاشتراك اللفظي</a></li>
+                        <li class="toc-l2"><a href="#sec-8-2" onclick="closeTocOnSelect()">السؤال الثاني: تأويل «كان» في حديث «كان الله ولم يكن شيء معه»</a></li>
+                        <li class="toc-l2"><a href="#sec-8-3" onclick="closeTocOnSelect()">السؤال الثالث: قراءة «المقصد الأسنى» وترتيب كتب الغزالي العقدية</a></li>
+                    </ul>
+                </li>
+                <li class="toc-l1"><a href="#sec-summary" onclick="closeTocOnSelect()">تاسعاً: الملخص العلمي المركز</a></li>
+                <li class="toc-l1"><a href="#sec-quiz" onclick="closeTocOnSelect()">عاشراً: اختبر فهمك</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <main id="mainContent">
+        <div class="resume-banner no-print" id="resumeBanner">
+            <div class="resume-info">توقفتَ في قراءتك السابقة عند: <strong id="resumeLabel">—</strong></div>
+            <div class="resume-actions">
+                <button type="button" class="btn active" onclick="resumeReading()">متابعة القراءة ↵</button>
+                <button type="button" class="btn" onclick="dismissResume()" title="إخفاء">✕</button>
+            </div>
+        </div>
+
+        <div class="basmala-wrap">
+            <p class="matn-basmala">بسم الله الرحمن الرحيم</p>
+            <svg class="ornament-svg" width="220" height="14" viewBox="0 0 220 14" aria-hidden="true">
+                <line x1="0" y1="7" x2="88" y2="7" stroke="currentColor" stroke-width="1" stroke-opacity="0.55"/>
+                <path d="M110 2 L115 7 L110 12 L105 7 Z" fill="none" stroke="currentColor" stroke-width="1.2"/>
+                <circle cx="96" cy="7" r="1.5" fill="currentColor"/>
+                <circle cx="124" cy="7" r="1.5" fill="currentColor"/>
+                <line x1="132" y1="7" x2="220" y2="7" stroke="currentColor" stroke-width="1" stroke-opacity="0.55"/>
+            </svg>
+        </div>
+
+        <section>
+            <div class="section-head-wrap">
+                <h2 class="matn-section" id="sec-1" data-section="أولاً: الافتتاح وتحرير قاعدة «الإخبار عن حصول الشيء ليس ذلك الشيء»">أولاً: الافتتاح وتحرير قاعدة «الإخبار عن حصول الشيء ليس ذلك الشيء» <span class="time-badge">00:00:39</span></h2>
+                <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                    <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                    <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                    <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                </svg>
+            </div>
+
+            <p>نعلق على العبارة التي وقع السؤال عنها بشكل مختصر حتى تُحلّ لفظياً، أو يظهر المراد من العبارة بصورة أبسط، لنقل: بعد بسم الله الرحمن الرحيم، والحمد لله رب العالمين، وصلى الله وسلم على سيدنا محمد خاتم النبيين، وعلى آله وصحبه أجمعين، اللهم انفعنا بما علمتنا وعلمنا ما ينفعنا يا كريم.</p>
+
+            <h3 class="matn-subsection" id="sec-1-1" data-section="١. الفرق بين الحاكي والمحكي وتنزيل القاعدة على الأخبار">١. الفرق بين الحاكي والمحكي وتنزيل القاعدة على الأخبار <span class="time-badge">00:01:04</span></h3>
+
+            <p>العبارة تقول: «الإخبار عن حصول الشيء ليس ذلك الشيء». لنقل إن هذه قاعدة عامة، فما مصاديق هذه القاعدة؟ مصاديق هذه القاعدة كل تقريباً أو كثير — معظم — الأخبار التي نستعملها أو نسمعها؛ بأن أقول مثلاً: <span class="example">زيد عالم</span>، هذا إخبار عن واقع أو عن نسبة هي عالمية زيد، فالإخبار عن عالمية زيد ليس هو عالمية زيد، فهناك فرق بين الإخبار وبين النسبة التي يقع الإخبار عنها. وهذا أمر جلي وظاهر، فيمكن أن ننزله على تقريباً معظم الأخبار التي نحن نستخدمها.</p>
+
+            <p>لأننا لو فسرنا «الشيء» هنا مثلاً — وجعلنا «الشيء» هنا مصداقاً للعالمية في المثال المذكور — فالإخبار عن حصول الشيء أو عن ثبوت الشيء ليس ذلك الشيء: الإخبار عن ثبوت العلم ليس عين العلم، والإخبار عن ثبوت السفر ليس ذلك السفر، أي ليس ذلك الشيء كما قال. فالشيء هنا هو المسند إليه لنقل، ولا شك أن الإخبار عن المسند إليه ليس عين المسند إليه لظهور الفرق بين <span class="term">الحاكي</span> و<span class="term">المحكي</span>.</p>
+
+            <h3 class="matn-subsection" id="sec-1-2" data-section="٢. استثناء مسألة الحمد وتقريب اندراج الخبر في نفسه">٢. استثناء مسألة الحمد وتقريب اندراج الخبر في نفسه <span class="time-badge">00:02:42</span></h3>
+
+            <p>الشيخ يريد أن يقول: هذه العبارة وإن بدا لنا في أول النظر أو في ثاني وتالي النظر حتى إنها صحيحة وصادقة على كل الأمثلة، وأن الإخبار عن الشيء أو عن حصول الشيء ليس ذلك الشيء — فأي شيء نقدره مصداقاً للشيء فسنجد أن هذه العبارة صحيحة — فإن الشيخ يقول: هذه القاعدة ليست عامة، أي فيها استثناء، وهذا الاستثناء في هذا الموضع وفي هذا المحل يكون في مسألة <span class="term">الحمد</span> على وجه الخصوص؛ فيقال: الإخبار عن ثبوت الحمد أو عن حصول الحمد هو ذلك الحمد — هو حمد أيضاً —، فلا يقال فيه: <span class="example-bad">الإخبار عن حصول الحمد ليس حمداً</span> (وهذا تطبيق غير صحيح لتلك القاعدة في خصوص هذا المحل).</p>
+
+            <p>فالشيخ كأنه وجد ما ينقض هذه القاعدة في خصوص أو بخصوص هذا المثال. لكن الأمثلة التي ذكرها فيما بعد لتقريب ذلك: لما قال «يقرب ذلك بمسألة الخبر يحتمل الصدق والكذب»، هو فقط أراد أن يذكر مثالاً لأمر يندرج نفس هذا الأمر فيه؛ كما يقال مثلاً في الإشكالات المذكورة: <span class="example">كل كلامي في اليوم الفلاني كاذب</span>، فهل يندرج فيه نفس هذا الكلام ويدخل تحت قولي «كل كلامي»؟ أو: <span class="example">كل كلامي في هذا اليوم يكون خبراً</span>، فيندرج تحت هذا الكلام نفس هذا الإخبار الذي هو قوله «كل كلامي»؟ فهذه تقريبات لكون جملة خبرية يدخل في ضمن هذه الجملة الخبرية نفس هذه الجملة الحاكية عن هذا الخبر؛ فالتقريبات التي حصلت فيما بعد هي لتقريب هذه الفكرة، وإن كان في أصل القاعدة نحن نتكلم عن الإخبار الذي يكون حمداً؛ الإخبار عن ثبوت الحمد يكون حمداً، هذا الذي نقض به الشيخ تلك القاعدة.</p>
+
+            <div class="dialectic-flow">
+                <div class="dialectic-title">
+                    <span>مسار الإيراد والنقض في قاعدة الإخبار عن حصول الشيء</span>
+                    <span class="time-badge">00:01:04 – 00:04:27</span>
+                </div>
+                <div class="dialectic-item">
+                    <div class="dialectic-role">القاعدة العامة ظاهراً</div>
+                    <div class="dialectic-body">الإخبار عن حصول الشيء ليس ذلك الشيء؛ كقولنا «زيد عالم»، إذ الإخبار عن ثبوت العلم ليس عين العلم، والإخبار عن السفر ليس ذلك السفر، لتغاير الحاكي والمحكي.</div>
+                </div>
+                <div class="dialectic-item role-obj">
+                    <div class="dialectic-role">الاستثناء والنقض بالحمد</div>
+                    <div class="dialectic-body">ليست القاعدة عامة، بل تُنقض في خصوص مسألة الحمد؛ إذ الإخبار عن ثبوت الحمد وحصوله هو نفسه حمد أيضاً.</div>
+                </div>
+                <div class="dialectic-item role-ans">
+                    <div class="dialectic-role">التقريب باندراج الخبر</div>
+                    <div class="dialectic-body">تقريب فكرة اندراج الجملة الحاكية ضمن محكيها بمثال الخبر المحتمل للصدق والكذب، وبإشكال «كل كلامي في اليوم الفلاني كاذب» أو «كل كلامي خبر».</div>
+                </div>
+            </div>
+
+            <div class="callout callout-sheikh">
+                <span class="callout-title">
+                    <span>توجيه منهجي: تأمل عبارات الحواشي المتكررة</span>
+                    <span class="time-badge">00:03:42</span>
+                </span>
+                <p>أرجو أن ترجعوا إلى تأمل هذه الفقرة؛ لأن هذه مسألة تتكرر كثيراً في الحواشي، فتبسيطها وتقريبها وإلفها يفيد جداً في التعامل مع حواشي المتأخرين جملةً.</p>
+            </div>
+        </section>
+
+        <section>
+            <div class="section-head-wrap">
+                <h2 class="matn-section" id="sec-2" data-section="ثانياً: الشروع في الكتاب: «الحمد لله الواسع الجود والعطاء»">ثانياً: الشروع في الكتاب: «الحمد لله الواسع الجود والعطاء» <span class="time-badge">00:05:27</span></h2>
+                <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                    <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                    <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                    <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                </svg>
+            </div>
+
+            <p>عوداً إلى كلام الشيخ، اليوم نقرأ من أول الكتاب. قال، بعد بسم الله الرحمن الرحيم: «قال الشيخ الفقيه الصالح الولي أبو عبد الله محمد بن يوسف السنوسي الحسني رحمه الله تعالى ونفعنا به وبعلومه آمين»:</p>
+            <blockquote class="quote-matn"><span class="quote-label">متن السنوسي</span> «الحمد لله الواسع الجود والعطاء»</blockquote>
+
+            <h3 class="matn-subsection" id="sec-2-1" data-section="١. الحمد المطلق والمقيد وأثر تقييد الحكم بالمشتق">١. الحمد المطلق والمقيد وأثر تقييد الحكم بالمشتق <span class="time-badge">00:05:59</span></h3>
+
+            <p>هنا بحث، وهو أن الحمد هنا لم يرد مطلقاً؛ في عبارات القوم، الحمد إما <span class="term">مطلق</span> وإما <span class="term">مقيد</span>. الحمد الذي يكون مطلقاً هو الحمد الذي يكون على الذات لأجل الذات، أو على الصفات لأجل الصفات، أن يقال: <span class="example">الحمد لله</span>، هذا حمد مطلق. والحمد في مقابلة نعمة هذا هو <span class="term">الحمد المقيد</span>. فهنا حمده رضي الله تعالى عنه كان حمداً مقيداً.</p>
+
+            <p>والحمد المقيد تأتي في بيانه قاعدة عندهم — وقد مر الكلام عنها تقريباً لكن نعيدها لتطبيق القاعدة على كلام الشيخ، وهذا يقع عندنا في كثير من المواضع —: أن الحمد هنا نُسب للذات («الحمد لله»)، أي كل المحامد ثابتة لله، ولكن هذا أصل الحكم؛ النسبة هنا في أساسها تدور حول ثبوت جميع المحامد أو جميع الثناء لله سبحانه وتعالى، فثبوت الثناء لله. ثم بعد ذلك وقع النعت لاسم الجلالة بقوله «الواسع»، و«الواسع» في كونه وصفاً هو من أسماء الله الحسنى.</p>
+
+            <div class="callout callout-navy">
+                <span class="callout-title">
+                    <span>تحرير اصطلاحي: الفرق بين الحمد المطلق والحمد المقيد</span>
+                    <span class="time-badge">00:05:59</span>
+                </span>
+                <ul class="content-list">
+                    <li><strong>الحمد المطلق:</strong> هو الحمد الذي يكون على الذات لأجل الذات، أو على الصفات لأجل الصفات، مثل أن يقال: «الحمد لله».</li>
+                    <li><strong>الحمد المقيد:</strong> هو الحمد الذي يرد في مقابلة نعمة، كما في قول المصنف: «الحمد لله الواسع الجود».</li>
+                </ul>
+            </div>
+
+            <div class="callout callout-gold">
+                <span class="callout-title">
+                    <span>قاعدة كلية: تعليق الحكم بمشتق</span>
+                    <span class="time-badge">00:10:00</span>
+                </span>
+                <p>تقول القاعدة إن الحكم إذا قُيّد أو عُلّق بمشتق كان أصل الاشتقاق علةً وباعثاً على أصل هذا الإسناد. فالمتكلم هنا قال: «الحمد لله» أي أسند الحمد لله، ثم قال: «الحمد لله الواسع»، فكأن كلامه: الحمد لله واسع الجود والعطاء؛ فالحمد هنا جاء في مقابلة كون الله واسعاً في عطائه وجوده.</p>
+            </div>
+
+            <h3 class="matn-subsection" id="sec-2-2" data-section="٢. معنى اسم الله «الواسع» لغةً وعرفاً وشرعاً عند الحاشية والغزالي">٢. معنى اسم الله «الواسع» لغةً وعرفاً وشرعاً عند الحاشية والغزالي <span class="time-badge">00:07:55</span></h3>
+
+            <p>«الواسع» من حيث اللغة كما قال في الحاشية مأخوذ من <span class="term">السعة</span>، لكن السعة في كل شيء بحسبه؛ لأن السعة إذا نُسبت إلى ما يكون من الأجسام والأجرام والأحجام فالسعة كثرة الأجزاء، ولكن السعة إذا أُضيفت إلى ما ليس بجرم ولا جسم ونحو ذلك فالسعة تُفسّر بالكثرة. وهذا ما قاله الشيخ الغزالي في «المقصد الأسنى»؛ قال: السعة تضاف تارة إلى العلم، وتضاف أخرى إلى الإحسان؛ ولم يذكر أن السعة تضاف إلى الأجرام والأجسام، لأن الواسع إذا كان صفة للباري سبحانه وتعالى وهو منزه عن الجرمية والحيزية ونحو ذلك، فينصرف الكلام مباشرة إلى السعة بحسب استعمال الشارع، أو بحسب استعمال أهل اللغة وبحسب استعمال أهل القرون الأولى، أو بحسب الاستعمال النبوي.</p>
+
+            <p>وهناك يقول الإمام الغزالي إن «الواسع» يمكن أن يُطلق غير مقيد وغير مضاف، فيُفسر بما يشبه صفات الكمال أو صفات الجلال أو الصفات الجامعة؛ بمعنى أنه واسع في كرمه، واسع في تنزهه، واسع في جلاله، واسع في إعطائه، واسع في علمه، واسع في إرادته، واسع في قدرته؛ فالكلام سيصبح عن مطلق وهذا المطلق له مصاديق.</p>
+
+            <div class="logic-tree">
+                <div class="tree-title">
+                    <span>معاني «السعة» وإطلاقات اسم الله «الواسع»</span>
+                    <span class="time-badge">00:07:55 – 00:10:00</span>
+                </div>
+                <div class="tree-root-wrap"><span class="tree-root">السعة / الواسع</span></div>
+                <div class="tree-stem-wrap">
+                    <div class="tree-stem"></div>
+                    <span class="tree-aspect">بحسب الموصوف والمضاف إليه</span>
+                    <div class="tree-stem"></div>
+                </div>
+                <div class="tree-branches">
+                    <div class="tree-node">
+                        <span class="tree-node-title">في الأجسام والأجرام والأحجام</span>
+                        <div class="tree-node-desc">تُفسّر السعة بكثرة الأجزاء، وهو ممتنع في حق الباري تعالى لتنزهه عن الجرمية والحيزية.</div>
+                    </div>
+                    <div class="tree-node node-gold">
+                        <span class="tree-node-title">فيما ليس بجرم ولا جسم (في حق الباري تعالى)</span>
+                        <div class="tree-node-desc">تُفسّر السعة بالكثرة بحسب الاستعمال الشرعي واللغوي والنبوي، وترد على وجهين:</div>
+                        <div class="tree-subgrid">
+                            <div class="tree-leaf leaf-valid">
+                                <span class="tree-leaf-title">مقيداً مضافاً</span>
+                                يضاف إلى العلم، أو الإحسان (عند الغزالي)، أو إلى الجود والعطاء ونحوها من متعلقات القدرة (عند السنوسي).
+                            </div>
+                            <div class="tree-leaf leaf-gold">
+                                <span class="tree-leaf-title">مطلقاً غير مضاف</span>
+                                يُفسّر بصفات الكمال والجلال الجامعة: واسع في كرمه، وتنزهه، وجلاله، وإعطائه، وعلمه، وإرادته، وقدرته.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="matn-subsection" id="sec-2-3" data-section="٣. التحليل النحوي لـ«الواسع الجود» وتفسير الجود والعطاء">٣. التحليل النحوي لـ«الواسع الجود» وتفسير الجود والعطاء <span class="time-badge">00:10:40</span></h3>
+
+            <p>الشيخ الإمام السنوسي أضاف «الواسع» إلى ما هو من معاني أو مفاهيم أو مصاديق القدرة، أو ما يرتبط أو يتعلق بالقدرة، حيث قال: «الواسع الجود»؛ و«الواسع الجود» يعني الذي وسع جوده، على اعتبار ما يقوله النحاة من أن اسم الفاعل مع «أل» يُفسر باسم موصول زائد فعل مبني للمعلوم؛ فيقال مثلاً: <span class="example">القائم</span> الذي قام، و<span class="example">الواسع</span> الذي وسع، بخلاف اسم المفعول مع «أل» فإنه يفسر باسم موصول مع فعل مبني للمجهول. وهذا سيظهر جلياً في كثير من العبارات التي نتعامل معها إذا أردنا تحليل المعنى ابتداءً من تحليل التركيب النحوي؛ لأن العلماء يعتنون في حواشيهم وشروحهم بأصل التركيب النحوي في الوصول بعد ذلك إلى ما وراء هذا التركيب النحوي من المعاني.</p>
+
+            <p>في قوله «الحمد لله الواسع الجود»: «الواسع» مضاف و«الجود» مضاف إليه، لكن الإضافة هنا ليست معنوية، الإضافة هنا <span class="term">لفظية</span>؛ إضافة اسم الفاعل أو إضافة المشتق إلى معموله تكون إضافة لفظية. وفهمنا من الكلام الذي سلف أن السعة هنا سعة معنوية وتفسر بحسب ما أُضيف إليه، وهنا أُضيف إلى الجود، والجود يفسر بالقدرة أو بالإحسان أو بتعلقات القدرة لكن على وجه مخصوص؛ كما ذكر المحشي بأن الجود يفسر بإعطاء ما ينبغي لمن ينبغي على وجه ينبغي، فالإعطاء من متعلقات القدرة.</p>
+
+            <p>ثم قال: «الحمد لله الواسع الجود والعطاء»؛ فإما عطف مرادف، وإما بأن يؤتى للجود معنى ويقال للعطاء معنى آخر.</p>
+        </section>
+
+        <section>
+            <div class="section-head-wrap">
+                <h2 class="matn-section" id="sec-3" data-section="ثالثاً: «الذي شهد بوجوب وجوده ووحدانيته وعظيم جلاله وجوب افتقار الكائنات كلها»">ثالثاً: «الذي شهد بوجوب وجوده ووحدانيته وعظيم جلاله وجوب افتقار الكائنات كلها» <span class="time-badge">00:13:20</span></h2>
+                <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                    <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                    <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                    <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                </svg>
+            </div>
+
+            <blockquote class="quote-matn"><span class="quote-label">متن السنوسي</span> «الذي شهد بوجوب وجوده ووحدانيته وعظيم جلاله وجوب افتقار الكائنات كلها إليه في الأرض والسماء»</blockquote>
+
+            <h3 class="matn-subsection" id="sec-3-1" data-section="١. معنى «الشهادة» وصرفها إلى الدلالة العقلية القاطعة">١. معنى «الشهادة» وصرفها إلى الدلالة العقلية القاطعة <span class="time-badge">00:13:55</span></h3>
+
+            <p>هاهنا تسامح جاء في كلام الشيخ حين قال «شهد». <span class="term">الشهادة</span> في أصل معناها الإقرار والاعتراف والإذعان والتصريح اللفظي الذي ينبئ عن نسبة مخصوصة بقصد الإعلان عن اعتراف مخصوص، أو الشهادة لفظ ينبئ عن اليقين بنسبة مخصوصة، كما يُستعمل في الشهادتين؛ وإذا أردنا تحليل اللفظ قلنا: الشهادة هي إقرار مبني على المشاهدة، والمشاهدة أمر حسي ضروري بديهي إذا جاز التعبير، ثم استُعمل بعد ذلك في الأمر الذي يكون مبنياً على اليقين، خصوصاً في هذا الاستعمال هنا في هذا الموضع أو في نظائره من الشهادتين ونحو ذلك.</p>
+
+            <p>فالشهادة إقرار لفظي أو إقرار باللسان؛ لأني أقول: <span class="example">شهد زيد على عمرو بكذا</span>، أي أقر زيد إقراراً لفظياً بأن عمراً كذا، مبني على مشاهدة أو حس ونحو ذلك على تفصيل هناك. لكن هنا يوجب الفاعلُ المصيرَ إلى <span class="term">الدلالة</span>، أي أن نفسر الشهادة بالدلالة؛ لأن «شهد بوجوب وجوده وجوب افتقار»، فوجوب الافتقار هو فاعل «شهد»، ووجوب الافتقار أمر معنوي وليس من العقلاء ولا إنساناً، وبالتالي «شهد» هنا يراد به: <span class="term">دلّ</span>؛ شهد بوجوب وجوده وجوب افتقار بمعنى: دلّ على وجوب وجوده وجوب افتقار. ولماذا ترك الشيخ لفظ «دلّ» وعبر بـ«شهد»؟ لأن الدلالة هنا صريحة أو مقطوع بها، فحتى يعبر عن الدلالة بمعنى فيه تأكيد وتوثق وتيقن قال: «شهد».</p>
+
+            <h3 class="matn-subsection" id="sec-3-2" data-section="٢. تقسيم الصفات إلى عقلية ونقلية ومدار التوقف على المعجزة">٢. تقسيم الصفات إلى عقلية ونقلية ومدار التوقف على المعجزة <span class="time-badge">00:16:50</span></h3>
+
+            <p>قوله «الذي شهد بوجوب وجوده»: «بوجوب وجوده» هنا أي بوجوده الواجب، «ووحدانيته وعظيم جلاله وجوب افتقار». وهنا مسألة لعل في كلام الشيخ رضي الله تعالى عنه إشارة إليها، وهي مسألة أن بعض صفات الله سبحانه وتعالى دليلها <span class="term">عقلي</span> وبعض صفاته سبحانه وتعالى دليلها <span class="term">نقلي</span>؛ أي عقلي فقط أو نقلي فقط أو عقلي ونقلي على التفصيل الذي لعله مر في الكتاب الماضي.</p>
+
+            <p>هنا حين يقال: شهد بكذا وجوب افتقار الكائنات كلها، أي دل على كذا وجوب افتقار، الدلالة هنا قطعاً ليست نقلية، الدلالة هنا قطعاً عقلية؛ فالشيخ من أول الكتاب يشير إلى مسألة: مسألة <span class="term">الوحدانية</span> التي اختلف فيها، فمن قائل إن دليلها نقلي ومن قائل إن دليلها عقلي. والفرق والمدار على كون الصفة تندرج تحت الصفات التي دليلها عقلي أو الصفات التي دليلها نقلي، المدار هو مسألة <span class="term">المعجزة</span>: هل تتوقف على تلك الصفة أو لا تتوقف؟ إن توقفت فيجب أن يكون دليل الصفة عقلياً، وإلا فلا. وهذه مسألة سيأتي تأكيدها في أثناء الكتاب.</p>
+
+            <div class="callout callout-gold">
+                <span class="callout-title">
+                    <span>ضابط التمييز بين ما دليله عقلي وما دليله نقلي من الصفات</span>
+                    <span class="time-badge">00:17:36</span>
+                </span>
+                <p>المدار في اندراج الصفة تحت الصفات التي دليلها عقلي أو التي دليلها نقلي هو مسألة <strong>المعجزة</strong>: هل تتوقف دلالة المعجزة على تلك الصفة أو لا تتوقف؟ فإن توقفت عليها وجب أن يكون دليل الصفة عقلياً، وإلا فلا.</p>
+            </div>
+
+            <h3 class="matn-subsection" id="sec-3-3" data-section="٣. مفهوم «الجلال» والجمع بين الإطلاق العام ومقابل الجمال">٣. مفهوم «الجلال» والجمع بين الإطلاق العام ومقابل الجمال <span class="time-badge">00:18:45</span></h3>
+
+            <p>قال: «شهد بوجوب وجوده ووحدانيته وعظيم جلاله». لأن <span class="term">الجلال</span> تارة يطلق ويراد به كل صفات التنزيه، لذلك يقال الجلال من صفات الله الجامعة؛ لأنه يدل على صفات التنزيه، وعلى العلو الذاتي — أي العلو المعنوي المنسوب إلى الذات —، وعلى جميع الصفات التي تدل على العظمة والقهر والبطش ونحو ذلك، وجميع صفات الكمال الدالة على الصفات من نحو <span class="example">الجبار</span>، <span class="example">المنتقم</span>، <span class="example">ذي الجلال والإكرام</span> ونحو ذلك.</p>
+
+            <p>فهنا يقال جلال بمعنى صفات كمال تدل على كذا، أو — لنضبط العبارة — جلال يقال في مقابل صفات الكمال الجامعة لا بقيد كونها دالة على بطش وقهر ونحو ذلك مطلقاً، يعني حتى <span class="example">العزيز</span> مثلاً تكون من صفات الجلال؛ كل صفة تدل على مجموع صفات تكون من صفات الجلال لأن الجلال هنا بمعنى الكمال أو التنزه والرفعة، أي كل صفة تدل على التنزه والرفعة أو على مجموع صفات يدل مجموعها على التنزه والرفعة؛ فهنا الجلال بمفهوم عام يطلق على كل صفة حتى لو كانت صفة جمالية. والجلال يقال تارة في مقابل <span class="term">الجمال</span>، فيقال صفة جلالية كالمنتقم والجبار، ويقال صفة جمالية كالرحيم والرحمن والرؤوف ونحو ذلك؛ وهذا اصطلاح، لكن على أي الوجوه الجلال صفة جامعة.</p>
+
+            <div class="callout callout-navy">
+                <span class="callout-title">
+                    <span>تحرير اصطلاحي: إطلاقات «الجلال» ومقابلة «الجمال»</span>
+                    <span class="time-badge">00:19:45</span>
+                </span>
+                <ul class="content-list">
+                    <li><strong>الجلال بالمعنى العام الجامع:</strong> كل صفة تدل على التنزيه والكمال والرفعة والعلو الذاتي، أو مجموع صفات يدل مجموعها على ذلك؛ وبهذا الاعتبار يشمل حتى الصفات الجمالية والصفات الجامعة كـ«العزيز».</li>
+                    <li><strong>الجلال بالمعنى الاصطلاحي المقابل للجمال:</strong> الصفات الدالة على العظمة والقهر والبطش كالمنتقم والجبار، في مقابل الصفات الجمالية كالرحيم والرحمن والرؤوف؛ وعلى أي الوجوه فالجلال صفة جامعة.</li>
+                </ul>
+            </div>
+
+            <p>هنا قال الشيخ: «وعظيم جلاله»، أي وجلاله العظيم. ومجموع الصفات الثلاث التي ذكرها — وجوب الوجود، والوحدانية، والجلال العظيم — يقول الشيخ بعبارته إن هذه الصفات الثلاثة: الوجود، والوحدانية، والجلال الذي ينطوي على صفات كثيرة، كل ذلك دليله عقلي؛ ثم لينطلق الذهن في مفهوم الجلال: هذا دلّ في نظر الشيخ أو بحسب ما تشير إليه عبارة الشيخ على أن الجلال دلّ مثلاً على الانتقام، الجبروت، الرحمة، الرأفة، العزة؛ كل هذا فيما تشير إليه عبارة الشيخ دليله عقلي في ظاهر عبارته.</p>
+
+            <h3 class="matn-subsection" id="sec-3-4" data-section="٤. لفظ «الكائنات» بين كان التامة والناقصة، ومنع اللفظ الموهم، وفائدة «كلها»">٤. لفظ «الكائنات» بين كان التامة والناقصة، ومنع اللفظ الموهم، وفائدة «كلها» <span class="time-badge">00:22:44</span></h3>
+
+            <p>قال: «وجوب افتقار الكائنات كلها إليه في الأرض والسماء». هنا مسألة ستأتي ليس هذا محلاً لها، وهي مسألة افتقار الكائنات لأي وجه ولأي معنى كان. و<span class="term">الكائنات</span> جمع كائنة، والكائنة هي الأمر الحادث، إن صحت لفظة الكائن؛ لأن قد يقول قائل: «الكائن» إما من <span class="term">كان التامة</span> بمعنى الثابت — وكان التامة وصف بها الباري سبحانه وتعالى في السنة النبوية: «كان الله ولا شيء معه» مثلاً، وبالتالي يمكن أن نقول الكائن هو الثابت — وإما في مقابل ذلك قد يكون من <span class="term">كان الناقصة</span> الدالة على اتصاف المبتدأ بالخبر أو المسند إليه بالمسند؛ وهنا «كان» من كان الناقصة لا تصدق إلا على الحوادث.</p>
+
+            <p>لكن في الاستعمال في كلام الأئمة والعلماء، ربما لا نجد أنهم يطلقون الكائن ويريدون به اسم فاعل مشتقاً أو صفة مشبهة مشتقة من كان التامة؛ فـ«كائن» دائماً في استعمالاتهم تطلق على الحوادث، على المتجدد بعد عدم؛ وهذا ربما إشكال لغوي.</p>
+
+            <div class="callout callout-gold">
+                <span class="callout-title">
+                    <span>قاعدة عقدية: الامتناع عن إطلاق اللفظ الموهم على الباري سبحانه</span>
+                    <span class="time-badge">00:24:30</span>
+                </span>
+                <p>وإن كان في أصل اللغة يمكن أن نشتق لفظة «الكائن» من الفعل «كان» ومن كان التامة وبالتالي تصدق بمعنى الثابت، فإنهم يقولون: لا نفعل ذلك لأن هذا اللفظ موهم، وعندنا القاعدة التي تتكرر دائماً في كتب العقائد أن <span class="example-bad">اللفظ الموهم لا يُطلق على الباري سبحانه وتعالى</span>. أما إذا ورد حديث فيه أن الله «كائن»، ففي هذه الحالة ينظر العلماء في هذا الحديث: هل هذا الإطلاق كان في سياق مخصوص؟ هل صح هذا الحديث؟ ونحو ذلك؛ وبالتالي يمكن أن يُطلق هذا اللفظ على الباري سبحانه وتعالى أو يمتنع.</p>
+            </div>
+
+            <p>قال: «وجوب افتقار الكائنات كلها». «كلها» هنا لماذا يذكرها الشيخ مع أن الفاهم قد يفهم أن «الكائنات» عام وأن «أل» هنا للاستغراق؟ يقال: ليست «أل» نصاً في الاستغراق؛ فـ«أل» في قوله «الكائنات» لا تكون نصاً في الاستغراق، والذي يوجب حمل «أل» على الاستغراق هو السياق، كأن يقترن بـ«أل» ما يفيد أنها كانت للاستغراق كلفظ «كلها» أو كالاستثناء مثلاً، كأن يقال: الكائنات كلها إلا كذا يتصف بكذا، فكان الاستثناء في هذا السياق علامة وقرينة على أن «أل» دالة على العموم؛ لذلك أكد الشيخ العموم بقوله «كلها». ولنقل هكذا: «أل» في قوله «الكائنات» محتملة للجنسية وغير الجنسية، وللعموم وغير العموم، فجاء بقوله «كلها» لدفع ما قد يتوهم من عدم العموم. قال: «وجوب افتقار الكائنات كلها إليه في الأرض والسماء».</p>
+        </section>
+
+        <section>
+            <div class="section-head-wrap">
+                <h2 class="matn-section" id="sec-4" data-section="رابعاً: «العزيز الذي عز ملكه عن أن يكون له شريك»">رابعاً: «العزيز الذي عز ملكه عن أن يكون له شريك» <span class="time-badge">00:26:55</span></h2>
+                <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                    <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                    <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                    <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                </svg>
+            </div>
+
+            <blockquote class="quote-matn"><span class="quote-label">متن السنوسي</span> «العزيز الذي عز ملكه [وفي بعض النسخ: الذي عز في ملكه] عن أن يكون له شريك في تدبير شيء ما، فتعالى وعز وجل عن الشركاء»</blockquote>
+
+            <h3 class="matn-subsection" id="sec-4-1" data-section="١. الوجه النحوي ومعنى «العزيز» وضوابطه عند الغزالي">١. الوجه النحوي ومعنى «العزيز» وضوابطه عند الغزالي <span class="time-badge">00:26:55</span></h3>
+
+            <p>يجوز نحوياً أن يقال «الحمد لله الواسع العزيز» على تفصيل عندهم؛ لأن المنعوت إذا وقع العلم به جاز <span class="term">قطع النعت</span>، وهو ما يعرف بمسألة قطع النعت إلى غيره.</p>
+
+            <p><span class="term">العزة</span> في أصل المفهوم اللغوي فيه معنى الندرة إذا صح التعبير، بل ما هو أكثر وأعمق وأشد من الندرة، وهو <span class="term">انعدام النظير</span>؛ فيقال مثلاً عزيز بمعنى نادر، أو عزيز بمعنى لا مثال له. وهذا المعنى لا يُكتفى به، أي لا يقال عزيز معناه لا مثال له، أو عزيز بمعنى أنه واحد فقط؛ لأنه يشبه أن يكون مفهوم العزيز بهذا المعنى قريباً من مفهوم الوحدانية. «العزيز» فيه مع نفي المثال أو مع الوحدانية إثبات العظمة وإثبات الكمال؛ فعدم المثال هنا من عظمة هذا المتصف بالعزة.</p>
+
+            <p>لذلك الإمام الغزالي لما جاء إلى هذا اللفظ في «المقصد الأسنى» قال: العزيز يجب أن يجتمع في مفهومه معانٍ:</p>
+            <ol class="content-list">
+                <li><strong>أولاً:</strong> لا مثال له.</li>
+                <li><strong>ثانياً:</strong> تشتد الحاجة إليه.</li>
+                <li><strong>ثالثاً:</strong> يصعب الوصول إليه.</li>
+            </ol>
+            <p>وقال: ما لم تجتمع هذه المعاني الثلاثة لا نطلق اسم العزيز في أصل الاصطلاح القرآني أو الشرعي أو نحو ذلك؛ فيجب أن يعظم خطره، وأن يكون عظيماً في ذاته، وأن يعظم نفعه بحيث تشتد الحاجة إليه، وأن يكون كاملاً منزهاً عن أن يصيبه شيء؛ فكل هذه المعاني يجمعها قوله «العزيز».</p>
+
+            <h3 class="matn-subsection" id="sec-4-2" data-section="٢. المراتب العقدية عند الإمام الغزالي ومركزية قاعدة التنزيه">٢. المراتب العقدية عند الإمام الغزالي ومركزية قاعدة التنزيه <span class="time-badge">00:30:18</span></h3>
+
+            <p>هنا إشارة إلى أن الإمام الغزالي رضي الله تعالى عنه في المستويات العقدية عنده يجعل المباحث المتعلقة ببيان مفهوم الأسماء الحسنى وتأمل هذه المفاهيم من خلال الاستعمال الشرعي أو من خلال ما يبينه أهل السنة ونحوهم، يجعل ذلك مرتبة فوق مرتبة العلم بالعقائد مع الأدلة من حيث تحصيل العقائد؛ فلنقل إن المسألة عنده على مراتب، ذكر هذا — أعتقد — في «الأربعين» وغيره:</p>
+
+            <div class="logic-tree">
+                <div class="tree-title">
+                    <span>مراتب تحصيل العقائد عند الإمام الغزالي</span>
+                    <span class="time-badge">00:30:18 – 00:33:18</span>
+                </div>
+                <div class="tree-root-wrap"><span class="tree-root">المراتب العقدية عند الغزالي</span></div>
+                <div class="tree-stem-wrap">
+                    <div class="tree-stem"></div>
+                    <span class="tree-aspect">تدرجاً في التحصيل مع عدم تناقض بعضها مع بعض</span>
+                    <div class="tree-stem"></div>
+                </div>
+                <div class="tree-branches">
+                    <div class="tree-node">
+                        <span class="tree-node-title">المرتبة الأولى: العقائد المجردة عن الأدلة</span>
+                        <div class="tree-node-desc">العقائد الجملية على نحو ما في «الرسالة القدسية»؛ وهو مستوى البسيط والقدر الواجب الذي يجب الاعتقاد به ولو تقليداً عنده.</div>
+                    </div>
+                    <div class="tree-node">
+                        <span class="tree-node-title">المرتبة الثانية: العقائد مع الأدلة الكلامية</span>
+                        <div class="tree-node-desc">وهي مراتب، كمرتبة «شرح الرسالة القدسية»، ثم مرتبة أعلى ما في «الاقتصاد»؛ للتحايل على الإشكالات والشبهات بالأدلة الكلامية لأن الإنسان سؤول بطبعه.</div>
+                    </div>
+                    <div class="tree-node node-gold">
+                        <span class="tree-node-title">المرتبة الثالثة: حقائق الذات والأسماء الحسنى</span>
+                        <div class="tree-node-desc">المبثوثة في «المقصد الأسنى» وفق مذهب أهل السنة، وهي فوق مرتبة ما في «الاقتصاد والاعتقاد»، وكل مرتبة لا تناقض الأخرى.</div>
+                    </div>
+                </div>
+            </div>
+
+            <p>فمنهم من يكتفي بالعقائد الجملية على نحو ما في «الرسالة القدسية» مثلاً، فهذا للعامة ونحوهم قدر ومستوى، هذا المستوى الأول، مستوى البسيط، هذا القدر الواجب الذي يجب الاعتقاد به ولو تقليداً عنده — وستأتي في مباحث مسألة المقلد رأي الإمام الغزالي، والإمام السنوسي فصّل في مسألة التقليد كثيراً ونقل عن الشيخ ابن العربي المالكي مقطعاً طويلاً من بعض كتبه —. ثم عقائد مع الأدلة، والعقائد التي مع الأدلة يمكن أن تكون مراتب: مرتبة ما في «شرح الرسالة القدسية»، ومرتبة أعلى ما في «الاقتصاد»؛ لأن الإنسان بطبعه كما يقرر الغزالي سؤول، تعرض عليه إشكالات، فالشبهة قد تنطلق من الإنسان ذاته وقد تعرض عليه من خارج، فيحتاج إلى ما يسميه الإمام الغزالي التحايل على هذه الإشكالات من خلال الأدلة الكلامية. ومرتبة فوق ذلك تُبيّن فيها بعض الحقائق المتعلقة بالذات الإلهية وفق مذهب أهل السنة، مرتبة بثها الإمام الغزالي وبينها وفصلها في «المقصد الأسنى»؛ فهي — أي المذكور في المقصد الأسنى عنده — فوق مرتبة ما في الاقتصاد والاعتقاد، وكل مرتبة لا تناقض الأخرى، لا كما في عقائد بعض القوم.</p>
+
+            <p>وعوداً على عبارة الإمام رضي الله تعالى عنه «العزيز»: حاصل ما مر في بيان مفهوم العزيز أن العزيز من صفات التنزيه أو من صفات الجلال؛ لأن انعدام المثيل، وأن تشتد الحاجة إلى المتصف باسم العزيز، وأن يتعذر بلوغه أو الوصول إليه، أو أن يكون أحد مجارياً له في شيء من صفاته أو أفعاله، كل هذا يعني <span class="term">التنزيه</span>. فالتنزيه له أشكال كثيرة؛ وكلما خاض الإنسان في مباحث العقيدة على مشرب أهل السنة رضي الله تعالى عنهم يجد أن التنزيه مفهوم حاضر وواسع، بل أكثر ما تدور عليه العقائد هو هذا التنزيه؛ لأن حتى في الإثبات يجب أن يحضر التنزيه: نثبت العلم لكن مع التنزيه عن أن يكون مشابهاً للحوادث، ونثبت القدرة والإرادة وغيرها من الصفات لكن مع قاعدة التنزيه التي يجب أن تكون منطبقة على كل تلك الصفات.</p>
+
+            <h3 class="matn-subsection" id="sec-4-3" data-section="٣. معنى «عز ملكه»، والاستبداد بالقدرة، وتقديم «جل» على «عز»">٣. معنى «عز ملكه»، والاستبداد بالقدرة، وتقديم «جل» على «عز» <span class="time-badge">00:34:44</span></h3>
+
+            <p>يقول الشيخ: «العزيز الذي عز ملكه» أو كما في بعض النسخ: «الذي عز في ملكه». هنا «عز» يفسر بما فسر به لفظ «العزيز»؛ لأننا قلنا العزيز فيه معنى التنزيه، وفيه معنى الجلال، وهنا فيه معنى القلة، لكن القلة هنا قد تستخدم في كلام الأئمة — كما في نحو قولهم في العزيز «الذي يقل وجود مثله»، كما حصل في كلام الإمام الغزالي مثلاً — فتُفسر بمعنى العدم؛ استخدام القلة بمعنى العدم.</p>
+
+            <p>فالعزة إذا كانت صفة الجلال أو صفة التنزيه، فإذاً «عز» يعني انعدم كذا، أو تعالى أو ارتفع: «العزيز الذي عز ملكه» أو «عز في ملكه» أي تنزه في ملكه عن أن يكون له شريك في تدبير شيء ما. فالكلام هنا عن <span class="term">استبداد الله سبحانه وتعالى بالقدرة</span>؛ فكأننا نقول: العزيز يمكن أن يطلق إطلاقاً مطلقاً، ويمكن أن يطلق في سياق العزة في الملك كما ذكر الشيخ هنا، أو هذا أحد معاني العزة، فالشيخ كأنه يذكر أحد معاني العزة.</p>
+
+            <p>والشيخ هنا ماذا يريد من العبارة؟ ليس ثناءً فقط؛ فكما لاحظنا أن ذكره لمسألة الوحدانية في ذلك السياق ينبع عن اختياره في مبحث الوحدانية هل هي من الصفات العقلية أو الصفات النقلية، فهنا ليس المقصود فقط ذكر صفات الإجلال دون إيصال معنى؛ بل الشيخ يريد أن يقول إن الله مستبد بالقدرة فلا أثر لغيره — وهذه مسألة <span class="term">خلق الأفعال</span> —، فالشيخ حين قال «العزيز» ولم يقف، بل قال: «الذي عز في ملكه عن أن يكون له شريك في تدبير شيء ما»، فهذا <span class="example-bad">رد على من يقول بتأثير القدرة الحادثة</span>، سواء كانوا مذهباً إسلامياً أو غير مذهب إسلامي. هذا الوجه الذي لأجله استطرد فذكر بعد قوله «العزيز» هذه العبارة.</p>
+
+            <p>قال: «فتعالى وعز وجل عن الشركاء» — وقد يستخدم الإمام في مواضع «جل وعز» أو «فتعالى جل وعز» أو «فتعالى وجل وعز» على اختلاف النسخ —. لكن الإمام كما نبه غير واحد من شراح كتب الإمام السنوسي يستخدم كثيراً تقديم «جل» على «عز»؛ فـ«جلّ» باعتبار أنه لفظ يدل على التنزيه، و«عزّ» على الاتصاف بصفات العزة أي إثبات، لكن على أي حال التقديم والتأخير قد يكون لوجه وقد لا يكون.</p>
+        </section>
+
+        <section>
+            <div class="section-head-wrap">
+                <h2 class="matn-section" id="sec-5" data-section="خامساً: «الرحيم الرحمن الذي عمت نعمه العوالم كلها»">خامساً: «الرحيم الرحمن الذي عمت نعمه العوالم كلها» <span class="time-badge">00:39:04</span></h2>
+                <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                    <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                    <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                    <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                </svg>
+            </div>
+
+            <blockquote class="quote-matn"><span class="quote-label">متن السنوسي</span> «الرحيم الرحمن، الذي عمت نعمه العوالم كلها فلا مخلص لكائن عن تلك النعماء»</blockquote>
+
+            <h3 class="matn-subsection" id="sec-5-1" data-section="١. نكتة تقديم «الرحيم» على «الرحمن» وخلاف ترتيب البسملة">١. نكتة تقديم «الرحيم» على «الرحمن» وخلاف ترتيب البسملة <span class="time-badge">00:39:04</span></h3>
+
+            <p>هنا الشيخ ذكر صفات الرحمة، ولكن غاير الترتيب الموجود في البسملة. وعندهم قاعدة تشبه قاعدة أن الشيء إذا جاء على أصله أو عادته فلا يُسأل عن علة المجيء أو علة الورود؛ مثلاً في النحو يقال: الأصل في الفعل أن يكون مبنياً، فلما جاء المضارع على خلاف الأصل سألوا عن علته، فقالوا: لم أعرب الفعل المضارع؟ لم كان معرباً؟ فيؤتى بالعلل التي لأجلها كان الفعل المضارع معرباً لأن هذا على خلاف الأصل. شبيه بهذا — فقط للتقريب — أن الدارج في كلامهم موافقة الترتيب بين «الرحمن» و«الرحيم» للبسملة جرياً على الأصل أي اتباعاً للوارد؛ وخالف الشيخ هذا الأصل وقال: «الرحيم الرحمن»، فيُسأل هنا عن نكتة المخالفة: لمَ قدّم الرحيم على الرحمن؟</p>
+
+            <p>مر معنا أن الرحيم والرحمن كلاهما من صفات الرحمة فيؤولان باعتبار المبدأ وباعتبار الغاية، هذا كلام قد مر؛ لكن هنا يؤسس على ما مر في بعض الكتب من التفريق بين الرحيم والرحمن، فيقال: <span class="term">الرحمن</span> المنعم بجلائل النعم — المنعم بالنعم العظيمة —، و<span class="term">الرحيم</span> المنعم بدقائق النعم. وإن كان بعضهم يريد الابتعاد عن المقاربة أو المقارنة بين الرحيم والرحمن من هذا الوجه لأن هذا قد يجر إلى وصف بعض نعم الله مثلاً بالصغر ونحو ذلك؛ لكن المهم أن المعنى هو الذي بلغ: أي النعم تتفاوت، فمثلاً نعمة الإيمان نعمة جليلة، ونعمة الطعام والشراب لا تقارن ولا تضاهي ولا تساوي ولا تعادل مثلاً نعمة الإيمان، وهكذا؛ فوجود مراتب في النعم هذا أمر ظاهر، فقالوا: المرتبة العليا هي من آثار رحمانيته والمرتبة الدنيا — وكل شيء عالٍ — من آثار رحيميته.</p>
+
+            <p>فالشيخ هنا لما قال «الرحيم الرحمن»، قال في الحاشية: لعل سبب تقديم الرحيم على الرحمن أن الشيخ يريد <span class="term">الترقي</span>، أو سلك فيه كما قال طريق الترقي، أي الانتقال من الأدنى للأعلى؛ فالرحيم بما أنها تشير وتدل على تفضله سبحانه وتعالى بالنعم الدقيقة فهي أدنى من الرحمن، أي أن النعم الدقيقة أدنى من النعم الجليلة التي يشير إليها لفظ الرحمن. وأحياناً العبارات تضيق عن المعنى، ولكن المهم أن حسن الظن بالقائل أحياناً يفسر المراد.</p>
+
+            <h3 class="matn-subsection" id="sec-5-2" data-section="٢. إشكال شمول النعمة للكفر والمعاصي والوجوه الثلاثة في حله">٢. إشكال شمول النعمة للكفر والمعاصي والوجوه الثلاثة في حله <span class="time-badge">00:43:29</span></h3>
+
+            <p>قوله: «الذي عمت نعمه العوالم كلها فلا مخلص لكائن عن تلك النعماء». العبارة ظاهرة، لكن الشيخ رضي الله تعالى عنه قال «عمت نعمه»، وهناك بحث يأتي في كتب العقائد وحتى في كتب الفقه عن مفهوم النعم ومفهوم النعمة: هل الكافر منعم عليه أو لا؟ وهل الحلال والحرام كلاهما يصدق عليه مفهوم النعمة أو لا؟ بحث من هذا القبيل.</p>
+
+            <p>بناءً على هذا المفهوم من أن النعم لا تصدق على الكفر وعلى الخذلان وعلى المعاصي ونحو ذلك — هذا المفهوم الذي أكثرنا مر عليه — لما قال الشيخ «الذي عمت نعمه العوالم» لا بد من المصير إلى شرح للعبارة لا يتناقض مع ذلك المقرر. كيف؟ يمكن أن يكون المتبادر قبل النظر والالتفات إلى مفهوم «نعمة» وذلك الخلاف الذي وقع في مفهوم «نعم» أن يقع المعنى في أول النظر: عمت نعمه العوالم كلها، فكل شيء نعم، كل ما وقع على هذه العوالم — على أفراد هذه العوالم، على أنواع هذه العوالم — فهو نعمة، من غير الالتفات إلى ذلك المفهوم الذي أشير إليه؛ لكن مع الالتفات إليه يصبح هذا المعنى غير صحيح وغير دقيق، لم؟ لأنه لا يقال «الذي عمت نعمه العوالم كلها» بحيث يكون كل ما وقع على أفراد هذه العوالم أو على ما يدخل في هذه العوالم نعمة؛ لأن مما يقع على أفراد هذه العوالم <span class="example-bad">الكفر والمعاصي والخذلان والحرام، وتلك ليست بنعم ولا يصدق عليها أنها نعمة</span>.</p>
+
+            <div class="dialectic-flow">
+                <div class="dialectic-title">
+                    <span>الإشكال في «عمت نعمه العوالم كلها» والوجوه الثلاثة في توجيهه</span>
+                    <span class="time-badge">00:44:27 – 00:49:51</span>
+                </div>
+                <div class="dialectic-item role-obj">
+                    <div class="dialectic-role">الإشكال المتبادر</div>
+                    <div class="dialectic-body">لا يصح حمل النعم على كل ما يقع على أفراد العوالم؛ لأن الكفر والمعاصي والخذلان والحرام مما يقع على أفرادها ولا يصدق عليه أنه نعمة.</div>
+                </div>
+                <div class="dialectic-item role-ans">
+                    <div class="dialectic-role">الوجه الأول (اقتراح المحشي)</div>
+                    <div class="dialectic-body">المراد بالنعمة هنا <strong>نعمة الوجود</strong>؛ فكل كائن (حادث) قد ثبتت له هذه النعمة ولا مخلص لواحد من الكائنات عنها. وأما جمع «نعمه» مع أن الوجود نعمة واحدة فباعتبار تعدد أنواع الوجود وأفراده (وجود زيد، وجود عمرو، وجود خالد...).</div>
+                </div>
+                <div class="dialectic-item role-ans">
+                    <div class="dialectic-role">الوجه الثاني (الإطلاق اللغوي)</div>
+                    <div class="dialectic-body">أن المراد بالنعمة هنا معناها اللغوي العام: <strong>كل ما لاءم الطبع</strong> وكل منفعة، سواء كانت محمودة العاقبة أم لا؛ بخلاف الاستعمال الشرعي الذي يرى فريق من الأئمة اختصاصه بالمؤمنين باعتبار العاقبة (نظير مسألة الرزق في الحلال والحرام).</div>
+                </div>
+                <div class="dialectic-item role-sup">
+                    <div class="dialectic-role">الوجه الثالث (التسامح والمجاز)</div>
+                    <div class="dialectic-body">أن المراد بالنعمة على طريق التسامح والمجاز: <strong>الرحمة</strong>؛ أي عمت رحماته أو عمت رحمته، استناداً للآية التي أشار لها المحشي: <span class="quran">﴿وَرَحْمَتِي وَسِعَتْ كُلَّ شَيْءٍ﴾</span> <span class="quran-ref">[الأعراف: ١٥٦]</span>.</div>
+                </div>
+            </div>
+
+            <p>ففي التوجيه الأول، يقترح المحشي أن المراد بالنعمة هنا نعمة الوجود؛ لأنه قال «العوالم» وأكد العموم بقوله «كلها»: «الذي عمت نعمه العوالم كلها»، والنعمة التي عمت العوالم كلها هي الوجود، «فلا مخلص لكائن عن تلك النعماء»، والكائن هو الحادث، أي فلا مخلص كما قال في الحاشية لواحد من الكائنات عن تلك النعماء؛ فكل ما هو كائن قد أخذ بهذه النعمة، قد ثبتت له هذه النعمة. هذا هو المعنى الأول: الذي عمت نعمه التي هي الوجودات، يعني وجود زيد، وجود عمرو، وجود خالد، وجود ذلك الكائن؛ ولماذا لم يقل «عمت نعمته» إذا كان الوجود هو المراد، لأن الكلام عن نعمة واحدة؟ فيقال: قال «نعمه» بالجمع باعتبار أنواع الوجود كما مرت الإشارة إليه.</p>
+
+            <p>والوجه الثاني: أن النعمة هنا يراد بها كل ما لاءم الطبع، كل منفعة تسمى نعمة في الإطلاق اللغوي؛ يقول: الشيخ أطلق النعمة ولم يرد النعمة في الاستعمال الشرعي إذا صح التعبير؛ لأن النعمة في الاستعمال الشرعي كما يرى فريق من الأئمة خاصة بالعباد المؤمنين ولا تعم الكافرين، لأن الشيء يسمى نعمة كما سيأتي باعتبار العاقبة — وهذه مسألة تشبه مسألة الرزق هل يسمى الحرام رزقاً كما يسمى الحلال أو لا، وهو بحث يأتي —. فكل ملائم للطبع سواء كان محمود العاقبة أو ليس محمود العاقبة، وبالتالي العبارة تفسر على هذا الوجه. وهنا ننظر في حل العبارة وما المعاني التي يمكن أن نفهمها من هذه العبارة؛ يمكن أن نأخذ منها ما يُفهم من الدرج ونمضي، لكن التدقيق — أو حتى لا يمكن أن نسميه تدقيقاً، بل النظر البسيط في أمثال هذه العبارات — يعوّد النظر، يعوّد الذهن على كيفية التعامل مع العبارات.</p>
+
+            <p>والوجه الثالث: أن المراد بالنعمة هنا على طريق التسامح والمجاز «الرحمة»؛ «الذي عمت نعمه» أي عمت رحماته أو عمت رحمته، بناءً على أو استناداً للآية التي أشار لها المحشي: <span class="quran">﴿وَرَحْمَتِي وَسِعَتْ كُلَّ شَيْءٍ﴾</span> <span class="quran-ref">[الأعراف: ١٥٦]</span>.</p>
+
+            <h3 class="matn-subsection" id="sec-5-3" data-section="٣. المبحث اللغوي في جمع «العوالم» ولفظ «النعماء»">٣. المبحث اللغوي في جمع «العوالم» ولفظ «النعماء» <span class="time-badge">00:49:51</span></h3>
+
+            <p>على أي الأحوال، قوله «الذي عمت نعمه العوالم كلها فلا مخلص»: هنا بحث لغوي في قوله «العوالم». العوالم إذا قيل جمع <span class="term">عالم</span>، وفُسر العالم بالتعريف المشهور: ما سوى الله وصفاته أو ما سوى الله تعالى، فما وجه الجمع؟ لأن الجمع يؤذن ويشعر بالتمايز بين الأفراد التي أشار إليها أو دل عليها هذا الجمع؛ الجمع فرع التغاير، فرع الاثنينية، فرع الكثرة. وهنا «العوالم» يراد به جمع عالم، وعالم كل ما سوى الله، فما وجه جعله جمعاً، ولمَ لمْ يقل مثلاً «عمت نعمته العالم كله فلا مخلص»؟</p>
+
+            <p>فجواب هذا السؤال الذي قد يتبادر أن «العالم» كما يطلق على ما سوى الله يطلق على الأنواع والأجناس التي تندرج فيما سوى الله سبحانه وتعالى؛ فالجمع باعتبار هذا الملحظ أو هذا الوجه؛ فالعوالم هي عوالم أجناس أو عوالم أنواع، وتندرج تحت هذه العوالم الجنسية والنوعية جميع ما سوى الله سبحانه وتعالى. فقال: «الذي عمت نعمه العوالم كلها فلا مخلص لكائن عن تلك النعماء»؛ و«النعماء» إما أن النعماء جمع نعمة، وإما لفظ مرادف للنعمة.</p>
+        </section>
+
+        <section>
+            <div class="section-head-wrap">
+                <h2 class="matn-section" id="sec-6" data-section="سادساً: «الواسع الكريم المنفرد بالإيجاد» وعجز العباد عن الشكر">سادساً: «الواسع الكريم المنفرد بالإيجاد» وعجز العباد عن الشكر <span class="time-badge">00:52:10</span></h2>
+                <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                    <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                    <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                    <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                </svg>
+            </div>
+
+            <blockquote class="quote-matn"><span class="quote-label">متن السنوسي</span> «الواسع الكريم المنفرد بالإيجاد، فلا يستطاع شكر نعمه إلا بما هو من نعمه الجمة»</blockquote>
+
+            <h3 class="matn-subsection" id="sec-6-1" data-section="١. براعة الاستهلال وتكرار «الواسع» مقروناً بـ«الكريم»">١. براعة الاستهلال وتكرار «الواسع» مقروناً بـ«الكريم» <span class="time-badge">00:52:10</span></h3>
+
+            <p>أعاد المصنف التعبير بقوله «الواسع»: في الأول قال «الحمد لله الواسع الجود»، واللفظ الثاني «العزيز الذي عز في ملكه، الرحيم الرحمن»، ثم قال: «الواسع الكريم المنفرد بالإيجاد، فلا يستطاع شكر نعمه إلا بما هو من نعمه الجمة». هنا «الواسع» يراد به عين المعنى الذي تقدم، لكن هنا ما أضافه، فقط ذكر لفظاً قريباً من معناه وهو «الكريم»: «الواسع الكريم المنفرد».</p>
+
+            <p>و«المنفرد بالإيجاد» إشارة إلى ما تقدم معناه، أي إن الشيخ يريد هنا أن يؤكد بعض العقائد؛ هو يكتب هنا ويستحضر عقائد ويشير إلى عقائد في ضمن كلامه بناءً على ما يسمى بـ<span class="term">براعة الاستهلال</span> ونحو ذلك، ويستحضر أنه يكتب في العقائد وهناك مسائل وقع الخلاف فيها وهناك فرق يرد عليها، فيشير إلى جملة تلك العقائد المهمة أو بعض من تلك الجملة في هذه الألفاظ.</p>
+
+            <h3 class="matn-subsection" id="sec-6-2" data-section="٢. وجه العموم في «المنفرد بالإيجاد» والرد على المعتزلة">٢. وجه العموم في «المنفرد بالإيجاد» والرد على المعتزلة <span class="time-badge">00:53:59</span></h3>
+
+            <p>يقول: «المنفرد بالإيجاد». واضح ما في المنفرد بالإيجاد من الإشارة السابقة، أي الكلام في مقابل <span class="example-bad">رأي المعتزلة</span>، وهذه مسألة ستأتي إن شاء الله بالتفصيل في هذا الكتاب. والمراد بـ«المنفرد بالإيجاد» هنا أنه منفرد بكل إيجاد؛ لأن واضح جداً من كلام الشيخ — مع استحضار أنه يريد أن يرد على من قال بأن <span class="example-bad">القدرة الحادثة توجد أو تؤثر</span> أو نحو ذلك (وهو قول مردود) — أنه يجب حمل العبارة على العموم حتى يقع هذا الدفع وهذا القصد، فنقول: المنفرد بالإيجاد أي المنفرد بكل إيجاد؛ فـ«أل» في «الإيجاد» كما قال المحشي للاستغراق. ولماذا بيّن المحشي هذا؟ ليشير إلى هذا المعنى؛ لأنه لا يقع دفع رأي من يثبت التأثير للقدرة أو الإيجاد للقدرة كما يعبر الشيخ هنا إلا بحمل الكلام على الاستغراق.</p>
+
+            <p>ولا يُحمل الكلام على الاستغراق إلا بأحد وجهين:</p>
+            <ol class="content-list">
+                <li><strong>الوجه الأول:</strong> أن يقال «أل» في قوله «الإيجاد» دالة على <span class="term">الاستغراق</span>؛ فأقول مثلاً: <span class="quran">﴿وَالْعَصْرِ إِنَّ الْإِنسَانَ لَفِي خُسْرٍ﴾</span> <span class="quran-ref">[العصر: ١–٢]</span>، «أل» هنا للاستغراق، فإذاً يصح أن نقول إن كل إنسان في خسر، ثم وقع الاستثناء في الآية التالية؛ وهنا نفس الشيء: المنفرد بالإيجاد أي بكل إيجاد.</li>
+                <li><strong>الوجه الثاني:</strong> أن يقال «أل» هنا ليست للاستغراق، بل هي «أل» التي هي <span class="term">عوض عن المضاف</span>؛ كما في «أل» الداخلة على «بعض» و«كل» — هذا أقرب مثال —؛ فيقال مثلاً: «بعض» لا تستخدم إلا مضافة، و«كل» من الألفاظ التي لا تستخدم إلا مضافة، فإذا استُخدمت معرّفة بـ«أل» عندما نجيز ذلك، فيقال «أل» هذه ليست دالة لا على العهد ولا على الاستغراق، بل هي نائبة عن المضاف إليه، مثل أن أقول «كل الناس» فأقول «الكل»، فـ«أل» هنا نابت عن ذلك المضاف؛ وهناك «أل» تكون عوضاً عن المضاف إليه وهذا لا يقع فقط في خصوص «بعض» و«كل»، ولكن لأنه مثال واضح من كتب النحو. وهنا يقول الشيخ: «بالإيجاد» «أل» نائبة عن مضاف أو عوض عن مضاف، فإذاً يقدر هذا المضاف بحسبه، وهنا كل كائن؛ بالإيجاد أي بإيجاد كل كائن.</li>
+            </ol>
+
+            <p>وإذا كان الله سبحانه وتعالى هو الموجد لكل كائن، «فلا يستطاع شكر نعمه» أي لا يستطاع الشكر لنعمه إلا بما هو من نعمه الجمة؛ فيترتب على كونه المنفرد بالإيجاد هذا المعنى.</p>
+        </section>
+
+        <section>
+            <div class="section-head-wrap">
+                <h2 class="matn-section" id="sec-7" data-section="سابعاً: «الغني القدوس» والتنزيه عن الأغراض والأعوان والوكلاء والوزراء">سابعاً: «الغني القدوس» والتنزيه عن الأغراض والأعوان والوكلاء والوزراء <span class="time-badge">00:57:35</span></h2>
+                <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                    <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                    <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                    <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                </svg>
+            </div>
+
+            <blockquote class="quote-matn"><span class="quote-label">متن السنوسي</span> «الغني القدوس، فلا وصول إلى شيء من فضله إلا بمحض فضله، تعالى ربنا وجل عن الأغراض والأعوان والوكلاء والوزراء»</blockquote>
+
+            <h3 class="matn-subsection" id="sec-7-1" data-section="١. معنى «الغني» وصلته بالقيام بالنفس وتفرّع «القدوس» عليه">١. معنى «الغني» وصلته بالقيام بالنفس وتفرّع «القدوس» عليه <span class="time-badge">00:57:35</span></h3>
+
+            <p>«الغني» و«القدوس» من الصفات الدالة على التنزيه، ويشبه أن يكون معناهما متقارباً؛ لأن الغنى المطلق يتضمن اتصاف الله بصفة كمالية — حتى يتصف بالغنى المطلق يكون متصفاً بصفات الكمال — في ذات الوقت الذي نلحظ فيه أن الغني معنىً يتضمن أنه يتصف بصفات الكمال وأيضاً يستقل بالإيجاد والفعل ونحو ذلك. و«القدوس» هنا يقول الشيخ: قدوس يعني منزه، منزه عن العيوب ونحو ذلك.</p>
+
+            <p>والغنى يمكن أن نفسره بعين ما نفسر به القدوس، لكن الإمام الغزالي في «المقصد الأسنى» قال: <span class="term">الغني</span> هو الذي لا تعلق له بغيره مطلقاً، لا في ذاته، ولا في صفاته، ولا في أفعاله — ولا في أفعاله بمعنى أن لا يحتاج إلى غيره في فعل من أفعاله —؛ فالتنزه عن العلاقة مع الأغيار هو مفهوم الغنى المطلق، أو يقال مثلاً: ذاته لا تتعلق بأمر خارج عن ذاته يتوقف أو تتوقف عليه هذه الذات في وجودها أو في كمالها ونحو ذلك. هذا هو الغنى، ويتفرع عن الغنى مفاهيم.</p>
+
+            <div class="callout callout-navy">
+                <span class="callout-title">
+                    <span>تحرير اصطلاحي: «الغني» و«القيام بالنفس» وعلاقة الغني بالقدوس</span>
+                    <span class="time-badge">00:58:25 – 01:02:59</span>
+                </span>
+                <ul class="content-list">
+                    <li><strong>الغني والقيام بالنفس:</strong> الغنى أحد الاصطلاحات أو تعبير آخر عما يسمى عندهم بالقيام بالنفس؛ فالقيام بالنفس والغنى تعبيران عن ذلك المعنى المراد، وإن كان «الغني» يشير إلى معانٍ أوسع من «القائم بنفسه»، وقد نجد أن «القائم بنفسه» تعبير وقع في كلام المتأخرين ولا نجده في كلام المتقدمين، بينما ورد وصفه سبحانه بـ«الغني» في كلام المتقدمين. والغني ضد الفقير، وهو داخل تحت صفات التنزيه أو الصفات السلبية على نحو ما يعبر المتأخرون.</li>
+                    <li><strong>تفرّع القدوس على الغني:</strong> «القدوس» ليس عين المعنى الذي سبق، وإن اشترك القدوس والغني في التنزه وفي التعالي وفي كون كل منهما وصفاً سلبياً؛ بل القدوس هنا فرع الغنى؛ لأنه إذا قيل الغني هو الذي لا تتعلق ذاته ولا صفاته ولا كماله بغيره، وهو الذي يحتاج إليه كل شيء ولا يحتاج هو إلى شيء، فمن كان هذا وصفه فيجب أن يكون مبرأً عن العيوب. فيظهر هذا وجه العلاقة بين الغني والقدوس، كما هو جلي جداً العلاقة بين الواسع (المعطي ما ينبغي لمن ينبغي على وجه ينبغي) والكريم في تقاربهما وتباينهما مفهوماً؛ فهنا «الغني» أصل من حيث المفهوم يترتب عليه مفهوم القدسية.</li>
+                </ul>
+            </div>
+
+            <h3 class="matn-subsection" id="sec-7-2" data-section="٢. منهج الغزالي في الأدب اللفظي عند التنزيه">٢. منهج الغزالي في الأدب اللفظي عند التنزيه <span class="time-badge">01:06:08</span></h3>
+
+            <p>المحشي قال في مفهوم «القدوس» إنه المفهوم العام: المنزه عن العيوب والنقائص ونحو ذلك. لكن الإمام الغزالي يختار عبارة أخرى — وهذا ملحوظ ومقصود في كلام الإمام الغزالي — أنه لا يقول «مبرأ عن العيوب» أو «مبرأ عن النقائص»؛ فالمعنى صحيح، لكن تارة نجد في كلام الأعلام قصداً إلى اختيار الألفاظ بحيث لا نستخدم أمثال هذه الكلمات حتى في مقام التنزيه، كما جاء في كلام بعض السلف: «التنزيه عن العيب عيب»، إشارةً إلى أنه حتى في مقام التنزيه يجب أن نختار أو نتخير أحسن الألفاظ.</p>
+
+            <p>فالإمام الغزالي بحسب ما أذكر قال في مفهوم القدوس ما تبادر إلى ذهني: منزه عن كل وصف يدركه الحس أو يتصوره الخيال أو يسبق إليه الوهم — إلى آخر ما قال — وقال هناك: ولست أقول منزه عن العيوب والنقائص؛ فإن ذكر العيوب والنقائص في هذا المقام كما يقول الإمام من ترك الأدب. وهذا المعنى يذكره الإمام الغزالي في كثير من كتبه حتى في «محك النظر» و«معيار العلم» و«الاقتصاد» و«المقصد الأسنى» — وحتى في «العقيدة القدسية» لا نجد هذا مثلاً —؛ بل يقال مثلاً: «منزه عما لا يليق بجلاله». ومن حيث المعنى نعم: «منزه عما لا يليق بجلاله» هو نفس قول القائل «منزه عن العيوب والنقائص» لأن العيوب والنقائص لا تليق بجلاله، لكن فرق ما بين العبارتين أن هذه العبارة الأولى تؤذن وتشعر بالتعظيم، وهذا مطلوب ومقصود.</p>
+
+            <h3 class="matn-subsection" id="sec-7-3" data-section="٣. علاقة «فلا وصول إلى شيء من فضله إلا بمحض فضله» بالغني القدوس">٣. علاقة «فلا وصول إلى شيء من فضله إلا بمحض فضله» بالغني القدوس <span class="time-badge">01:02:59</span></h3>
+
+            <p>ماذا يترتب على قوله «الغني القدوس»؟ كما وقع في «الواسع الكريم المنفرد بالإيجاد» أنه يترتب ويتفرع على ذلك أن لا يستطاع شكر نعمه الجمة، فهنا «غني قدوس» فلا يقع الوصول إلى شيء من فضله إلا بمحض فضله. ويظهر أنه في العام الأغلب — وهذا الظن بإمام علم بارع في مختلف العلوم مثل الإمام السنوسي — عند من يتأمل يجد دقة في هذا الترتيب: قال «الواسع الكريم المنفرد بالإيجاد» وذكر حكماً يترتب على ذلك (النعم التي لا يستطاع شكرها)، ثم ذكر «الغني القدوس» وقال يترتب على ذلك: «فلا وصول إلى شيء من فضله إلا بمحض فضله».</p>
+
+            <p>وإلى هنا يبدأ تجلي المعنى الذي يقصده الشيخ: من مفاهيم الغنى والقدسية أن الله سبحانه وتعالى <span class="term">لا يفعل إلا بمحض اختياره</span>؛ لأن إرادة الباري سبحانه وتعالى إرادة حقيقية ليست مبنية على البواعث ولا على الأغراض ولا على ما يسمى بالحسن الذاتي والقبح الذاتي. فالشيخ أخذ هذا المعنى فقط وهو من المعاني أو من الأحكام التي تترتب على الغنى، وهذا وجه العلاقة بين قوله «فلا وصول» وبين الغني القدوس — لأن أحياناً ربما يقع في أول النظر أن «فلا وصول إلى شيء من فضله إلا بمحض فضله» راجع إلى الواسع الكريم، لا، ليس الأمر كذلك —، والقصد هنا أن من غناه أن يفعل فعلاً ناشئاً عن اختيار محض، ناشئاً عن إرادة حقيقية، فهو يريد هنا أن يعيد ذكر أو الإشارة إلى الرد على <span class="example-bad">مذهب المعتزلة</span>.</p>
+
+            <h3 class="matn-subsection" id="sec-7-4" data-section="٤. التنزيه عن الأغراض والأعوان والوكلاء والوزراء">٤. التنزيه عن الأغراض والأعوان والوكلاء والوزراء <span class="time-badge">01:08:51</span></h3>
+
+            <p>قال: «تعالى ربنا وجل عن الأغراض والأعوان والوكلاء والوزراء»:</p>
+            <ul class="content-list">
+                <li><strong>الأغراض:</strong> جمع غرض، ويقال الغرض المنفعة العائدة على الفاعل مثلاً، أو العلة الباعثة على الفعل (ولا نريد أن نخوض في مفهوم الغرض والعلة الغائية فهذا سيأتي)، لكن الغرض بصورة عامة يتضمن منفعة سواء قلنا إن هذه المنفعة للفاعل أو لغير الفاعل؛ المهم الغرض في مفهومه يحمل معنى المنفعة الباعثة على الفعل. فحين قال الشيخ: «تعالى ربنا وجل عن الأغراض»، يعني عن أن يكون فعله مبنياً على غرض، عن أن تدعوه الأغراض لفعل، عن أن تبعثه الأغراض لأن يفعل، بل يختار بمحض إرادته، ويراعي — وهذه مسألة فيها حقيقةً شيء من الدقة — يراعي المنافع؛ فهناك اختيار محض ولكن مراعاة للحكم والمصالح والمنافع، فيراعيها <span class="term">لا عن وجوب</span> — هكذا يمكن أن نعبر بعبارة على مشرب أهل السنة — وعلى أي حال ستأتي هذه المسألة.</li>
+                <li><strong>الأعوان:</strong> ما يتضمنه مفهوم الشريك.</li>
+                <li><strong>الوكلاء:</strong> أن يكون له سبحانه وتعالى من يقوم مقامه؛ وهنا الشيخ يريد أن يؤكد أن من عقائد أهل السنة أن الله سبحانه وتعالى هو المؤثر في كل أثر يحصل في هذا الوجود، العقل يعجز عن تصور هذا تصوراً حقيقياً لكنه في ذات الوقت تبعثه الأدلة على التصديق بهذا المعنى.</li>
+                <li><strong>الوزراء:</strong> لأن المفتقر إلى معين وإلى وكيل وإلى وزير هو العاجز عن تنفيذ كل المهام أو كل الأفعال أو كل التأثيرات أو كل تعلقات القدرة بنفسه، فيضطر إلى إنشاء معين أو وكيل أو وزير.</li>
+            </ul>
+
+            <div class="logic-proof">
+                <div class="logic-proof-head">
+                    <span>البرهان على تنزيهه تعالى عن الأعوان والوكلاء والوزراء</span>
+                    <span class="proof-type">عرض تحريري للاستدلال الوارد <span class="time-badge">01:11:31</span></span>
+                </div>
+                <div class="proof-line">
+                    <span class="proof-tag">م١ (المقدمة الأولى):</span>
+                    <span class="proof-val">المفتقر إلى معين وإلى وكيل وإلى وزير هو العاجز عن تنفيذ كل المهام والأفعال والتأثيرات وتعلقات القدرة بنفسه.</span>
+                </div>
+                <div class="proof-line">
+                    <span class="proof-tag">م٢ (المقدمة الثانية):</span>
+                    <span class="proof-val">الله سبحانه وتعالى هو الغني المنفرد بالإيجاد، والمؤثر في كل أثر يحصل في هذا الوجود، المنزه عن العجز.</span>
+                </div>
+                <div class="proof-conclusion">
+                    <strong>∴ (النتيجة):</strong> تعالى ربنا وجل عن الأعوان والوكلاء والوزراء.
+                </div>
+            </div>
+
+            <p>نحن نقف عند هذا القدر؛ لأنه شرع في بحث له تعلق أو في عبارة لها بعض الصلات بمسائل لغوية ونحو ذلك. نسأل الله سبحانه وتعالى أن يوفقنا لما فيه مرضاته، وصلى الله على سيدنا محمد وعلى آله وصحبه أجمعين.</p>
+        </section>
+
+        <section>
+            <div class="section-head-wrap">
+                <h2 class="matn-section" id="sec-8" data-section="ثامناً: الأسئلة العلمية واستفسارات الطلبة">ثامناً: الأسئلة العلمية واستفسارات الطلبة <span class="time-badge">01:12:26</span></h2>
+                <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                    <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                    <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                    <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                </svg>
+            </div>
+
+            <div class="qa-box" id="sec-8-1" data-section="السؤال الأول: عبارة الدسوقي في التشكيك بالعظمة مقابل الاشتراك اللفظي">
+                <div class="qa-title">
+                    <span>السؤال الأول: عبارة الإمام الدسوقي في قول العظمة بالتشكيك مقابل الاشتراك اللفظي</span>
+                    <span class="time-badge">01:12:36</span>
+                </div>
+                <div class="qa-question">
+                    <strong>السؤال:</strong> قال الإمام الدسوقي عند قول المصنف «وعظيم جلاله»:
+                    <blockquote class="quote-sharh"><span class="quote-label">حاشية الدسوقي</span> «وعظمته العظيمة، وإنما وصفها بالعظم لأن العظمة مقولة بالتشكيك، وشهادة افتقار الكائنات بالعظمة من حيث شهادتها بالصفات المسميات بها»</blockquote>
+                    هل عظمة الباري سبحانه مقولة بالتشكيك عليه وعلى غيره مثل الوجود (علماً بأن التشكيك وصف للمعنى)؟ ولماذا لا نقول هنا إنها مشترك لفظي؟
+                </div>
+                <div class="qa-answer">
+                    <p>لفظ العظمة يقال <span class="term">بالتشكيك</span>، والتشكيك وصف للمعنى. فإذا كان الجلال بمعنى العظيم فيؤول المعنى: وجلاله العظيم، أي وعظمته العظيمة؛ فعندنا موصوف هي عظمته تعالى، وصفة هي وصف عظمته تعالى بالعظم، وقال: «وإنما وصفها بالعظم لأن العظمة مقولة بالتشكيك»، يعني تتفاوت العظمة في مفهومها.</p>
+                    <p>نعم، هي مقولة عليه وعلى غيره بالتشكيك مثل الوجود — عند من يقول بالتشكيك فيه —، فالعظمة تقال على الباري سبحانه وتعالى وعلى غيره بالتشكيك؛ ويؤول المعنى إلى أن العظمة المسندة أو المضافة إلى الباري سبحانه وتعالى هي عظمة كاملة، والعظمة المسندة إلى المخلوقات عظمة ليست كاملة، فهذا المعنى الذي يترتب على هذه العبارة.</p>
+                    <p>وأما لماذا لا نقول <span class="term">مشترك لفظي</span>: مشترك لفظي معناه أن لها معنىً إذا أُسندت إلى الباري ولها معنىً آخر مغايراً إذا أُسندت إلى غيره، وهذا صعب؛ لأن القدر المشترك واضح في مفهوم العظمة وليست من قبيل الوجود. ومع ذلك أحتاج إلى تأمل في العبارة حقيقةً.</p>
+                </div>
+            </div>
+
+            <div class="qa-box" id="sec-8-2" data-section="السؤال الثاني: تأويل «كان» في حديث «كان الله ولم يكن شيء معه»">
+                <div class="qa-title">
+                    <span>السؤال الثاني: تأويل «كان» في حديث «كان الله ولم يكن شيء معه»</span>
+                    <span class="time-badge">01:16:26</span>
+                </div>
+                <div class="qa-question">
+                    <strong>السؤال:</strong> إذا كان معنى «كان» هو التجدد وهو يدل على الحدوث، فبماذا نؤول حديث: «كان الله ولم يكن شيء معه»؟
+                </div>
+                <div class="qa-answer">
+                    <p>«كان» ليست دائماً بمعنى الحدوث والتجدد؛ تارة تأتي بمعنى الحدوث والتجدد، وتارة تأتي بمعنى الثبوت والحصول. فـ«كان» في الحديث ليست «كان» الدالة على التجدد، بل هي <span class="term">كان التامة</span> كما يقال؛ أي «كان» إما تامة وإما ناقصة: إذا كانت ناقصة فهي الدالة على التجدد والحدوث، وأما «كان التامة» فليست كذلك، بل تدل على معنى الثبوت، الحصول أو نحو ذلك.</p>
+                </div>
+            </div>
+
+            <div class="qa-box" id="sec-8-3" data-section="السؤال الثالث: قراءة «المقصد الأسنى» وترتيب كتب الغزالي العقدية">
+                <div class="qa-title">
+                    <span>السؤال الثالث: قراءة كتاب «المقصد الأسنى» وترتيب كتب الإمام الغزالي العقدية</span>
+                    <span class="time-badge">01:17:21</span>
+                </div>
+                <div class="qa-question">
+                    <strong>السؤال:</strong> هل يُنصح بقراءة كتاب «المقصد الأسنى» للإمام الغزالي في هذه المرحلة أم يؤجل إلى ما بعد؟
+                </div>
+                <div class="qa-answer">
+                    <p>نعم، «المقصد الأسنى» يمكن أن يُقرأ الآن، ويمكن الرجوع إليه في بعض المعاني وفي بعض المفاهيم؛ لكن الأحسن بعد ذلك، لأن في ترتيب الإمام الغزالي أصلاً يُقرأ «المقصد الأسنى» بعد «الاقتصاد»، أي يكون الطالب قد حصّل قدراً جيداً من قواعد التنزيه، وهذا مقصود للإمام، ثم بعد ذلك يأتي على «المقصد الأسنى» وقد رسخت في نفسه عقائد أهل السنة وكثير من الأدلة الكلامية أو نحو ذلك، والله أعلم. حتى الإمام الغزالي نفسه وضعه في هذه المرتبة، وضع «المقصد الأسنى» بعد كل كتبه العقائدية: بعد «الأربعين» و«الرسالة القدسية» و«الاقتصاد». فيمكن قراءته نعم، لكن أعتقد والله أعلم أن الفائدة الكبيرة من قراءته تكون في الترتيب الذي جعله الإمام الغزالي.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="section-head-wrap">
+                <h2 class="matn-section" id="sec-summary" data-section="تاسعاً: الملخص العلمي المركز">تاسعاً: الملخص العلمي المركز</h2>
+                <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                    <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                    <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                    <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                </svg>
+            </div>
+
+            <div class="summary-block">
+                <div class="summary-axis">
+                    <span class="summary-axis-title">المحور الأول: قاعدة «الإخبار عن حصول الشيء ليس ذلك الشيء» واستثناؤها</span>
+                    <ul>
+                        <li>الأصل في الإخبار تغاير الحاكي والمحكي، فتصدق القاعدة في عامة الأخبار مثل «زيد عالم»؛ إذ الإخبار عن ثبوت العلم ليس عين العلم.</li>
+                        <li>ينتقض عموم القاعدة في مسألة الحمد على وجه الخصوص؛ لأن الإخبار عن ثبوت الحمد وحصوله هو حمد أيضاً، وقد قُرّب ذلك باندراج الجملة الحاكية ضمن محكيها كما في الخبر المحتمل للصدق والكذب.</li>
+                    </ul>
+                </div>
+                <div class="summary-axis">
+                    <span class="summary-axis-title">المحور الثاني: استهلال المصنف بـ«الحمد لله الواسع الجود والعطاء»</span>
+                    <ul>
+                        <li>حمد المصنف هنا <span class="term">حمد مقيد</span> في مقابلة النعمة، والحكم المعلّق بمشتق يشير إلى أن أصل الاشتقاق علة وباعث على الإسناد.</li>
+                        <li>«الواسع» في حق الباري منزه عن سعة الأجزاء والأجسام، ويفسر بالكثرة والكمال مطلقاً أو مضافاً (إلى العلم والإحسان عند الغزالي، أو إلى الجود والعطاء عند السنوسي)؛ وإضافته إلى «الجود» إضافة لفظية للمشتق إلى معموله.</li>
+                    </ul>
+                </div>
+                <div class="summary-axis">
+                    <span class="summary-axis-title">المحور الثالث: دلالة افتقار الكائنات، ومبحث الجلال و«الكائنات»</span>
+                    <ul>
+                        <li>استُعيرت «الشهادة» للدلالة القاطعة الصريحة، وفي ذلك إشارة إلى أن دليل وجوب الوجود والوحدانية وعظيم الجلال عقلي، والمدار في الدليل العقلي والنقلي للصفات على توقف المعجزة.</li>
+                        <li>«الجلال» صفة جامعة للتنزيه والرفعة، وقد يطلق في مقابل الجمال فيُخص بصفات العظمة والقهر.</li>
+                        <li>لفظ «الكائنات» يختص بالحوادث في الاستعمال، ويمتنع إطلاق «الكائن» على الله رغم صحة اشتقاقه لغةً من «كان التامة» عملاً بقاعدة منع إطلاق اللفظ الموهم؛ وأُكد عمومها بـ«كلها» لأن «أل» وحدها ليست نصاً في الاستغراق.</li>
+                    </ul>
+                </div>
+                <div class="summary-axis">
+                    <span class="summary-axis-title">المحور الرابع: «العزيز»، ومراتب الغزالي، و«الرحيم الرحمن»، والانفراد بالإيجاد</span>
+                    <ul>
+                        <li>يجتمع في «العزيز» عند الغزالي: انعدام النظير، وشدة الحاجة إليه، وصعوبة الوصول إليه؛ وتقييده بقوله «عز ملكه عن أن يكون له شريك» يثبت استبداد الله بالقدرة ويرد على القائلين بتأثير القدرة الحادثة.</li>
+                        <li>مراتب العقائد عند الغزالي ثلاث متكاملة: العقائد الجملية، ثم الأدلة الكلامية (كالاقتصاد)، ثم حقائق الأسماء الحسنى (المقصد الأسنى).</li>
+                        <li>تقديم «الرحيم» على «الرحمن» على خلاف البسملة وُجّه بسلوك طريق الترقي من دقائق النعم إلى جلائلها؛ وحُلّ إشكال شمول النعم للكافر والمعاصي بثلاثة أوجه: نعمة الوجود وتنوع أفراده، أو الإطلاق اللغوي (كل ملائم للطبع)، أو الرحمة مجازاً بآية <span class="quran">﴿وَرَحْمَتِي وَسِعَتْ كُلَّ شَيْءٍ﴾</span>.</li>
+                        <li>«المنفرد بالإيجاد» يفيد العموم بالاستغراق أو بنيابة «أل» عن المضاف إليه، ويلزم منه العجز عن شكر النعم إلا بنعمة أخرى.</li>
+                    </ul>
+                </div>
+                <div class="summary-axis">
+                    <span class="summary-axis-title">المحور الخامس: «الغني القدوس»، والتنزيه عن الأغراض والوسائط، ومسائل الأسئلة</span>
+                    <ul>
+                        <li>«الغني» هو المستغني عن غيره ذاتاً وصفةً وفعلاً (أصل مفهوم القيام بالنفس)، ويتفرع عنه «القدوس»؛ وراعى الغزالي الأدب اللفظي بترك ألفاظ «العيوب والنقائص» في مقام التنزيه.</li>
+                        <li>تفريع «فلا وصول إلى شيء من فضله إلا بمحض فضله» على «الغني القدوس» يؤكد الاختيار المحض لله ونفي الأغراض الباعثة مع مراعاة الحكم لا عن وجوب، وتنزيهه عن الأعوان والوكلاء والوزراء.</li>
+                        <li>في المداخلات: القول بتشكيك العظمة لا بالاشتراك اللفظي (مع توقف الشيخ للتأمل)، والتفريق بين «كان» التامة والناقصة في الحديث، وتقديم «الاقتصاد» على «المقصد الأسنى» في سلم الغزالي.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="section-head-wrap">
+                <h2 class="matn-section" id="sec-quiz" data-section="عاشراً: اختبر فهمك">عاشراً: اختبر فهمك</h2>
+                <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                    <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                    <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                    <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                </svg>
+            </div>
+
+            <details class="quiz-item">
+                <summary>١. كيف تنقض قاعدة «الإخبار عن حصول الشيء ليس ذلك الشيء» بمسألة الحمد، وما الذي يقرّب هذا النقض؟</summary>
+                <div class="quiz-answer">
+                    <p>القاعدة تصدق في عامة الأخبار لتغاير الحاكي والمحكي (مثل الإخبار عن عالمية زيد)، لكنها تنتقض في مسألة الحمد لأن الإخبار عن ثبوت الحمد وحصوله هو حمد أيضاً؛ ويقرب ذلك مثال اندراج الجملة الخبرية في نفسها كما في الخبر المحتمل للصدق والكذب، ومثل «كل كلامي في هذا اليوم خبر» أو «كاذب».</p>
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٢. ما المعايير الثلاثة التي ذكرها الإمام الغزالي لمفهوم اسم الله «العزيز»؟ وكيف وظف المصنف قوله «عز في ملكه»؟</summary>
+                <div class="quiz-answer">
+                    <p>المعايير الثلاثة هي: أن لا مثال له، وأن تشتد الحاجة إليه، وأن يصعب الوصول إليه. وقد وظّف المصنف قوله «الذي عز ملكه عن أن يكون له شريك في تدبير شيء ما» لتقرير استبداد الله بالقدرة والرد على القائلين بتأثير القدرة الحادثة في مسألة خلق الأفعال.</p>
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٣. كيف يُدفع إشكال دخول الكفر والمعاصي والخذلان في قوله «الذي عمت نعمه العوالم كلها»؟</summary>
+                <div class="quiz-answer">
+                    <p>يُدفع بثلاثة أوجه: الأول حمل النعمة على نعمة الوجود (وجمعها باعتبار أنواع الوجود وأفراده)؛ والثاني حمل النعمة على معناها اللغوي العام وهي كل ما يلائم الطبع من منفعة لا على معناها الشرعي الخاص بالمؤمنين؛ والثالث حملها على الرحمة مجازاً استناداً إلى آية <span class="quran">﴿وَرَحْمَتِي وَسِعَتْ كُلَّ شَيْءٍ﴾</span>.</p>
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٤. ما وجه الامتناع عن إطلاق لفظ «الكائن» على الباري تعالى رغم إمكان اشتقاقه لغةً من «كان التامة»؟</summary>
+                <div class="quiz-answer">
+                    <p>لأن لفظ «الكائن» في الاستعمال غلب إطلاقه على الحوادث والمتجدد بعد عدم (من كان الناقصة)، مما يجعله لفظاً موهماً للحدوث؛ والقاعدة المقررة في كتب العقائد أن اللفظ الموهم لا يُطلق على الباري سبحانه وتعالى.</p>
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٥. ما الفرق المنهجي الذي اختاره الإمام الغزالي عند تفسير اسم الله «القدوس» مقارنةً بالمعنى العام عند المحشي؟</summary>
+                <div class="quiz-answer">
+                    <p>مع صحة قول المحشي «المنزه عن العيوب والنقائص»، إلا أن الغزالي اجتنب ذكر العيوب والنقائص في مقام التنزيه تأدباً وتعظيماً (كما ورد عن بعض السلف: «التنزيه عن العيب عيب»)، واختار نحو: منزه عن كل وصف يدركه الحس أو يتصوره الخيال أو يسبق إليه الوهم، أو منزه عما لا يليق بجلاله.</p>
+                </div>
+            </details>
+
+            <div class="closing-box">
+                <p>نسأل الله سبحانه وتعالى أن يوفقنا لما فيه مرضاته، وصلى الله على سيدنا محمد وعلى آله وصحبه أجمعين.</p>
+                <p>على خير، نلقاكم على خير، دعواتكم.</p>
+            </div>
+
+            <nav class="lesson-nav no-print" aria-label="التنقل بين الدروس">
+                <a class="btn" href="02.html">→ الدرس السابق (02)</a>
+                <a class="btn" href="#top">العودة لأعلى الدرس</a>
+                <a class="btn" href="04.html">الدرس التالي (04) ←</a>
+            </nav>
+        </section>
+    </main>
+
+    <footer>
+        <span>تفريغ علمي للدرس الثالث من شرح كتاب «أم البراهين (شرح الإمام السنوسي على الصغرى بحاشية الدسوقي)»</span>
+        <button type="button" class="btn no-print" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">العودة إلى الأعلى ↑</button>
+    </footer>
+</div>
+<!--
+توثيق المواضع المشتبهة نصياً في المصدر الأصلي (لم يصل الملف الصوتي إلى النموذج؛ يتطلب مراجعة سماعياً عند توفره):
+1. [00:00:35]: لفظ «بيني» (المحتمل سياقياً: يبي لي / بي لي) في حوار تمهيدي غير علمي قبل افتتاح الدرس.
+2. [00:01:56]: لفظ «فانقال» (المحتمل سياقياً: فيقال / فأن يقال) في عبارة: «فانقال عن إخبار عن حصول الشيء أو عن ثبوت الشيء».
+3. [00:05:27]: لفظ «من ابتدائي الكتاب» (المحتمل سياقياً: من ابتداء الكتاب).
+4. [00:13:55]: لفظ «أشهد أن لا إله الله» (المحتمل سياقياً: أشهد أن لا إله إلا الله) بسقوط «إلا» في التفريغ الأصلي.
+5. [00:21:19]: لفظ «على أقل» (المحتمل سياقياً: على الأقل) في عبارة: «دليله عقلي على أقل في ظاهر عبارته».
+6. [00:27:55]: لفظ «لقلق» (المحتمل سياقياً: دقيقة دقيقة) في جملة إدارية تقنية غير علمية قبل شحن الجهاز.
+7. [00:46:10]: لفظ «التي نعمت الوجود» (المحتمل سياقياً: التي هي نعمة الوجود).
+8. [00:55:10]: سقط محتمل بعد «صحة دخول...» في عبارة: «كأنها نائبة عن أل، كما يقال أل الاستغراق علامتها صحة دخول...» (المحتمل سياقياً: كل).
+9. [01:10:34]: لفظ «قانون» غير واضح الترابط في عبارة: «يعني هذا الشيخ يريد أن يؤكد، قانون، أن من عقائد أهل السنة...».
+10. تعذر التمييز الصوتي لهوية المتحدث غير المحدد في المداخلتين [00:00:28–00:00:35] و[01:16:26] لعدم توفر الملف الصوتي، كما وردت مداخلة للشيخ في [00:00:28] ضمن توقيت المتحدث السابق دون توقيت مستقل لها في المصدر.
+-->
+<script>
+    // الفهرس التفاعلي
+    function toggleToc() {
+        const panel = document.getElementById('tocPanel');
+        const btn = document.getElementById('btnToc');
+        const isOpen = panel.classList.toggle('open');
+        btn.classList.toggle('active', isOpen);
+        if (isOpen) {
+            document.getElementById('stickyBar').classList.remove('toolbar-hidden');
+        }
+    }
+
+    function closeTocOnSelect() {
+        document.getElementById('tocPanel').classList.remove('open');
+        document.getElementById('btnToc').classList.remove('active');
+    }
+
+    // وضعا القراءة (النهاري والليلي)
+    function applyTheme(theme) {
+        const html = document.documentElement;
+        const btn = document.getElementById('btnTheme');
+        if (theme === 'dark') {
+            html.setAttribute('data-theme', 'dark');
+            if (btn) {
+                btn.textContent = 'الوضع النهاري ☀';
+                btn.classList.add('active');
+            }
+        } else {
+            html.removeAttribute('data-theme');
+            if (btn) {
+                btn.textContent = 'الوضع الليلي ☾';
+                btn.classList.remove('active');
+            }
+        }
+    }
+
+    function toggleTheme() {
+        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        const nextTheme = isDark ? 'light' : 'dark';
+        applyTheme(nextTheme);
+        try { localStorage.setItem('sanusi_03_theme', nextTheme); } catch (e) {}
+    }
+
+    // حجم الخط
+    let currentFontSize = 20;
+    function changeFontSize(delta) {
+        currentFontSize = Math.min(28, Math.max(15, currentFontSize + delta));
+        document.documentElement.style.setProperty('--font-size-base', currentFontSize + 'px');
+        try { localStorage.setItem('sanusi_03_fontSize', currentFontSize); } catch (e) {}
+    }
+
+    // تباعد الأسطر
+    const lineHeights = [
+        { val: '1.95', label: 'التباعد: معتدل' },
+        { val: '2.15', label: 'التباعد: مريح' },
+        { val: '2.45', label: 'التباعد: واسع' }
+    ];
+    let lhIdx = 1;
+    function applyLineHeight(idx) {
+        lhIdx = idx;
+        document.documentElement.style.setProperty('--line-height-base', lineHeights[lhIdx].val);
+        document.getElementById('btnLineHeight').textContent = lineHeights[lhIdx].label;
+    }
+    function cycleLineHeight() {
+        applyLineHeight((lhIdx + 1) % lineHeights.length);
+        try { localStorage.setItem('sanusi_03_lhIdx', lhIdx); } catch (e) {}
+    }
+
+    // عرض عمود القراءة
+    const colWidths = [
+        { val: '44.5rem', label: 'العرض: قياسي' },
+        { val: '54rem', label: 'العرض: عريض' }
+    ];
+    let widthIdx = 0;
+    function applyWidth(idx) {
+        widthIdx = idx;
+        document.documentElement.style.setProperty('--main-max-width', colWidths[widthIdx].val);
+        document.getElementById('btnWidth').textContent = colWidths[widthIdx].label;
+    }
+    function cycleWidth() {
+        applyWidth((widthIdx + 1) % colWidths.length);
+        try { localStorage.setItem('sanusi_03_widthIdx', widthIdx); } catch (e) {}
+    }
+
+    // تتبّع الموضع الحالي + الإخفاء التلقائي لشريط الأدوات + حفظ موضع القراءة
+    const stickyBar = document.getElementById('stickyBar');
+    const tocPanel = document.getElementById('tocPanel');
+    const sections = Array.from(document.querySelectorAll('[data-section]'));
+    const tocLinks = Array.from(document.querySelectorAll('.toc-tree a'));
+    const currentLocationLabel = document.getElementById('currentLocationLabel');
+    const mainBlocks = Array.from(document.querySelectorAll('#mainContent section > p, #mainContent section > h3, #mainContent section > .section-head-wrap, #mainContent section > blockquote, #mainContent section > .callout, #mainContent section > .logic-proof, #mainContent section > .logic-tree, #mainContent section > .dialectic-flow, #mainContent section > .qa-box, #mainContent section > .summary-block, #mainContent section > details.quiz-item'));
+
+    let saveTimer = null;
+    let lastScrollY = Math.max(0, window.scrollY || document.documentElement.scrollTop || 0);
+
+    function updateReadingState() {
+        const winScroll = Math.max(0, window.scrollY || document.documentElement.scrollTop || document.body.scrollTop || 0);
+        const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+        document.getElementById('progressBar').style.width = scrolled + '%';
+
+        const isTocOpen = tocPanel.classList.contains('open');
+        if (winScroll <= 120 || isTocOpen) {
+            stickyBar.classList.remove('toolbar-hidden');
+        } else if (winScroll > lastScrollY + 8 && winScroll > 150) {
+            stickyBar.classList.add('toolbar-hidden');
+        } else if (winScroll < lastScrollY - 5) {
+            stickyBar.classList.remove('toolbar-hidden');
+        }
+        lastScrollY = winScroll;
+
+        let activeSec = null;
+        const threshold = 135;
+        for (const sec of sections) {
+            if (sec.offsetParent === null) continue;
+            const rect = sec.getBoundingClientRect();
+            if (rect.top <= threshold) {
+                activeSec = sec;
+            }
+        }
+
+        const label = activeSec ? activeSec.getAttribute('data-section') : 'مُستهلّ الدرس';
+        currentLocationLabel.textContent = label;
+
+        tocLinks.forEach(a => {
+            const hrefId = a.getAttribute('href').slice(1);
+            a.classList.toggle('active-toc', activeSec && activeSec.id === hrefId);
+        });
+
+        clearTimeout(saveTimer);
+        saveTimer = setTimeout(() => {
+            if (winScroll < 160) return;
+            let topIdx = mainBlocks.length - 1;
+            for (let i = 0; i < mainBlocks.length; i++) {
+                if (mainBlocks[i].offsetParent === null) continue;
+                if (mainBlocks[i].getBoundingClientRect().top >= 85) {
+                    topIdx = i;
+                    break;
+                }
+            }
+            if (topIdx > 1) {
+                try {
+                    localStorage.setItem('sanusi_03_bookmark', JSON.stringify({ idx: topIdx, label: label }));
+                } catch (e) {}
+            }
+        }, 350);
+    }
+
+    window.addEventListener('scroll', updateReadingState, { passive: true });
+
+    let savedBookmark = null;
+    function resumeReading() {
+        if (savedBookmark && mainBlocks[savedBookmark.idx]) {
+            const el = mainBlocks[savedBookmark.idx];
+            const y = el.getBoundingClientRect().top + window.scrollY - 115;
+            window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+        }
+        dismissResume();
+    }
+    function dismissResume() {
+        document.getElementById('resumeBanner').classList.remove('show');
+    }
+
+    // فتح أسئلة المراجعة تلقائياً عند الطباعة
+    let printQuizStates = null;
+    window.addEventListener('beforeprint', () => {
+        if (printQuizStates !== null) return;
+        printQuizStates = Array.from(document.querySelectorAll('details.quiz-item'), el => [el, el.open]);
+        printQuizStates.forEach(([el]) => { el.open = true; });
+    });
+    window.addEventListener('afterprint', () => {
+        if (printQuizStates === null) return;
+        printQuizStates.forEach(([el, wasOpen]) => { el.open = wasOpen; });
+        printQuizStates = null;
+    });
+
+    // استعادة التفضيلات وموضع القراءة عند التحميل
+    (function initPreferences() {
+        try {
+            const savedTheme = localStorage.getItem('sanusi_03_theme');
+            applyTheme(savedTheme === 'dark' ? 'dark' : 'light');
+            const savedSize = parseInt(localStorage.getItem('sanusi_03_fontSize'), 10);
+            if (savedSize >= 15 && savedSize <= 28) {
+                currentFontSize = savedSize;
+                document.documentElement.style.setProperty('--font-size-base', currentFontSize + 'px');
+            }
+            const savedLh = parseInt(localStorage.getItem('sanusi_03_lhIdx'), 10);
+            if (savedLh >= 0 && savedLh < lineHeights.length) {
+                applyLineHeight(savedLh);
+            }
+            const savedW = parseInt(localStorage.getItem('sanusi_03_widthIdx'), 10);
+            if (savedW >= 0 && savedW < colWidths.length) {
+                applyWidth(savedW);
+            }
+            const rawBm = localStorage.getItem('sanusi_03_bookmark');
+            if (rawBm) {
+                const parsed = JSON.parse(rawBm);
+                if (parsed && parsed.idx > 2 && mainBlocks[parsed.idx]) {
+                    savedBookmark = parsed;
+                    document.getElementById('resumeLabel').textContent = parsed.label || 'موضع سابق';
+                    document.getElementById('resumeBanner').classList.add('show');
+                }
+            }
+        } catch (e) {}
+        updateReadingState();
+    })();
+</script>
+</body>
+</html>
+```
