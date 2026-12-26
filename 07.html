@@ -1,0 +1,1895 @@
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدرس السابع: تعريف الواجب والمستحيل ومفهوم الحكم وإطلاقاته | شرح الإمام السنوسي مع حاشية الدسوقي</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* 1. الوضع النهاري */
+        :root {
+            --bg-paper: #FAF7F0;
+            --bg-card: #FFFFFF;
+            --bg-soft: #FCFBF7;
+            --bg-callout-navy: #F2F5FA;
+            --bg-callout-gold: #F8F3E6;
+            --bg-callout-sheikh: #EFF6F5;
+            --navy-deep: #1B365D;
+            --navy-medium: #2C4C7E;
+            --gold-muted: #B89342;
+            --gold-light: #DFC994;
+            --teal-sheikh: #1F5E5B;
+            --border-sheikh: #BBD8D5;
+            --green-quran: #184A35;
+            --bg-quran: #F2F7F4;
+            --border-quran: #D5E6DC;
+            --brown-ex: #7D4E1D;
+            --bg-ex: #FDF8EE;
+            --border-ex: #EDE0C4;
+            --red-bad: #8E2828;
+            --bg-bad: #FDF3F3;
+            --border-bad: #ECCACA;
+            --bg-matn: #F8F5EC;
+            --bg-sharh: #F5F7FB;
+            --border-sharh: #CFDCEB;
+            --text-main: #2A2A2A;
+            --text-muted: #5A5A5A;
+            --border-subtle: #E2D9C5;
+            --bg-footer: #F4EFE4;
+            --shadow-soft: 0 4px 20px rgba(27, 54, 93, 0.06);
+            --font-size-base: 20px;
+            --line-height-base: 2.15;
+            --main-max-width: 54rem;
+        }
+
+        /* 2. الوضع الليلي */
+        [data-theme="dark"] {
+            --bg-paper: #12151C;
+            --bg-card: #1A1F29;
+            --bg-soft: #212734;
+            --bg-callout-navy: #1E2838;
+            --bg-callout-gold: #2A251B;
+            --bg-callout-sheikh: #192A2A;
+            --navy-deep: #90B4E8;
+            --navy-medium: #7EA5DC;
+            --gold-muted: #D4AE5C;
+            --gold-light: #6E592C;
+            --teal-sheikh: #66C2BD;
+            --border-sheikh: #2C4A49;
+            --green-quran: #7BD9AC;
+            --bg-quran: #172B23;
+            --border-quran: #284C3D;
+            --brown-ex: #F0BC7B;
+            --bg-ex: #2B241A;
+            --border-ex: #4E402B;
+            --red-bad: #F28B8B;
+            --bg-bad: #2E1D1E;
+            --border-bad: #573133;
+            --bg-matn: #242119;
+            --bg-sharh: #1D2532;
+            --border-sharh: #2E3D54;
+            --text-main: #E5E2DA;
+            --text-muted: #A4A9B4;
+            --border-subtle: #2F3746;
+            --bg-footer: #151922;
+            --shadow-soft: 0 6px 24px rgba(0, 0, 0, 0.45);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            background-color: var(--bg-paper);
+            color: var(--text-main);
+            font-family: 'Amiri', 'Noto Naskh Arabic', 'Traditional Arabic', serif;
+            font-size: var(--font-size-base);
+            line-height: var(--line-height-base);
+            padding: 2rem 1rem 4rem;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+
+        /* شريط التقدم الرفيع */
+        .progress-container {
+            position: fixed; top: 0; left: 0; width: 100%; height: 3px;
+            background: transparent; z-index: 1000;
+        }
+        .progress-bar {
+            height: 100%; width: 0%;
+            background: linear-gradient(to left, var(--gold-muted), #E5C77B);
+            transition: width 0.1s ease-out;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 14px;
+            box-shadow: var(--shadow-soft);
+        }
+
+        /* الترويسة */
+        header.lesson-header {
+            background: linear-gradient(135deg, #1B365D 0%, #10213A 100%);
+            color: #FFFFFF;
+            padding: 2.6rem 2.25rem 2.1rem;
+            text-align: center;
+            border-bottom: 4px solid var(--gold-muted);
+            border-radius: 13px 13px 0 0;
+        }
+        .series-badge {
+            display: inline-block;
+            background-color: rgba(184, 147, 66, 0.2);
+            border: 1px solid var(--gold-muted);
+            color: #DFC994;
+            padding: 0.22rem 1.1rem;
+            border-radius: 999px;
+            font-size: 0.88rem;
+            margin-bottom: 0.9rem;
+            font-family: 'Noto Naskh Arabic', serif;
+        }
+        header.lesson-header h1 {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 2.15rem;
+            font-weight: 700;
+            line-height: 1.45;
+            margin-bottom: 0.65rem;
+            color: #FFFFFF;
+        }
+        .lesson-meta {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.5rem;
+            font-size: 0.94rem;
+            color: #E0E6ED;
+            margin-top: 1rem;
+            padding-top: 0.95rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            font-family: 'Noto Naskh Arabic', serif;
+        }
+        .lesson-meta span strong { color: #DFC994; font-weight: 600; }
+
+        /* شريط الأدوات الذكي */
+        .sticky-bar {
+            position: sticky;
+            top: 0;
+            z-index: 90;
+            background-color: var(--bg-soft);
+            border-bottom: 1px solid var(--border-subtle);
+            font-family: 'Noto Naskh Arabic', serif;
+            transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+            will-change: transform;
+        }
+        .sticky-bar.toolbar-hidden {
+            transform: translateY(-100%);
+        }
+        .toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.65rem;
+            padding: 0.68rem 1.75rem;
+        }
+        .toolbar-group { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; }
+
+        .btn {
+            background-color: var(--bg-card);
+            color: var(--navy-deep);
+            border: 1px solid var(--border-subtle);
+            padding: 0.3rem 0.78rem;
+            border-radius: 7px;
+            font-family: inherit;
+            font-size: 0.83rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.18s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.32rem;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+        .btn:hover, .btn.active {
+            background-color: #1B365D;
+            color: #FFFFFF;
+            border-color: #1B365D;
+        }
+        [data-theme="dark"] .btn:hover, [data-theme="dark"] .btn.active {
+            background-color: var(--gold-muted);
+            color: #12151C;
+            border-color: var(--gold-muted);
+        }
+
+        /* شريط الموضع الحالي الهادئ */
+        .location-strip {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            padding: 0.32rem 1.75rem;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-subtle);
+            background-color: var(--bg-card);
+        }
+        .location-current {
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        .location-dot {
+            width: 7px; height: 7px;
+            border-radius: 50%;
+            background-color: var(--gold-muted);
+            flex-shrink: 0;
+        }
+        .location-label { color: var(--navy-deep); font-weight: 600; }
+
+        /* الفهرس التفاعلي */
+        .toc-panel {
+            display: none;
+            background-color: var(--bg-soft);
+            border-bottom: 1px solid var(--border-subtle);
+            padding: 1.25rem 2rem 1.45rem;
+            font-family: 'Noto Naskh Arabic', serif;
+            font-size: 0.89rem;
+            max-height: 62vh;
+            overflow-y: auto;
+        }
+        .toc-panel.open { display: block; animation: fadeIn 0.2s ease; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
+
+        .toc-header-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 0.85rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+        .toc-title {
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: var(--navy-deep);
+        }
+
+        .toc-tree {
+            list-style: none;
+            max-width: 38rem;
+            margin: 0 auto;
+        }
+        .toc-tree ul {
+            list-style: none;
+            margin-right: 1.15rem;
+            padding-right: 0.85rem;
+            border-right: 1.5px solid var(--border-subtle);
+        }
+        .toc-tree li {
+            margin: 0.18rem 0;
+        }
+        .toc-tree a {
+            display: flex;
+            align-items: baseline;
+            gap: 0.45rem;
+            color: var(--text-main);
+            text-decoration: none;
+            padding: 0.24rem 0.65rem;
+            border-radius: 6px;
+            border-right: 2.5px solid transparent;
+            transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+        }
+        .toc-tree a:hover {
+            background-color: var(--bg-card);
+            color: var(--navy-deep);
+        }
+        .toc-tree a.active-toc {
+            background-color: var(--bg-ex);
+            border-right-color: var(--gold-muted);
+            color: var(--navy-deep);
+            font-weight: 700;
+        }
+        .toc-l1 > a {
+            font-weight: 700;
+            font-size: 0.94rem;
+            color: var(--navy-deep);
+            margin-top: 0.35rem;
+        }
+        .toc-l1 > a::before {
+            content: "◈";
+            font-size: 0.72rem;
+            color: var(--gold-muted);
+        }
+        .toc-l2 > a {
+            font-weight: 600;
+            font-size: 0.87rem;
+            color: var(--brown-ex);
+        }
+        .toc-l2 > a::before {
+            content: "—";
+            color: var(--gold-muted);
+            font-weight: 400;
+        }
+
+        /* شريط متابعة القراءة المحفوظة */
+        .resume-banner {
+            display: none;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            background-color: var(--bg-ex);
+            border: 1px solid var(--border-subtle);
+            border-right: 4px solid var(--gold-muted);
+            border-radius: 8px;
+            padding: 0.65rem 1rem;
+            margin-bottom: 1.75rem;
+            font-family: 'Noto Naskh Arabic', serif;
+            font-size: 0.86rem;
+        }
+        .resume-banner.show { display: flex; }
+        .resume-info strong { color: var(--navy-deep); }
+        .resume-actions { display: flex; gap: 0.45rem; align-items: center; }
+
+        /* متن الدرس والشرح */
+        main {
+            max-width: var(--main-max-width);
+            margin: 0 auto;
+            padding: 2.5rem 2.25rem 3rem;
+            transition: max-width 0.25s ease;
+        }
+        [id] { scroll-margin-top: 105px; }
+
+        section { margin-bottom: 2.6rem; }
+
+        p {
+            margin-bottom: 1.2rem;
+            text-align: justify;
+        }
+
+        /* البسملة والزخرفة التراثية الخفيفة */
+        .basmala-wrap {
+            text-align: center;
+            margin-bottom: 1.75rem;
+        }
+        .matn-basmala {
+            font-size: 1.48rem;
+            font-weight: 700;
+            color: var(--teal-sheikh);
+            margin-bottom: 0.35rem;
+        }
+        .ornament-svg {
+            display: block;
+            margin: 0 auto;
+            color: var(--gold-muted);
+            opacity: 0.78;
+        }
+
+        /* تدرّج العناوين مع الفاصل الزخرفي الرصين */
+        .section-head-wrap {
+            margin: 2.6rem 0 1.45rem;
+            text-align: center;
+        }
+        h2.matn-section {
+            font-size: 1.44rem;
+            font-weight: 700;
+            color: var(--navy-deep);
+            margin-bottom: 0.4rem;
+            line-height: 1.5;
+        }
+
+        h3.matn-subsection {
+            font-size: 1.22rem;
+            font-weight: 700;
+            color: var(--brown-ex);
+            margin: 2rem 0 0.95rem;
+            padding-right: 0.85rem;
+            border-right: 3px solid var(--gold-muted);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.55rem;
+        }
+
+        .time-badge {
+            font-family: 'Noto Naskh Arabic', sans-serif;
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            padding: 0.04rem 0.5rem;
+            border-radius: 12px;
+            direction: ltr;
+            display: inline-block;
+        }
+
+        ul.content-list, ol.content-list {
+            margin: 0.65rem 1.75rem 1.25rem 0;
+        }
+        ul.content-list li, ol.content-list li {
+            margin-bottom: 0.65rem;
+            text-align: justify;
+        }
+        ul.content-list ul, ol.content-list ul {
+            margin: 0.5rem 1.5rem 0.5rem 0;
+        }
+
+        .quran {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.14em;
+            color: var(--green-quran);
+            font-weight: 700;
+            background-color: var(--bg-quran);
+            padding: 0.04rem 0.42rem;
+            border-radius: 4px;
+            border: 1px solid var(--border-quran);
+        }
+        .quran-ref {
+            font-size: 0.84em;
+            color: var(--text-muted);
+            font-weight: 500;
+            font-family: 'Noto Naskh Arabic', sans-serif;
+        }
+        .verse {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.12em;
+            color: var(--navy-deep);
+            font-weight: 700;
+        }
+        .term { color: var(--navy-deep); font-weight: 700; }
+        .example {
+            color: var(--brown-ex);
+            font-weight: 700;
+            background-color: var(--bg-ex);
+            padding: 0.04rem 0.38rem;
+            border-radius: 4px;
+            border: 1px solid var(--border-ex);
+        }
+        .example-bad {
+            color: var(--red-bad);
+            font-weight: 700;
+            background-color: var(--bg-bad);
+            padding: 0.04rem 0.38rem;
+            border-radius: 4px;
+            border: 1px solid var(--border-bad);
+        }
+
+        /* اقتباسات المتن والنقل */
+        blockquote.quote-matn, blockquote.quote-sharh {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.12em;
+            font-weight: 700;
+            padding: 0.95rem 1.25rem;
+            margin: 1.1rem 0 1.35rem;
+            border-radius: 8px;
+        }
+        blockquote.quote-matn {
+            color: var(--navy-deep);
+            background-color: var(--bg-matn);
+            border: 1px solid var(--gold-light);
+            border-right: 4px solid var(--gold-muted);
+        }
+        blockquote.quote-sharh {
+            color: var(--navy-deep);
+            background-color: var(--bg-sharh);
+            border: 1px solid var(--border-sharh);
+            border-right: 4px solid var(--navy-deep);
+        }
+        .quote-label {
+            display: inline-block;
+            font-size: 0.74em;
+            font-family: 'Noto Naskh Arabic', sans-serif;
+            padding: 0.06rem 0.6rem;
+            border-radius: 5px;
+            margin-left: 0.5rem;
+            vertical-align: middle;
+        }
+        blockquote.quote-matn .quote-label { background-color: var(--gold-muted); color: #FFFFFF; }
+        blockquote.quote-sharh .quote-label { background-color: #1B365D; color: #FFFFFF; }
+
+        /* الصناديق التوضيحية والفوائد */
+        .callout {
+            border-radius: 8px;
+            padding: 1.15rem 1.35rem;
+            margin: 1.45rem 0;
+        }
+        .callout p:last-child, .callout ul:last-child { margin-bottom: 0; }
+        .callout-navy {
+            background-color: var(--bg-callout-navy);
+            border: 1px solid var(--border-sharh);
+            border-right: 4px solid var(--navy-deep);
+        }
+        .callout-gold {
+            background-color: var(--bg-callout-gold);
+            border: 1px solid var(--gold-light);
+            border-right: 4px solid var(--gold-muted);
+        }
+        .callout-sheikh {
+            background-color: var(--bg-callout-sheikh);
+            border: 1px solid var(--border-sheikh);
+            border-right: 4px solid var(--teal-sheikh);
+        }
+        .callout-title {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.18rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .callout-navy .callout-title { color: var(--navy-deep); }
+        .callout-gold .callout-title { color: var(--brown-ex); }
+        .callout-sheikh .callout-title { color: var(--teal-sheikh); }
+
+        /* صندوق القياس */
+        .logic-proof {
+            margin: 1.35rem 0 1.65rem;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-right: 4px solid var(--navy-deep);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .logic-proof-head {
+            background-color: var(--bg-soft);
+            padding: 0.72rem 1.25rem;
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-weight: 700;
+            font-size: 1.14rem;
+            color: var(--navy-deep);
+            border-bottom: 1px solid var(--border-subtle);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .proof-type {
+            font-family: 'Noto Naskh Arabic', sans-serif;
+            font-size: 0.76rem;
+            font-weight: 600;
+            color: var(--text-muted);
+        }
+        .proof-line {
+            display: grid;
+            grid-template-columns: 155px 1fr;
+            gap: 0.85rem;
+            padding: 0.65rem 1.25rem;
+            border-bottom: 1px dashed var(--border-subtle);
+            align-items: baseline;
+        }
+        .proof-line:last-of-type { border-bottom: none; }
+        .proof-tag {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-weight: 700;
+            font-size: 1.02rem;
+            color: var(--navy-medium);
+        }
+        .proof-line.line-invalid .proof-tag { color: var(--red-bad); }
+        .proof-line.line-valid .proof-tag { color: var(--green-quran); }
+        .proof-val { font-size: 0.96rem; line-height: 1.85; }
+        .proof-conclusion {
+            background-color: var(--bg-soft);
+            border-top: 1px solid var(--border-subtle);
+            padding: 0.8rem 1.25rem;
+            font-size: 0.95rem;
+        }
+
+        /* الشجرة المنطقية */
+        .logic-tree {
+            margin: 1.4rem 0 1.7rem;
+            padding: 1.25rem;
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+        }
+        .tree-title {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-weight: 700;
+            font-size: 1.14rem;
+            color: var(--navy-deep);
+            margin-bottom: 1rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+            border-bottom: 1px solid var(--border-subtle);
+            padding-bottom: 0.45rem;
+        }
+        .tree-root-wrap { text-align: center; }
+        .tree-root {
+            display: inline-block;
+            background-color: #1B365D;
+            color: #FFFFFF;
+            padding: 0.42rem 1.4rem;
+            border-radius: 6px;
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-weight: 700;
+            font-size: 1.08rem;
+        }
+        [data-theme="dark"] .tree-root { background-color: var(--gold-muted); color: #12151C; }
+        .tree-stem-wrap { text-align: center; }
+        .tree-stem { width: 2px; height: 13px; background-color: var(--gold-muted); margin: 0 auto; }
+        .tree-aspect {
+            display: inline-block;
+            font-family: 'Noto Naskh Arabic', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--navy-deep);
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            padding: 0.08rem 0.8rem;
+            border-radius: 12px;
+        }
+        .tree-branches {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+            gap: 0.9rem;
+            border-top: 2px solid var(--gold-muted);
+            padding-top: 0.95rem;
+        }
+        .tree-node {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-top: 3.5px solid var(--navy-deep);
+            border-radius: 8px;
+            padding: 0.9rem 1rem;
+        }
+        .tree-node.node-gold { border-top-color: var(--gold-muted); }
+        .tree-node-title {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-weight: 700;
+            font-size: 1.09rem;
+            color: var(--navy-deep);
+            display: block;
+            margin-bottom: 0.3rem;
+        }
+        .tree-node-desc { font-size: 0.92rem; line-height: 1.8; color: var(--text-main); }
+        .tree-subgrid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr));
+            gap: 0.6rem;
+            margin-top: 0.75rem;
+            padding-top: 0.7rem;
+            border-top: 1px solid var(--border-subtle);
+        }
+        .tree-leaf {
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-right: 3px solid var(--navy-deep);
+            border-radius: 6px;
+            padding: 0.6rem 0.75rem;
+            font-size: 0.89rem;
+            line-height: 1.75;
+        }
+        .tree-leaf.leaf-valid { border-right-color: var(--green-quran); }
+        .tree-leaf.leaf-invalid { border-right-color: var(--red-bad); }
+        .tree-leaf.leaf-gold { border-right-color: var(--gold-muted); }
+        .tree-leaf-title {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-weight: 700;
+            font-size: 1rem;
+            display: block;
+            margin-bottom: 0.18rem;
+            color: var(--navy-deep);
+        }
+        .tree-leaf.leaf-valid .tree-leaf-title { color: var(--green-quran); }
+        .tree-leaf.leaf-invalid .tree-leaf-title { color: var(--red-bad); }
+        .tree-path-result {
+            margin-top: 0.85rem;
+            padding: 0.65rem 1rem;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-right: 3px solid var(--gold-muted);
+            border-radius: 5px;
+            font-size: 0.91rem;
+        }
+
+        /* مسار المناظرة */
+        .dialectic-flow {
+            margin: 1.35rem 0 1.65rem;
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+            background-color: var(--bg-card);
+            overflow: hidden;
+        }
+        .dialectic-title {
+            background-color: var(--bg-soft);
+            border-bottom: 1px solid var(--border-subtle);
+            padding: 0.75rem 1.25rem;
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-weight: 700;
+            font-size: 1.14rem;
+            color: var(--navy-deep);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .dialectic-item {
+            padding: 0.88rem 1.25rem;
+            border-bottom: 1px solid var(--border-subtle);
+            display: grid;
+            grid-template-columns: 165px 1fr;
+            gap: 0.9rem;
+            align-items: baseline;
+        }
+        .dialectic-item:last-child { border-bottom: none; }
+        .dialectic-role {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-weight: 700;
+            font-size: 1.03rem;
+            padding-right: 0.65rem;
+            border-right: 3px solid var(--navy-deep);
+            color: var(--navy-deep);
+        }
+        .dialectic-item.role-obj .dialectic-role { border-right-color: var(--red-bad); color: var(--red-bad); }
+        .dialectic-item.role-ans .dialectic-role { border-right-color: var(--gold-muted); color: var(--brown-ex); }
+        .dialectic-item.role-sup .dialectic-role { border-right-color: var(--green-quran); color: var(--green-quran); }
+        .dialectic-body { font-size: 0.96rem; line-height: 1.88; }
+
+        /* صناديق الأسئلة العلمية واستفسارات الطلبة */
+        .qa-box {
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-right: 4px solid var(--navy-medium);
+            border-radius: 8px;
+            padding: 1.15rem 1.45rem;
+            margin: 1.4rem 0;
+        }
+        .qa-title {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.18rem;
+            font-weight: 700;
+            color: var(--navy-deep);
+            margin-bottom: 0.65rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .qa-question {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 6px;
+            padding: 0.75rem 1rem;
+            margin-bottom: 0.85rem;
+            font-size: 0.96rem;
+        }
+        .qa-question strong { color: var(--navy-medium); }
+        .qa-answer { font-size: 0.98rem; }
+        .qa-answer p:last-child { margin-bottom: 0; }
+
+        /* الملخص العلمي المركز */
+        .summary-block {
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+            padding: 1.35rem 1.65rem;
+            margin: 1.1rem 0 1.5rem;
+        }
+        .summary-axis {
+            margin-bottom: 1.35rem;
+            padding-bottom: 1.15rem;
+            border-bottom: 1px dashed var(--border-subtle);
+        }
+        .summary-axis:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+        .summary-axis-title {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.18rem;
+            font-weight: 700;
+            color: var(--navy-deep);
+            margin-bottom: 0.55rem;
+            display: block;
+        }
+        .summary-axis ul { margin: 0.3rem 1.5rem 0 0; }
+        .summary-axis li { margin-bottom: 0.5rem; font-size: 0.96rem; line-height: 1.88; text-align: justify; }
+
+        /* تدريبات المراجعة */
+        details.quiz-item {
+            background-color: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+            padding: 0.85rem 1.25rem;
+            margin-bottom: 0.85rem;
+        }
+        details.quiz-item summary {
+            cursor: pointer;
+            font-weight: 700;
+            color: var(--navy-deep);
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+        details.quiz-item summary::after {
+            content: "عرض الإجابة ▾";
+            font-family: 'Noto Naskh Arabic', sans-serif;
+            font-size: 0.8rem;
+            color: var(--gold-muted);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        details.quiz-item[open] summary::after { content: "إخفاء الإجابة ▴"; }
+        .quiz-answer {
+            margin-top: 0.8rem;
+            padding-top: 0.8rem;
+            border-top: 1px dashed var(--border-subtle);
+            font-size: 0.96rem;
+            line-height: 1.9;
+        }
+        .quiz-answer p:last-child { margin-bottom: 0; }
+
+        /* الخاتمة والتكليف */
+        .closing-box {
+            background: linear-gradient(to bottom, var(--bg-soft), var(--bg-callout-gold));
+            border: 1px solid var(--gold-muted);
+            border-radius: 8px;
+            padding: 1.65rem 1.85rem;
+            text-align: center;
+            margin-top: 1.85rem;
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.18rem;
+            color: var(--navy-deep);
+        }
+        .closing-box p { text-align: center; margin-bottom: 0.55rem; }
+        .closing-box p:last-child { margin-bottom: 0; }
+
+        .assignment-box {
+            background-color: var(--bg-callout-navy);
+            border: 1px solid var(--border-sharh);
+            border-right: 4px solid var(--navy-deep);
+            border-radius: 8px;
+            padding: 1.2rem 1.5rem;
+            margin-top: 1.5rem;
+        }
+        .assignment-title {
+            font-family: 'Amiri', 'Traditional Arabic', serif;
+            font-size: 1.18rem;
+            font-weight: 700;
+            color: var(--navy-deep);
+            margin-bottom: 0.45rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .assignment-box p:last-child { margin-bottom: 0; }
+
+        /* شريط التنقل بين الدروس */
+        .lesson-nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 0.75rem;
+            margin-top: 1.75rem;
+            padding-top: 1.25rem;
+            border-top: 1px solid var(--border-subtle);
+            font-family: 'Noto Naskh Arabic', serif;
+        }
+
+        /* التذييل */
+        footer {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            padding: 1.2rem 2.25rem;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            background-color: var(--bg-footer);
+            border-top: 1px solid var(--border-subtle);
+            border-radius: 0 0 13px 13px;
+            font-family: 'Noto Naskh Arabic', serif;
+        }
+
+        @media (max-width: 768px) {
+            body { padding: 0.65rem 0.4rem 3.5rem; }
+            header.lesson-header { padding: 1.85rem 1.25rem 1.5rem; }
+            header.lesson-header h1 { font-size: 1.65rem; }
+            .toolbar { padding: 0.6rem 0.85rem; }
+            .location-strip { padding: 0.3rem 0.85rem; }
+            .toc-panel { padding: 1.05rem 1.15rem; }
+            main { padding: 1.75rem 1.15rem 2.25rem; }
+            h2.matn-section { font-size: 1.28rem; }
+            .proof-line, .dialectic-item { grid-template-columns: 1fr; gap: 0.3rem; }
+            footer { padding: 1rem 1.25rem; justify-content: center; text-align: center; }
+        }
+
+        @media print {
+            body, [data-theme="dark"] {
+                background-color: #FFFFFF !important;
+                color: #000000 !important;
+                padding: 0;
+                font-size: 12pt;
+                line-height: 1.7;
+            }
+            .container { box-shadow: none; border: none; max-width: 100%; }
+            .sticky-bar, .progress-container, .resume-banner, .lesson-nav, .no-print { display: none !important; }
+            header.lesson-header {
+                background: #FFFFFF !important;
+                color: #000000 !important;
+                border-bottom: 2px solid #000000;
+                padding: 1rem 0;
+            }
+            header.lesson-header h1, .lesson-meta, .lesson-meta span strong, .series-badge {
+                color: #000000 !important;
+                border-color: #000000 !important;
+            }
+            main { max-width: 100%; padding: 1.25rem 0; }
+            details.quiz-item summary::after { display: none; }
+            .callout, blockquote, .closing-box, .assignment-box, .qa-box, .logic-tree, .logic-proof, .dialectic-flow, .summary-axis {
+                break-inside: avoid;
+                border-color: #666666 !important;
+                background: #FFFFFF !important;
+            }
+            .ornament-svg { color: #000000 !important; }
+        }
+    </style>
+</head>
+<body>
+<div class="progress-container no-print"><div class="progress-bar" id="progressBar"></div></div>
+
+<div class="container" id="top">
+    <header class="lesson-header">
+        <div class="series-badge">دروس شرح الإمام السنوسي مع حاشية الدسوقي • علم الكلام</div>
+        <h1>الدرس السابع: تعريف الواجب والمستحيل ومفهوم الحكم وإطلاقاته</h1>
+        <div class="lesson-meta">
+            <span><strong>الكتاب:</strong> شرح الإمام السنوسي مع حاشية الدسوقي</span>
+            <span><strong>الموضوع:</strong> تعريف الواجب والمستحيل، وقراءة «لا يتصور في العقل»، ومفهوم الحكم، وعود الضمير في «أو نفيه»</span>
+        </div>
+    </header>
+
+    <div class="sticky-bar no-print" id="stickyBar">
+        <div class="toolbar">
+            <div class="toolbar-group">
+                <button type="button" class="btn" id="btnToc" onclick="toggleToc()">فهرس الدرس ☰</button>
+                <button type="button" class="btn" id="btnTheme" onclick="toggleTheme()">الوضع الليلي ☾</button>
+            </div>
+            <div class="toolbar-group">
+                <button type="button" class="btn" onclick="changeFontSize(-1)" title="تصغير الخط">A-</button>
+                <button type="button" class="btn" onclick="changeFontSize(1)" title="تكبير الخط">A+</button>
+                <button type="button" class="btn" id="btnLineHeight" onclick="cycleLineHeight()" title="تبديل تباعد الأسطر">التباعد: مريح</button>
+                <button type="button" class="btn" id="btnWidth" onclick="cycleWidth()" title="تبديل عرض العمود">العرض: عريض</button>
+                <button type="button" class="btn" onclick="window.print()">طباعة / PDF</button>
+            </div>
+        </div>
+
+        <div class="location-strip">
+            <div class="location-current">
+                <span class="location-dot"></span>
+                <span>الموضع الحالي:</span>
+                <span class="location-label" id="currentLocationLabel">مُستهلّ الدرس</span>
+            </div>
+        </div>
+
+        <nav class="toc-panel" id="tocPanel" aria-label="فهرس مباحث الدرس">
+            <div class="toc-header-row">
+                <span class="toc-title">فهرس مباحث الدرس</span>
+                <button type="button" class="btn" onclick="toggleToc()">إغلاق ✕</button>
+            </div>
+            <ul class="toc-tree">
+                <li class="toc-l1"><a href="#sec-1" onclick="closeTocOnSelect()">أولاً: مراجعة الدرس الماضي ومدخل قراءة المتن</a></li>
+                <li class="toc-l1">
+                    <a href="#sec-2" onclick="closeTocOnSelect()">ثانياً: دلالة ألفاظ الأقسام وتحرير تعريف الواجب</a>
+                    <ul>
+                        <li class="toc-l2"><a href="#sec-2-1" onclick="closeTocOnSelect()">١. الحدود الظاهرة للأقسام الثلاثة ودلالتها الصرفية</a></li>
+                        <li class="toc-l2"><a href="#sec-2-2" onclick="closeTocOnSelect()">٢. دلالة لفظ «ما» في التعريف وموقعها بوصفها جنساً</a></li>
+                        <li class="toc-l2"><a href="#sec-2-3" onclick="closeTocOnSelect()">٣. أقسام الوجوب: الذاتي المطلق والمقيد، والعرضي</a></li>
+                        <li class="toc-l2"><a href="#sec-2-4" onclick="closeTocOnSelect()">٤. الصلة بين «عدم قبول الانتفاء» و«لا يتصور في العقل عدمه»</a></li>
+                    </ul>
+                </li>
+                <li class="toc-l1">
+                    <a href="#sec-3" onclick="closeTocOnSelect()">ثالثاً: مباحث «لا يتصور في العقل عدمه»</a>
+                    <ul>
+                        <li class="toc-l2"><a href="#sec-3-1" onclick="closeTocOnSelect()">١. إطلاق التصور على التصديق ومسألة القرينة</a></li>
+                        <li class="toc-l2"><a href="#sec-3-2" onclick="closeTocOnSelect()">٢. قراءة «لا يتصور» بالبناء للفاعل وتوجيه حاشية الدسوقي</a></li>
+                        <li class="toc-l2"><a href="#sec-3-3" onclick="closeTocOnSelect()">٣. معنى «في العقل» وإشكال ذكره في التعريف</a></li>
+                    </ul>
+                </li>
+                <li class="toc-l1">
+                    <a href="#sec-4" onclick="closeTocOnSelect()">رابعاً: تعريف المستحيل ومفهوم الحكم وإطلاقاته</a>
+                    <ul>
+                        <li class="toc-l2"><a href="#sec-4-1" onclick="closeTocOnSelect()">١. التعليق على تعريف المستحيل</a></li>
+                        <li class="toc-l2"><a href="#sec-4-2" onclick="closeTocOnSelect()">٢. إطلاقات مفهوم الحكم في الشرح وحاشية الدسوقي</a></li>
+                        <li class="toc-l2"><a href="#sec-4-3" onclick="closeTocOnSelect()">٣. ترجيح المعنى المناسب لتقسيم الحكم</a></li>
+                    </ul>
+                </li>
+                <li class="toc-l1"><a href="#sec-5" onclick="closeTocOnSelect()">خامساً: البحث اللغوي في عود الضمير من «أو نفيه»</a></li>
+                <li class="toc-l1">
+                    <a href="#sec-6" onclick="closeTocOnSelect()">سادساً: الأسئلة والمداخلات العلمية</a>
+                    <ul>
+                        <li class="toc-l2"><a href="#qa-1" onclick="closeTocOnSelect()">١. أثر قراءتَي «يَتَصوَّر» و«يُتَصوَّر» في حذف «في العقل»</a></li>
+                        <li class="toc-l2"><a href="#qa-2" onclick="closeTocOnSelect()">٢. توجيه «وجوده أي خارجاً، وأما ذهناً فقد يصدّق بوجوده»</a></li>
+                        <li class="toc-l2"><a href="#qa-3" onclick="closeTocOnSelect()">٣. شمول «إثبات أمر لأمر» للقضايا الشرطية وخلاف السكتاني والعدوي</a></li>
+                        <li class="toc-l2"><a href="#qa-4" onclick="closeTocOnSelect()">٤. سبب العدول من «ما لا يقبل الانتفاء» إلى «ما لا يتصور في العقل عدمه»</a></li>
+                    </ul>
+                </li>
+                <li class="toc-l1"><a href="#sec-summary" onclick="closeTocOnSelect()">سابعاً: الملخص العلمي المركز</a></li>
+                <li class="toc-l1"><a href="#sec-quiz" onclick="closeTocOnSelect()">ثامناً: اختبر فهمك</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <main id="mainContent">
+        <div class="resume-banner no-print" id="resumeBanner">
+            <div class="resume-info">توقفتَ في قراءتك السابقة عند: <strong id="resumeLabel">—</strong></div>
+            <div class="resume-actions">
+                <button type="button" class="btn active" onclick="resumeReading()">متابعة القراءة ↵</button>
+                <button type="button" class="btn" onclick="dismissResume()" title="إخفاء">✕</button>
+            </div>
+        </div>
+
+        <div class="basmala-wrap">
+            <p class="matn-basmala">بسم الله الرحمن الرحيم</p>
+            <svg class="ornament-svg" width="220" height="14" viewBox="0 0 220 14" aria-hidden="true">
+                <line x1="0" y1="7" x2="88" y2="7" stroke="currentColor" stroke-width="1" stroke-opacity="0.55"/>
+                <path d="M110 2 L115 7 L110 12 L105 7 Z" fill="none" stroke="currentColor" stroke-width="1.2"/>
+                <circle cx="96" cy="7" r="1.5" fill="currentColor"/>
+                <circle cx="124" cy="7" r="1.5" fill="currentColor"/>
+                <line x1="132" y1="7" x2="220" y2="7" stroke="currentColor" stroke-width="1" stroke-opacity="0.55"/>
+            </svg>
+        </div>
+
+        <!-- أولاً -->
+        <section>
+            <div class="section-head-wrap">
+                <h2 class="matn-section" id="sec-1" data-section="أولاً: مراجعة الدرس الماضي ومدخل قراءة المتن">أولاً: مراجعة الدرس الماضي ومدخل قراءة المتن <span class="time-badge">00:00:00</span></h2>
+                <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                    <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                    <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                    <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                </svg>
+            </div>
+
+            <p>نعم. كان الكلام في الدرس الماضي عن المدخل — أو ما سماه الإمام السنوسي في بعض كتبه <span class="term">مبادئ علم الكلام</span> — وهي الكلام عن بعض ما يجب تقديمه على مسائل علم الكلام من الكلام في الأحكام العقلية. وفي الدرس الماضي عرّجنا على المفاهيم العامة للأحكام العقلية، وبالخصوص مسألة الانحصار المذكور أو القسمة المذكورة للحكم العقلي إلى الثلاثة الأقسام.</p>
+
+            <p>الشيخ في الشرح بدأ بتعريف مطلق الحكم، باعتبار أن الحكم العقلي فرد من أفراد مطلق الحكم، ومعرفة الفرد الجزئي أو معرفة الأخص تستلزم معرفة الأعم، ولذلك عرّج على تعريف مطلق الحكم.</p>
+
+            <p>على أن الإمام السنوسي أو العلماء في هذا الموضع — أو بعضهم — لم يقتصروا على ذكر الحكم العقلي، على اعتبار أن بعض مسائل العقيدة تتصل بكل من الشرعي والعادي؛ يعني هناك مثلاً مسائل في علم العقيدة دليلها شرعي، فيقال: أوجب الله تعالى مثلاً على المكلفين أن يعتقدوا بكذا وكذا، كمباحث السمعيات مثلاً. وكذلك الحكم العادي تتصل به بعض مباحث العقيدة، كمسائل من نحو العلاقة السببية بين الأشياء، وكبعض مباحث المعجزات ونحو ذلك.</p>
+
+            <p>فذكر مطلق الحكم وسيلة إلى ذكر باقي الأقسام المقابلة للحكم العقلي؛ لأن ذكرها يناسب أو يلائم أو يكون أيضاً هو الآخر من مقدمات علم الكلام، فليس ذكرها استطراداً كما قال بعضهم؛ لأن الحكم الشرعي استُعمل في مباحث الكلام كالحكم العقلي، وكذلك الحكم العادي استُخدم في مسائل علم الكلام كالعقلي والشرعي. فكل واحد من الأقسام الثلاثة له مدخل في علم الكلام، وإن كان الحكم العقلي هو الأكثر.</p>
+
+            <p>طيب. حيث ما وقفنا عليه أنا أعود إلى قراءة المتن. قال الشيخ:</p>
+
+            <blockquote class="quote-matn">
+                <span class="quote-label">المتن</span>
+                «اعلم أن الحكم العقلي ينحصر في ثلاثة أقسام: الوجوب والاستحالة والجواز. فالواجب ما لا يتصور في العقل عدمه، والمستحيل ما لا يتصور في العقل وجوده، والجائز ما يصح في العقل وجوده وعدمه.»
+            </blockquote>
+        </section>
+
+        <!-- ثانياً -->
+        <section>
+            <div class="section-head-wrap">
+                <h2 class="matn-section" id="sec-2" data-section="ثانياً: دلالة ألفاظ الأقسام وتحرير تعريف الواجب">ثانياً: دلالة ألفاظ الأقسام وتحرير تعريف الواجب <span class="time-badge">00:03:12</span></h2>
+                <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                    <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                    <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                    <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                </svg>
+            </div>
+
+            <h3 class="matn-subsection" id="sec-2-1" data-section="١. الحدود الظاهرة للأقسام الثلاثة ودلالتها الصرفية">١. الحدود الظاهرة للأقسام الثلاثة ودلالتها الصرفية <span class="time-badge">00:03:12</span></h3>
+
+            <p>طيب. ها هنا بحث متعلق بتعريف هذه الأحكام. نحن عرفنا — كما هو ظاهر عبارة الشيخ أصلاً — أن الحكم العقلي ينقسم إلى كل من <span class="term">الوجوب</span> و<span class="term">الاستحالة</span> و<span class="term">الجواز</span> على الوجه الذي سلف، يعني باعتبار أنها صفات لمتعلقات الحكم. ثم الشيخ ذكر في تعريفه لكل من الوجوب والاستحالة والجواز لفظاً مشتقاً منها يتضمن تعريفها، فقال: «فالواجب...».</p>
+
+            <p>نحن إذا أردنا أن نقصر الكلام على مفاهيم أقسام الحكم العقلي — على الوجوب والاستحالة والجواز — فنحن يلزم قبل أن نخوض في مناقشة بعض التعاريف المذكورة أن نعرف مسبقاً ما هو مفهوم الوجوب؛ يعني هذا أمر ربما يبده الإنسان، غاية الأمر أن التسمية لذلك المفهوم الذي يبده الإنسان بالوجوب أو الاستحالة والجواز، هذا هو الذي يكون جديداً على المتعلم أو على الإنسان.</p>
+
+            <p>لكن يهم جداً وضع حدود وبناءً على هذه الحدود يمكن الولوج في بعض المناقشات التي جرت عند الدسوقي وغيره. هذه الحدود تتعلق بالمفهوم الظاهر للوجوب والمفهوم الظاهر للاستحالة والمفهوم الظاهر للجواز؛ يعني:</p>
+            <ul class="content-list">
+                <li><span class="term">الوجوب</span> بمعنى <span class="example">عدم قبول الانتفاء</span>.</li>
+                <li><span class="term">الاستحالة</span> بمعنى <span class="example">عدم قبول الثبوت</span>.</li>
+                <li><span class="term">الجواز</span> بمعنى <span class="example">قبول كل من الثبوت والانتفاء</span>.</li>
+            </ul>
+            <p>هذه المعاني الظاهرة.</p>
+
+            <p>فنحن إذا ما قلنا إن الوجوب — الذي هو مصدر هنا — هو عدم قبول الانتفاء، يعني هو مفهوم سلبي هو عدم قبول الانتفاء، فما نصفه بالوجوب يكون متصفاً بهذا المفهوم المصدري أو بمعنى المصدر؛ يعني المشتق يتضمن المصدر كما يقال وزيادة. فالواجب على صيغة اسم الفاعل، وإن كان هو في الحقيقة <span class="term">صفة مشبهة</span>؛ لِمَ؟ لأن اسم الفاعل يدل على ذات قام بها حدث، كأن يقال: شارب، وقائم، ونائم، وضارب، وماشٍ.</p>
+
+            <p>هذه الألفاظ تدل على ذات قامت بها حدث معين، كما يقال مثلاً: مائت؛ هذا اسم فاعل، فيرتبط بالحدث المتجدد. لكن في الواجب نحن لا نقول هنا إن هناك حدثاً معيناً هو الوجوب قام بالواجب — قام بالذات المتصفة بالوجوب — يعني حين أقول «شارب» أقول ذات اتصفت بالشرب، و«ماشٍ» ذات اتصفت بالمشي، وكل من الشرب والمشي حدث يقوم بهذه الذات.</p>
+
+            <p>لكن في «الواجب»، ما أقول فيه إنه واجب لا يحمل هذا المعنى، باعتبار أن الذات المتصفة بالوجوب لم يقم بها حدث مخصوص هو ما نسميه بالوجوب؛ لكن الذي يحصل في هذه الصيغة أننا نعبر عن اتصاف الذات بصفة، يعني كما يقال مثلاً في «غافل» أي متصف بالغفلة، وكما يقال في «حسن» أي متصف بالحسن، وفي «كريم» متصف بالكرم، و«شجاع» متصف بالشجاعة. نحن لا نتحدث عن حدث معين، نحن نتحدث عن صفة قامت بذات، وفي هذه الصفة معنى <span class="term">الدوام والثبوت</span>، يعني فيها ثبوت واستمرار أو يقال صفة لازمة.</p>
+
+            <p>«الواجب» من هذا القبيل؛ وإن كان على صورة اسم الفاعل لكنه في حقيقته صفة مشبهة: فـ«واجب» اتصف بالوجوب، و«مستحيل» اتصف بالاستحالة، و«جائز» اتصف بالجواز. وكل واحد من هذه المفاهيم يُلحظ فيه أنه صفة ثبوتية، فلذلك الوجوب لا يتبدل إلى غيره، والاستحالة لا تتبدل إلى غيرها، وكذلك الجواز. فهناك مفهوم وصفي عبارة عن أمر ثبوتي لازم دائم، وبالتالي نحن نلحظ هذا المعنى، ويقال بناءً عليه إن معانيها على الأقل — الواجب والمستحيل والجائز — هي معاني الصفات المشبهة لا أسماء الفاعلين.</p>
+
+            <div class="callout callout-navy">
+                <div class="callout-title"><span>تحرير اصطلاحي: الفرق بين اسم الفاعل والصفة المشبهة هنا</span> <span class="time-badge">00:05:20</span></div>
+                <ul class="content-list">
+                    <li><strong>اسم الفاعل</strong> (مثل: شارب، قائم، نائم، ضارب، ماشٍ، مائت): يدل على ذات قام بها حدث متجدد.</li>
+                    <li><strong>الصفة المشبهة</strong> (مثل: حسن، كريم، شجاع، وما يُلحق بها في المعنى كغافل): تدل على اتصاف الذات بصفة فيها معنى الثبوت والاستمرار واللزوم.</li>
+                    <li><strong>تنزيل ألفاظ الأقسام:</strong> الواجب والمستحيل والجائز وإن جاءت على صورة اسم الفاعل، فمعانيها معاني الصفات المشبهة؛ لأن الوجوب والاستحالة والجواز أوصاف لازمة لا يتبدل أحدها إلى غيره.</li>
+                </ul>
+            </div>
+
+            <h3 class="matn-subsection" id="sec-2-2" data-section="٢. دلالة لفظ «ما» في التعريف وموقعها بوصفها جنساً">٢. دلالة لفظ «ما» في التعريف وموقعها بوصفها جنساً <span class="time-badge">00:09:26</span></h3>
+
+            <p>طيب، هذا أمر. الأمر الثاني، عوداً على بدء: الواجب هو المتصف بالوجوب إذا أردنا أن نقول شيئاً مبنياً على الاشتقاق؛ أي المتصف بعدم قبول الانتفاء، وكذلك يقال في المستحيل والجائز. طيب إذا ما أردنا أن نعبر عن الواجب بغير هذا التعبير، فسنقول: أمر يتصف بالوجوب. ثم نريد أن نترك هذا فنقول: أمر لا يقبل الانتفاء. فإن أردنا أن نحذف كلمة «أمر» ونأتي بنكرة تقوم مقامها أو بلفظ آخر يقوم مقام هذه النكرة — لأن الواجب عام يصدق على كل متصف بالوجوب، سواء كان ذاتاً، أو صفة وجودية، أو صفة سلبية، أو صفة اعتبارية، أو حالاً عند من يثبت هذه الأحوال — فبالتالي إذا أردنا أن نتسلسل بعد معرفة الوجوب وأصل معناه، سنقول في تعريف الواجب: أمر لا يقبل الانتفاء، أو شيء لا يقبل الانتفاء، أو نحذف «شيء» ونضع بدلاً منه «ما» التي تسمى بالنكرة الموصوفة، يعني «ما» التي تنوب عن نكرة تُلحظ وتُقدَّر من السياق. ولذلك في التعاريف غالباً ما يستخدمون «ما» هذه التي هي إما نكرة موصوفة أو اسم موصول؛ فعلى أي الأحوال يتحقق الغرض بواحد من الأمرين.</p>
+
+            <p>لكن يُلحظ في «ما» التي هي النكرة الموصوفة أنها تقوم مقام شيء، ولذلك نجدهم مثلاً حين يعلقون على تعريف من التعاريف فيه «ما» — كما في تعريف الخبر في السلم: <span class="verse">«ما احتمل الصدق لذاته جرى»</span> أو «ما يحتمل الصدق والكذب» — إذا أردنا أن نعرف الخبر اللفظي فهنا «ما» نكرة؛ أي هناك أمر يتصف بكونه احتمل، فما بعد «ما» تنزل منزلة الصفة لـ«ما»، لذلك يقال نكرة موصوفة، يعني موصوفة بالجملة التي بعدها.</p>
+
+            <p>فـ«ما» هنا لا يقال فيها مثلاً نائبة عن «شيء» أو «أمر» إذا ما أردنا تعريف الخبر اللفظي، وإنما هم في عباراتهم يقولون: «ما» واقعة على كذا. وهذا الوقوع يكون بحسب التعريف؛ مرة تقع «ما» على أمر، مرة تقع على شيء، مرة تقع على اسم، مرة تقع على كذا وكذا. كما يقال مثلاً في تعريف الاسم: «ما دل على معنى في نفسه». فـ«ما» هنا صح كونها نكرة موصوفة بقولنا «دل» إلى آخره، لكن «ما» هنا واقعة على خصوص «كلمة» لا «لفظ». بعبارة أخرى: «ما» مشيرة إلى الجنس في التعريف فيكون عاماً، وبعد ذلك يتخصص بما بعده.</p>
+
+            <p>طيب. هذا هو الذي يجري هنا؛ يعني إذا ما قيل: «الواجب ما لا يقبل الانتفاء»، فنقول «ما» هنا واقعة على «أمر» أو على «شيء»، لا نقول «ذات»، لا نقول «صفة»؛ لأنه في الحقيقة الذي يتصف بالوجوب لا ينحصر في ذات أو صفة، هو واحد من تلك الأمثلة التي ذُكرت. تمام؟ فـ«ما» إذاً واقعة على شيء أو واقعة على أمر. هذا الأمر صفته أنه لا يقبل الانتفاء في ذاته، إذا ما أردنا أن نجعل التعريف صادقاً على <span class="term">الواجب الذاتي</span> هو الأصل.</p>
+
+            <h3 class="matn-subsection" id="sec-2-3" data-section="٣. أقسام الوجوب: الذاتي المطلق والمقيد، والعرضي">٣. أقسام الوجوب: الذاتي المطلق والمقيد، والعرضي <span class="time-badge">00:13:38</span></h3>
+
+            <p>لأن الوجوب ينقسم إلى أقسام؛ فقد عرفنا أن الوجوب صفة النسبة — كما يقول المناطقة: <span class="term">مادة النسبة</span>. الوجوب مادة النسبة؛ يعني النسبة في نفس الأمر تكون بعضها متصفة بالوجوب. ولذلك قيل: إذا كانت مادة النسبة هي الوجوب — يعني النسبة في نفس الأمر مكيفة بالوجوب — فهذا هو <span class="term">الوجوب الذاتي</span>، وهذا هو الذي يُعرَّف في مثل هذا الموضع؛ لأنهم غالباً حين يعرفون الوجوب أو يعرفون الواجب لا يعرفون مطلق الواجب الشامل للذاتي والعرضي، بل يعرفون الواجب الذاتي، يعني الواجب الذي تكون مادة النسبة في نفس الأمر متصفة بالوجوب ولا تنفك عنه.</p>
+
+            <p>فبالتالي ومن ثم انقسم الوجوب الذاتي هذا إلى قسمين:</p>
+            <ul class="content-list">
+                <li><strong>القسم الأول: <span class="term">مطلق</span>،</strong> وهذا يدخل فيه ما اتصف بالوجوب من صفات الباري سبحانه وتعالى مثلاً؛ أنه غير مقيد بشيء آخر، فإطلاق عن التقييد.</li>
+                <li><strong>القسم الثاني: <span class="term">مقيد</span>،</strong> ففي مقابل المطلق هناك نسب مادتها الوجوب — يعني وجوبها ذاتي — ولكنها مقيدة بوجود شيء في الخارج؛ كما يقال مثلاً: <span class="example">وجوب الحيز للجسم</span>. فالحيز للجسم مادة نسبته الوجوب، فبالتالي الحيز للجسم واجب ذاتي — هذا غير مشكل — لكن مع كونه واجباً ذاتياً إلا أنه واجب مقيد، لأن هذا الوجوب مقيد بوجود الجسم في الخارج على سبيل المثال.</li>
+            </ul>
+
+            <p>وفي مقابل الوجوب الذاتي الذي أشير إليه — ما مادة نسبته في نفس الأمر هي الوجوب — هناك وجوب مادة نسبته في نفس الأمر <span class="term">الإمكان</span>، ولكن طرأ على هذه المادة الوجوب العرضي، ولذلك يقال: هذا <span class="term">وجوب عرضي</span>. يعني مادة النسبة في نفس الأمر هي الإمكان، ولكن عرض على هذه المادة الوجوب لا من ذاتها؛ بلا شك لأنه سيكون تناقضاً إذا قيل مادة النسبة في نفس الأمر هي الإمكان وتتصف بالوجوب العرضي من حيث ذاتها، هذا كلام متناقض. لكن مادة النسبة في نفس الأمر هي الإمكان ثم عرض عليها الوجوب نحو مثلاً: <span class="example">الوجوب باعتبار ما علم الله</span>، <span class="example">باعتبار ما أراد الله</span>، <span class="example">باعتبار الحصول في نفس الأمر</span>، ونحو ذلك، والوقوع في الخارج؛ يعني هو لا ينفك عن كونه معلوماً لله، فهذا وجوب عرضي.</p>
+
+            <div class="logic-tree">
+                <div class="tree-title"><span>قسمة الوجوب باعتبار مادة النسبة والتقييد</span> <span class="time-badge">00:13:38</span></div>
+                <div class="tree-root-wrap"><span class="tree-root">الوجوب</span></div>
+                <div class="tree-stem-wrap"><div class="tree-stem"></div><span class="tree-aspect">بحسب مادة النسبة في نفس الأمر</span><div class="tree-stem"></div></div>
+                <div class="tree-branches">
+                    <div class="tree-node">
+                        <span class="tree-node-title">الوجوب الذاتي</span>
+                        <div class="tree-node-desc">ما تكون مادة نسبته في نفس الأمر هي الوجوب ولا تنفك عنه.</div>
+                        <div class="tree-subgrid">
+                            <div class="tree-leaf leaf-valid">
+                                <span class="tree-leaf-title">مطلق</span>
+                                غير مقيد بشيء آخر، كصفات الباري سبحانه وتعالى.
+                            </div>
+                            <div class="tree-leaf leaf-gold">
+                                <span class="tree-leaf-title">مقيد</span>
+                                مقيد بوجود شيء في الخارج، كوجوب الحيز للجسم عند وجود الجسم.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tree-node node-gold">
+                        <span class="tree-node-title">الوجوب العرضي</span>
+                        <div class="tree-node-desc">ما كانت مادة نسبته في نفس الأمر هي الإمكان، ثم عرض عليها الوجوب لا من ذاتها؛ نحو الوجوب باعتبار ما علم الله أو أراد أو الحصول في نفس الأمر والوقوع في الخارج.</div>
+                    </div>
+                </div>
+                <div class="tree-path-result"><strong>المراد في التعريف:</strong> الوجوب الذاتي الشامل للمطلق والمقيد.</div>
+            </div>
+
+            <p>ففي الحاصل هنا قسمة للوجوب إلى ذاتي وإلى عرضي، والوجوب الذاتي الشامل للمقيد والمطلق هو المراد في التعريف؛ لأن الكلام — كما عرفنا في الدرس الماضي — أن النسبة إذا اتصفت في نفس الأمر بكذا وكذا كانت متصفة بالوجوب، واتصافها بالوجوب لا يتبدل؛ فما اتصف بالوجوب في نفس الأمر فلا يجوز تبدله إلى غيره.</p>
+
+            <h3 class="matn-subsection" id="sec-2-4" data-section="٤. الصلة بين «عدم قبول الانتفاء» و«لا يتصور في العقل عدمه»">٤. الصلة بين «عدم قبول الانتفاء» و«لا يتصور في العقل عدمه» <span class="time-badge">00:19:09</span></h3>
+
+            <p>طيب، نرجع إلى التعريف. طبعاً الشيخ لم يذكر هذا التعريف، لكن أنا أذكره مقدمة وتوطئة باعتبار أنه ظاهر ثم بعد ذلك يُبنى عليه ما قال الشيخ: الوجوب عدم قبول الانتفاء، فإذا أردنا أن نعرف المشتق منه فسنقول: «أمر لا يقبل الانتفاء» ونضيف «في ذاته»؛ طبعاً هذا مفهوم ظاهر. لكن الشيخ رضي الله تعالى عنه عدل عن هذا التعريف إلى غيره.</p>
+
+            <p>لكن هذا التعريف الذي عدل به إلى غيره متصل بالتعريف الأول، يعني يتضح معناه وينكشف وينجلي بالأول، لا ينفك عنه؛ كما في تعريف الخبر الذي سلف: باعتبار أن المفهوم الحقيقي للخبر مثلاً الحكاية، فيقال ما لا يتوقف مدلوله على لفظ أو نحو ذلك من التعاريف ثم يقال «ما احتمل...»، لأن الاحتمال صفة. فنحن في التعاريف ننظر إلى صفات المعرَّف ونرى بين صفات المعرَّف تقديماً وتأخيراً أو <span class="term">تعليلاً</span> — إذا صح التعبير — كما يقول المناطقة، باعتبار أن معنى علة وسبب في المعنى الثاني أو التالي.</p>
+
+            <p>يعني كما في الخبر: كون الخبر عبارة عن حكاية لنسبة يُدَّعى أنها واقعة، كونه كذلك هو الذي تسبب في أن الخبر يحتمل الصدق والكذب؛ فتلاحظ أن المعنى الأول علة في المعنى الثاني. أو كما يقال في تعريف الإنسان مثلاً: الناطقية علة في قابلية التعلم. وهذا مهم جداً في بعض التعاريف، أن نلتفت إلى علاقة التعليل أو التقديم والتأخير بين المعاني التي يتصف بها المعرَّف، وهنا من نفس القبيل.</p>
+
+            <p>الأمر الذي لا يقبل الانتفاء لا يمكن العلم به إلا كذلك، لا يمكن أن يُعلم إلا كذلك، لا يمكن أن يُتصوّر إلا كذلك. بناءً عليه لما قال الشيخ في التعريف الآتي: «ما لا يتصور في العقل عدمه»، هنا أراد أن يقول الواجب أمر لا يقبل الانتفاء، ولأنه لا يقبل الانتفاء إذاً لا يدركه العقل منتفياً؛ فما لا يقبل الانتفاء لا يدركه العقل منتفياً، وما لا يقبل الثبوت لا يدركه العقل ثابتاً، وعليه فقِس.</p>
+
+            <div class="logic-proof">
+                <div class="logic-proof-head">
+                    <span>عرض تحريري للاستدلال الوارد في وجه الانتقال إلى تعريف المتن</span>
+                    <span class="proof-type">علاقة التعليل بين صفتَي المعرَّف</span>
+                </div>
+                <div class="proof-line"><span class="proof-tag">م١ (مقدمة)</span><span class="proof-val">الواجب أمر لا يقبل الانتفاء في ذاته.</span></div>
+                <div class="proof-line"><span class="proof-tag">م٢ (مقدمة)</span><span class="proof-val">ما لا يقبل الانتفاء ← لا يمكن أن يدركه العقل منتفياً.</span></div>
+                <div class="proof-conclusion"><strong>∴ النتيجة:</strong> الواجب هو ما لا يتصور في العقل عدمه؛ ومثله المستحيل: ما لا يقبل الثبوت ← لا يدركه العقل ثابتاً.</div>
+            </div>
+        </section>
+
+        <!-- ثالثاً -->
+        <section>
+            <div class="section-head-wrap">
+                <h2 class="matn-section" id="sec-3" data-section="ثالثاً: مباحث «لا يتصور في العقل عدمه»">ثالثاً: مباحث «لا يتصور في العقل عدمه» <span class="time-badge">00:23:13</span></h2>
+                <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                    <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                    <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                    <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                </svg>
+            </div>
+
+            <h3 class="matn-subsection" id="sec-3-1" data-section="١. إطلاق التصور على التصديق ومسألة القرينة">١. إطلاق التصور على التصديق ومسألة القرينة <span class="time-badge">00:23:13</span></h3>
+
+            <p>فالمقصود إذا كان ظاهراً أن هذا هو مقصود المصنف — ولا شك أن المصنف صرّح بهذا، فهو نفسه يفسر التصور بالإدراك — يُفهم تماماً كيف أن التصور هنا، المفسَّر بالإدراك، يراد به <span class="term">التصديق</span>. ولذلك لما جاء العلماء إلى هذا التعريف أن الشيخ قال في تعريف الواجب «ما لا يتصور»، إذا قُرئ بالمبني للمجهول (<span class="term">لا يُتَصوَّر</span>) فالمراد ما لا يُدرك.</p>
+
+            <p>ولكن «يتصور» هنا، إذا قلنا إن <span class="term">التصور</span> يُطلق على الإدراك المفرد — يعني الإدراك الذي لا يكون حكماً، فيكون إدراك بدون حكم وإدراك معه حكم — فإذا قيل التصور إدراك للمفرد أو إدراك ليس معه حكم في مقابل التصديق الذي هو إدراك حكمي أياً كان، فالشيخ لما استخدم كلمة «يتصور» استخدم لفظاً <span class="term">مجازياً</span>؛ لأن «يتصور» معناه يدرك المفرد، ولكن الشيخ واضح أنه يريد التصور بمعنى التصديق.</p>
+
+            <p>فإطلاق التصور الذي هو إدراك المفرد على التصديق الذي هو إدراك المركب تسمّح، يكون الشيخ ارتكب المجاز. أو إذا قيل: لا، التصور لفظ يعم إدراك المفرد وإدراك المركب فيطلق على كل من إدراك المفرد والنسبة كما قيل، ففي هذه الحالة استخدم الشيخ لفظاً <span class="term">مشتركاً</span> في أحد معانيه الذي هو الإدراك المركب. وعلى كل من الاحتمالين هناك خروج عن شرط حسن التعريف؛ إذ شرط حسن التعريف أن يخلو من اللفظ الملتبس أو اللفظ المجمل أو استخدام المجاز إلا بقرينة.</p>
+
+            <div class="callout callout-sheikh">
+                <div class="callout-title"><span>تنبيه منهجي: أثر استحضار المعنى ابتداءً في فهم النص</span> <span class="time-badge">00:26:29</span></div>
+                <p>المهم هنا أننا لما استحضرنا المعنى الحقيقي — إذا جاز التعبير — أو المعنى الذي هو سابق أو علة للمعنى الذي ذكره الشيخ في تعريف الواجب، أدركنا تماماً أن «يتصور» لا يمكن حملها على غير الإدراك التصديقي. ففهم المعنى ابتداءً حاكم بعد ذلك على المعاني التي سندعي أنها مرادة في النص أو مأخوذة ومقصودة للمصنف من النص.</p>
+            </div>
+
+            <p>ومن هنا جاء بعضهم فقال: «يتصور» هنا بمعنى يُدرك إدراكاً تصديقياً، أو «يُصدَّق» كما يعبر بعضهم. واستخدام «يتصور» بهذا المعنى في الحقيقة مبني على أن «يتصور» في عرف المصنفين أو طلاب العلم — أو لنقل عرف خاص أو عام وقع في زمان من الأزمنة — ينصرف إلى الإدراك التصديقي. وإنما قيل هذا الكلام لأنه إذا كان «يتصور» مجازاً أو مشتركاً فلا بد في كلا الحالتين من القرينة وإلا كان هذا إشكالاً على التعريف.</p>
+
+            <p>فالحاصل: إذا أريد بـ«يتصور» الإدراك التصديقي صحّ إطلاق التصور على التصديق؛ لأن إطلاقه على التصديق صار في العرف أو صار مشهوراً عرفياً، أو كما يسمى <span class="term">حقيقة عرفية</span>، قارب أن يكون حقيقة عرفية. تمام؛ ولذلك ضربوا لهذا أمثلة فقالوا يمكن أن يقول القائل: <span class="example">«عقلي لا يتصور هذا»</span>، <span class="example">«هذا لا يتصور في العقل»</span>، <span class="example">«هذا أمر غير متصور»</span> — كلام دارج ظاهر أن التصور فيه بمعنى التصديق. فبناءً على صيرورة التصور حقيقة عرفية في التصديق استخدمه الشيخ، فالتدقيق عليه بعد التسليم بكونه حقيقة عرفية غير حسن؛ لأن استخدام اللفظ في حقيقته، سواء كانت حقيقة لغوية أو عرفية، صحيح في التعاريف. هذا <span class="term">جواب أول</span>.</p>
+
+            <p><span class="term">جواب ثانٍ:</span> أن لا يُسلَّم بهذا المخلّص بأن التصور بمعنى التصديق حقيقة عرفية، فيُلجأ إلى ما أشير إليه أولاً: أن التصور إما أن يُطلق على إدراك المفرد فيكون إطلاقه على التصديق مجازاً فيشتمل التعريف على ارتكاب المجاز، أو يكون التصور حقيقة تعم التصور الذي هو إدراك المفرد والتصديق الذي هو إدراك المركب فيكون من قبيل استخدام المشترك، وفي كليهما إشكال يُفقد التعريف شرط حسنه، فيحتاج إلى أن يقال: طيب، ما القرينة التي لأجلها صح استخدام التصور في التصديق؟</p>
+
+            <div class="dialectic-flow">
+                <div class="dialectic-title"><span>الخلاف في القرينة على إرادة التصديق من «لا يتصور»</span> <span class="time-badge">00:31:20</span></div>
+                <div class="dialectic-item role-ans">
+                    <span class="dialectic-role">القول بالقرينة الحالية المعنوية</span>
+                    <div class="dialectic-body">القرينة حالية معنوية؛ إذ إن التصور بالمعنى الحقيقي (إدراك المفرد) واضح وجلي جداً أنه لا يراد من السياق مع الحديث عن الأحكام، ومعلوم أن عدم الواجب قد يتصور تصوراً ساذجاً.</div>
+                </div>
+                <div class="dialectic-item role-sup">
+                    <span class="dialectic-role">قول الشيخ السكتاني (قرينة لفظية متأخرة)</span>
+                    <div class="dialectic-body">لا وجود للقرينة اللفظية في نفس تعريف الواجب، لكن القرينة في تعريف آخر مجاور له؛ فإن الشيخ عرّف الواجب وبجواره المستحيل وبجواره الجائز، وقال في الجائز: «ما يصح في العقل». والصحة تلائم التصديق، فذكر لفظ الصحة في تعريف الجواز قرينة على أن المراد بالتصور في تعريف الواجب والمستحيل هو التصديق. فالقرينة متأخرة.</div>
+                </div>
+                <div class="dialectic-item role-obj">
+                    <span class="dialectic-role">تضعيف الشيخ اليوسي (تلميذ السكتاني)</span>
+                    <div class="dialectic-body">لا يلائم ما يقولونه من أن القرينة اللفظية في التعاريف يجب أن تلحق الكلام المقصود وفي نفس التعريف؛ لأن التعاريف تُذكر مستقلة، فربما يُذكر الواجب في موضع ويُذكر تعريف المستحيل أو الجائز بعده بمراحل، وربما يعنّ للمصنف أن يخوض في الواجب وأقسامه ومصاديقه قبل أن يعرف الجائز، فلا يليق أن لا تُذكر القرينة في نفس الموضع الذي احتاجها.</div>
+                </div>
+            </div>
+
+            <p>طيب. الشيخ لما قال: «ما لا يتصور»، قلنا إن «ما» جنس في التعريف، فنحن يجب أن نوقع «ما» على أمر يعم كل ما يصدق عليه الوجوب، فيكون من قبيل ما سلف وهو «شيء» أو «أمر». وربما «أمر» أفضل، باعتبار أن <span class="term">الشيء</span> عند أهل السنة يصدق على الموجود، لكن «أمر» يشبه مفهوم شيء لكنه يعمه — يعم الموجود ويعم المعدوم؛ فالموجود يقال فيه أمر، والذات يقال فيها أمر، والصفة يصدق عليها أنها أمر، والأمر الاعتباري يصدق كذلك عليه أنه أمر. أو يقال «شيء» وتكون الشيئية هنا بحسب أصل الوضع اللغوي، لا فيما استعمله الشارع ولا فيما اختاره فريق من الناس.</p>
+
+            <p>طيب. الحاصل: «ما» واقعة على شيء، ثم الشيخ وصف «ما» هذه بجملة «لا يتصور»، يعني شيء لا يتصور أو أمر لا يتصور. وهذا الأمر الذي أوقعنا عليه لفظ شيء صادق على <span class="term">النسبة</span>، وصادق على <span class="term">المحكوم به</span>، وصادق على <span class="term">المحكوم عليه</span>؛ لأنه كما عرفنا فيما سبق لدينا أمر يكون موصوفاً بالوجوب على الحقيقة وهو النسبة، ولما كانت هذه النسبة موقوفة على أمرين جاز لنا أن نصف كل واحد من الأمرين أيضاً بالوجوب، فيكون المحكوم عليه واجباً، أو المحكوم به واجباً، أو النسبة نفسها واجبة. فلذلك «ما» واقعة على أمر أو شيء يعم هذه الأمور الثلاثة. ولماذا لا نقول النسبة فقط؟ لأن الاستعمال عندهم وفي كلامهم واقع على كل واحد من هذه الثلاثة. فنحن بهذا نكون قد أوجدنا الجنس في التعريف؛ لأن المحكوم به وعليه والنسبة أعم من أن تكون واجبة أو مستحيلة أو جائزة، فواضح فيها أنها عامة.</p>
+
+            <p>فلما قال «لا يتصور» — أي لا يصدق ولا يدرك إدراكاً تصديقياً، والشيخ بنفسه يفسر التصور بالإدراك كما سيأتي — قال: «في العقل عدمه».</p>
+
+            <p>طيب هنا الكلام في الواجب، ونحن نفهم من كلمة «واجب» أنه إذا قيل واجب ومصداق واجب، دائماً يكون مصداق الواجب أمراً خارجياً؛ يعني ذات الباري مصداق خارجي للواجب، وكذلك يقال في صفاته. وفي حكم الخارج الصفات الاعتبارية؛ لأنها أيضاً متصلة بأمر فهي خارجية باعتبار كون منزعها خارجياً.</p>
+
+            <p>فهذا أمر لئلا يقال إن هناك أموراً كذات الباري أو كالحيز للجسم يمكن أن يقع في الذهن التصديق بعدمه جهلاً. فبالتالي نحن نتحدث — خاصة مثلاً في الواجب — عن العدم الذي يُنفى عنه؛ فكأني أقول: لا يصدق العقل بعدمه أو لا يدرك العقل عدمه يساوي أن يقال لا يدرك العقل انتفاءه.</p>
+
+            <div class="callout callout-navy">
+                <div class="callout-title"><span>فرق اصطلاحي: «العدمي» مقابل «المعدوم»</span> <span class="time-badge">00:40:38</span></div>
+                <ul class="content-list">
+                    <li><strong><span class="term">المعدوم</span>:</strong> هو الذي لا حظّ له من الوجود البتة، ولا يتصل بالخارج من كل وجه؛ كشريك الباري يقال فيه معدوم، وزيد الذي لم يوجد معدوم، والصفة التي لم توجد معدومة.</li>
+                    <li><strong><span class="term">العدمي</span>:</strong> له نسبة إلى العدم، لا حظ له من الوجود الخارجي إلا أن له علاقة بموجود خارجي. فالوجوب نفسه من حيث إنه مفهوم اعتباري هو أصلاً عدمي، والوجوب نفسه تتصف به أمور عدمية كصفات السلوب.</li>
+                </ul>
+            </div>
+
+            <h3 class="matn-subsection" id="sec-3-2" data-section="٢. قراءة «لا يتصور» بالبناء للفاعل وتوجيه حاشية الدسوقي">٢. قراءة «لا يتصور» بالبناء للفاعل وتوجيه حاشية الدسوقي <span class="time-badge">00:41:46</span></h3>
+
+            <p>طيب. الشيخ الدسوقي يقول في الحاشية: «قوله لا يتصور بفتح حرف المضارعة مبنياً للفاعل...» — هذا الاحتمال الآخر: أن «لا يتصور» بصيغة المبني للمعلوم ذكروا له معنى واحداً فقط... عفواً، أما المبني للمجهول (<span class="term">لا يُتَصوَّر</span>) فهو الإدراك، حقيقة عرفية أو مجازاً أو من قبيل استعمال المشترك في أحد معانيه.</p>
+
+            <p>لكن إذا قيل <span class="term">يَتَصوَّر</span> (بفتح الياء)، فظاهر اللفظ إذا قيل مثلاً «صوّرت المسألة» أي جعلتها ذات صورة — وهذا التعبير فيه تسمح — أو يقال «فتصوّر بشراً» أي أصبح ذا صورة بشرية. فـ«تصوّر» يمكن أن يُستخدم بهذا المعنى أي جعل الشيء ذا صورة، لكن هذا المعنى غير مراد هنا ولا يصح أن يراد؛ لأن أن يقال «لا يجعل ذا صورة في العقل عدمه» لا يستقيم.</p>
+
+            <p>وحتى لو قيل «صار صاحب صورة» أي مدركاً إدراكاً تصورياً في العقل — لا بمعنى الصورة الحسية أو المعنوية بل بمعنى صار ذا صورة في العقل — فلو صح هذا الاحتمال لرجعنا إلى ذات المشكلة التي في استخدام كلمة «تصور»؛ إذ يؤول المعنى إلى أن «عدم الواجب لا يُدرك إدراكاً تصورياً»، وهذا المعنى لا وجه له ولا يخدم المقصود بل يوقع في الإشكال أكثر من ذي قبل! أما القول إن «يُتَصوَّر» بمعنى يدرك إدراكاً تصورياً ثم يُقال استخدم مجازاً في التصديق فهذا أفضل وأوجه من القول إن عدم الواجب لا يُدرك إدراكاً تصورياً.</p>
+
+            <p>لكن قالوا: لـ«يتصور» معنى آخر كما يذكر الشيخ، وهو فعل لازم بمعنى <span class="term">أمكن</span>. والإمكان إذا قيل «تصوّر كذا» بمعنى أمكن، فالحكم بالإمكان عبارة عن حكم تصديقي؛ فاستخدام «تصور» بمعنى «أمكن» صريح في أننا نتحدث عن أمر تصديقي.</p>
+
+            <p>يقول الشيخ الدسوقي في الحاشية:</p>
+
+            <blockquote class="quote-sharh">
+                <span class="quote-label">حاشية الدسوقي</span>
+                «قوله لا يتصور بفتح حرف المضارعة مبنياً للفاعل أي لا يمكن ولا يتأتى. وبضمها مبنياً للمفعول، والمراد بالتصور حينئذ التصور الذي معه حكم وهو التصديق، أي ما لا يصدق العقل بعدمه. فالتصور كما يطلق على إدراك المفرد يطلق على الإدراك المصاحب للحكم وهو التصديق وهو المراد هنا. والقرينة على أن مراده بالتصور التصديق قوله في الجائز ما يصح في العقل وجوده وعدمه، إذ الصحة ترجع إلى التصديق. كذا قيل.»
+            </blockquote>
+
+            <p>فهذا من باب إطلاق المشترك في أحد معانيه؛ لأن هذا ظاهر السياق: «كما يطلق على إدراك المفرد يطلق على الإدراك المصاحب للحكم»، إذاً هو مشترك. وهذا الكلام المروي بقوله «كذا قيل» هو كلام الشيخ السكتاني، لكن الشيخ الدسوقي يعارض هذا ولذلك رواه بصيغة التضعيف، ثم قال:</p>
+
+            <blockquote class="quote-sharh">
+                <span class="quote-label">حاشية الدسوقي</span>
+                «وفيه أنه يشترط في القرينة اتصالها بالمجاز، وهي هنا ليست كذلك، إذ كل تعريف منفصل عن الآخر، وحينئذ فلا يصح أن يكون ما في واحد منها قرينة على ما في الآخر. والأحسن أن يقال إن القرينة معنوية، وهي ما علم أن الواجب يتصور عدمه تصوراً ساذجاً... وحيث كان المراد بالتصور في كلام المصنف التصديق فلا يقال إن الواجب قد يتصور عدمه تصوراً ساذجاً. والحاصل أن الواجب وإن تصور العقل عدمه، لا يحكم ولا يصدق العقل بذلك العدم، أي لا يدركه إدراكاً جازماً مطابقاً للواقع، لأن الواقع في نفس الأمر انتفاء عدمه.»
+            </blockquote>
+
+            <p>والمعنى أنه في نفس تعريف الواجب ذُكر لفظ مجازي أُريد في غير معناه، فيجب أن تكون القرينة اللفظية في نفس التعريف؛ ولكن كل تعريف منفصل عن الآخر لا علاقة له به — يعني يمكن أن يُلفى أحدهما بدون الآخر كما قال <span class="term">ابن الأمير</span>، فلا موجب لذكر تعاريف كل من أقسام الحكم العقلي في موضع واحد. ولو فرضنا أن من الواجبات ذكر تعريف الواجب والمستحيل والجائز في موضع واحد لسُلِّم بأن القرينة اللفظية واردة في تعريف الجائز. أما القرينة المعنوية فشائعة معروفة ذائعة: أن الواجب يتصور عدمه تصوراً ساذجاً، والمتحدث عاقل — بل إمام من الأئمة — فلا يليق أن نحمل كلامه على كلام فاسد.</p>
+
+            <h3 class="matn-subsection" id="sec-3-3" data-section="٣. معنى «في العقل» وإشكال ذكره في التعريف">٣. معنى «في العقل» وإشكال ذكره في التعريف <span class="time-badge">00:52:56</span></h3>
+
+            <p>طيب، هنا مسألة ترتبط بقوله <span class="term">«في العقل»</span>، وهي أحد المعاني المأخوذة من التعريف؛ لأنه الآن إذا قيل «يتصور» بمعنى يُدرك، فلا حاجة إلى قوله «في العقل». لكن بما أن الشيخ قد ذكره، بحثوا لهذا الذكر عن مخرج: لماذا قال الشيخ «يتصور في العقل»؟ وما هو العقل أصلاً حتى يتضح المعنى أكثر؟</p>
+
+            <p>هل العقل آلة النفس في الإدراك — الغريزة التي بها يقع الإدراك — أم العقل في هذا السياق أُريد به النفس؟ ففي كلماتهم تارة يفرقون بين العقل والنفس فيقولون العقل آلة النفس في الإدراك، أو يقولون سر روحاني، أي صفة خفية للروح أو غريزة لازمة لهذه الروح تدرك بها النفس؛ فلدينا نفس واتصاف لهذه النفس بالعقل، فهناك مغايرة بين النفس والعقل. وتارة يقولون: لا، العقل والنفس والروح بمعنى واحد؛ أي مصداق كل من العقل والروح والنفس شيء واحد.</p>
+
+            <p>فإذا قيل المراد بالعقل آلة النفس — الغريزة التي بها تدرك النفس، أمر مغاير للنفس — فقوله «في العقل» بأي وجه وبأي معنى؟ فيقال: في الحقيقة أن هذا التصور يكون العقل ظرفاً له على ضرب من التسمّح؛ لأن الإدراك يكون بالعقل (فالعقل آلة وقع بها الإدراك)، فكيف يكون العقل ظرفاً لهذا الإدراك؟ وليس المراد أن العقل مكان وظرف حسي لأن العقل بهذا المعنى ليس شيئاً محسوساً، وإنما هو غريزة أو صفة تتصف بها النفس فلا يكون محلاً للإدراك، بل صفة أثرها الإدراك؛ ولكن واضح أن هناك علاقة بين العقل من حيث هو صفة وآلة وبين الإدراك نفسه الذي سماه الشيخ تصوراً.</p>
+
+            <p>لكن الحذف — عدم ذكر «في العقل» — كما قيل أولى وأحسن، سواء قيل هذا من تتمة التعريف كله فـ«يتصور في العقل» بمثابة الكلمة الواحدة في التعريف أم لا. وعلى أي حال فذكر اللفظ الزائد في التعريف لا يقدح في صحة التعريف؛ ربما يؤثر في شروط حسن التعريف فيكون لفظاً مستدركاً أو زائداً أو يغني عنه غيره، إلا أن ذكره غير قادح أي لا ينفي أمراً أثبت بلفظ سابق.</p>
+
+            <p>وهنا معنى آخر لقوله «في العقل» إذا ما فسرنا العقل بمعنى <span class="term">العلم</span>؛ أي يمكن أن يكون المقصود من التعريف أن يقال إن الواجب هو الذي لا يصدق العقل بعدمه — وهذا واضح — أو معنى يرتبط بما يقال إن العلم بمصداق الواجب يجب أن يكون على نحو مخصوص: فإذا كان علمي بالواجب علماً صحيحاً فيجب أن يكون العلم متضمناً مثلاً عدم قبول هذا الواجب للانتفاء. يعني فكأني أقول بعبارة أخرى: «يُتصوَّر في العقل» أي يُتصوَّر في العلم؛ وهذا التعبير ليس بعيداً ولا منافياً للتعريف الأول، ولكن يمكن أن نفهم العبارة بشكل آخر فيقال: <span class="example">الواجب لا يُعلم معدوماً</span>، والمستحيل لا يُعلم...</p>
+
+            <p>لا، هذا إذا ما قلنا إننا نريد بالعقل هنا المعنى المصدري: «في العقل» أي في العلم، في الإدراك، في الفهم، ونحو ذلك. فنشأ عندنا أن هناك علوماً: علم يتعلق بالأمر الذي لا يقبل الانتفاء فلا يكون إلا موجوداً أو لا يكون إلا ثابتاً حتى يكون التعريف أعم. فهذا الأمر المتصف بالوجوب لا يُعلم إلا كذلك؛ يعني يقول هكذا: هو الذي لا يُعلم إلا كذا، والمستحيل هو الذي لا يُعلم إلا كذا.</p>
+        </section>
+
+        <!-- رابعاً -->
+        <section>
+            <div class="section-head-wrap">
+                <h2 class="matn-section" id="sec-4" data-section="رابعاً: تعريف المستحيل ومفهوم الحكم وإطلاقاته">رابعاً: تعريف المستحيل ومفهوم الحكم وإطلاقاته <span class="time-badge">00:02:01</span></h2>
+                <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                    <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                    <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                    <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                </svg>
+            </div>
+
+            <h3 class="matn-subsection" id="sec-4-1" data-section="١. التعليق على تعريف المستحيل">١. التعليق على تعريف المستحيل <span class="time-badge">00:02:01</span></h3>
+
+            <p>قال الشيخ: «والمستحيل...». يقال في المستحيل ما قيل في الواجب، من أن «ما» محمولة على أي شيء، والتعليق على قوله «في العقل»، وقوله «وجوده». لكن في قوله «وجوده»، واضح أن المستحيل ليس من شرطه أن يكون أمراً يُنفى وجوده؛ لأن الأمر الذي يُنفى وجوده يكون إذا كان ذاتاً أو صفة وجودية — يعني مثلاً الجهل على القول بكونه وجودياً، أو الجهل المركب وجودي، فالجهل يُنفى وجوده، يعني يُنفى تحققه خارجاً على نحو كذا وكذا؛ والذات يُنفى تحققها خارجاً على النحو المذكور.</p>
+
+            <p>لكن عند من يثبت <span class="term">الأحوال</span>، الأنسب عندهم ألا يقال في تعريف المستحيل «ما لا يتصور في العقل وجوده»، وإنما «ما لا يتصور في العقل ثبوته»؛ أي أعم من أن يكون ذاتاً أو صفةً أو حالاً أو حتى أمراً اعتبارياً. وفي تعريف الجائز كلام سيأتي.</p>
+
+            <p>طيب. هذه التعاريف السابقة — هذا التعليق الذي يرتبط بالمتن — ثم الشيخ سيذكر هذه التعاريف مرة أخرى فيعلق عليها هناك بما يناسب. لكن الشيخ في أول الكلام عرّف <span class="term">الحكم</span>. ونحن عرفنا فيما سبق أننا إذا خضنا في مفهوم وهذا المفهوم يُقسَّم أو يُراد تقسيمه، فيجب أن نراعي كيف يصدق المفهوم على الأقسام وعلى أي وجه يُحمل عليها؛ هل من قبيل الكلي على جزئياته أو إلى آخر ما يُذكر.</p>
+
+            <p>فهنا الحكم العقلي (واجب ومستحيل وجائز) عرفنا كيف حصل هذا الانقسام، وكيف أن هذه قسمة غير حقيقية إذا كانت القسمة الحقيقية فقط في قسمة الكل إلى أجزائه أو الكلي إلى جزئياته. وهنا يجب أن نراعي أن المصنف فيما سيأتي سيذكر العقلي قسماً للحكم، والعادي والشرعي. فهل الإثبات داخل في حقيقة الحكم الشرعي، وداخل في حقيقة الحكم العادي والعقلي؟ هذا ما يُرى.</p>
+
+            <h3 class="matn-subsection" id="sec-4-2" data-section="٢. إطلاقات مفهوم الحكم في الشرح وحاشية الدسوقي">٢. إطلاقات مفهوم الحكم في الشرح وحاشية الدسوقي <span class="time-badge">00:05:24</span></h3>
+
+            <p>لكن هنا ينبغي أن نلتفت إلى أن الحكم له إطلاقات، وهذا أحد أسباب أن المسألة قد يقع فيها تشويش:</p>
+            <ol class="content-list">
+                <li>تارةً يُطلق الحكم بمعنى ما ظاهره أنه <span class="term">فعل من أفعال النفس</span> كما فعل الشيخ، كما يقال: إثبات وإيقاع وانتزاع وسلب ونفي؛ أفعال. نفس الفعل المصدري المسمى إثباتاً وما في معناه، وكذلك المسمى نفياً وما في معناه.</li>
+                <li>وتارةً يُطلق الحكم على <span class="term">التصديق</span>، يعني الإدراك التصديقي؛ فيُقال الحكم هو إدراك ثبوت. فالحكم هنا صفة المدرِك أو صفة العاقل الحاكم. فإثبات أمر أو نفيه إما أن يُجرى على ظاهره من كونه فعلاً من الأفعال — واضح معناه — وإما يقال هذا الإثبات الذي هو فعل نفساني، والفعل موقوف على القصد والقصد يتوقف على العلم؛ يعني هناك علاقة عقلية بين الفعل والقصد إلى الفعل والعلم بهذا القصد والفعل. مثال ذلك: الإنسان يفعل فعلاً اختيارياً، إذاً هو مقصود مراد، وإذا كان مراداً فهو معلوم — على الأقل معلوم في الجملة، لا معلوم الكنه والحقيقة فإن ذلك فوق طاقة البشر — كالتحريك مثلاً؛ فهذا قطعاً فعل اختياري مراد ومعلوم. ولذلك قال بعضهم: إثبات هنا فعل ولكن يُراد به إدراك الثبوت، كما يقال تحريك وإدراك التحريك، لما سيأتي. فالحاصل: إذا كنا نتحدث عن الحكم باعتبار كونه صفة قائمة بالحاكم أو المدرك أو العاقل، يمكن أن نفسره لا من حيث كونه فعلاً وإنما إدراكاً؛ لأنه يستلزم الإدراك ومرتبط به.</li>
+                <li>والأمر الثالث: أن الحكم يُراد به <span class="term">النسبة</span> التي هي مورد السلب والإيجاب، فيُقال الحكم في مثل «زيد عالم» هو ثبوت العالمية لزيد أو نسبة العالمية لزيد؛ فنحن نتكلم عن الحكم باعتباره متعلقاً للحكم الذي هو الإدراك نسميه حكماً. أو قريب منه أن يُقال الحكم هو ثبوت نسبة من حيث هي، لا باعتبار كونها مدرَكة تعلق بها الإدراك؛ كأني أجرد الحكم هنا عن ارتباطه بإدراك المدرك، فألتفت إلى الواقع والنسبة في نفس الأمر وأقول: «زيد عالم»، زيد محكوم عليه وعالم محكوم به، ونسبة العالمية لزيد المتحققة في الخارج فهذا هو الحكم. فالثبوت يعني الوقوع واللاوقوع؛ ليس إدراك الوقوع واللاوقوع وإنما الوقوع نفسه، حصول النسبة وثبوتها.</li>
+            </ol>
+
+            <p>وهذا الكلام لا بد منه؛ لأن الحكم يتضمن الحكم العادي والعقلي والشرعي، والحكم الشرعي واضح جداً أنه ليس عبارة عن إدراك.</p>
+
+            <div class="logic-proof">
+                <div class="logic-proof-head">
+                    <span>عرض تحريري لإشكال تفسير مطلق الحكم بالإدراك مع قسمته إلى الشرعي</span>
+                    <span class="proof-type">إبطال باللازم</span>
+                </div>
+                <div class="proof-line"><span class="proof-tag">ف (فرض)</span><span class="proof-val">لو كان مطلق الحكم هو إدراك ثبوت أمر لأمر أو نفيه عنه، وينقسم إلى عقلي وعادي وشرعي قسمةً حقيقية؛</span></div>
+                <div class="proof-line"><span class="proof-tag">م١ (لازم الفرض)</span><span class="proof-val">← للزم أن يكون الحكم العقلي والعادي والشرعي كل واحد منها إدراكاً مخصوصاً.</span></div>
+                <div class="proof-line line-invalid"><span class="proof-tag">م٢ (مانع)</span><span class="proof-val">لكن الحكم الشرعي عرّفه الشيخ لاحقاً بتعريف الأصوليين: «خطاب الله المتعلق بأفعال المكلفين»، وهو راجع إلى كلام الله القديم — وليس إثباتاً بالمصدر ولا إدراكاً للثبوت، خصوصاً مع كونه إنشائياً ونحو ذلك.</span></div>
+                <div class="proof-conclusion"><strong>⊥ النتيجة:</strong> يبطل حمل مطلق الحكم المقسم للثلاثة على الإدراك بهذا الوجه.</div>
+            </div>
+
+            <p>طيب. هذه المعاني نلتفت إليها. فلما قال الشيخ: «الحكم هو إثبات أمر أو نفيه»، لنجرِ أولاً على الظاهر: أي «إثبات أمر لأمر، أو نفي أمر عن أمر». فهذا التقدير لا بد منه وكأن هناك محذوفاً؛ لأن الإثبات المسمى حكماً يجب أن يكون فيه طرفان. أما عبارة «إثبات أمر» وحدها فربما صدقت على قول <span class="example-bad">«زيد»</span> (إثبات أمر) و<span class="example-bad">«لا زيد»</span> (نفي أمر)، وهذا لا يُسمى حكماً عندهم؛ بل الحكم ما توقف على محكوم عليه ومحكوم به. فالشيخ وإن لم يذكر المتعلَّقين إلا أنه أمر مراد له وإن لم ينص عليه.</p>
+
+            <p>وفي الحاشية يورد الشيخ الدسوقي الإطلاقات قائلاً:</p>
+
+            <blockquote class="quote-sharh">
+                <span class="quote-label">حاشية الدسوقي</span>
+                «قوله الحكم: اعلم أن الحكم يُطلق عند أهل العرف العام على إسناد أمر لآخر، إيجاباً أو سلباً. ويُطلق عند المناطقة على إدراك أن النسبة واقعة أو ليست بواقعة، ويُسمى حينئذ تصديقاً. ويُطلق على النسبة التامة... وعلى المحكوم به، وعلى المحكوم عليه... ويُطلق عند الأصوليين على خطاب الله المتعلق بأفعال المكلفين.»
+            </blockquote>
+
+            <div class="logic-tree">
+                <div class="tree-title"><span>الإطلاقات الواردة لمفهوم «الحكم»</span> <span class="time-badge">00:14:25</span></div>
+                <div class="tree-root-wrap"><span class="tree-root">الحكم</span></div>
+                <div class="tree-stem-wrap"><div class="tree-stem"></div><span class="tree-aspect">بحسب اختلاف الاستعمال والاصطلاح</span><div class="tree-stem"></div></div>
+                <div class="tree-branches">
+                    <div class="tree-node">
+                        <span class="tree-node-title">١. أهل العرف العام</span>
+                        <div class="tree-node-desc">إسناد أمر لآخر إيجاباً أو سلباً (وظاهر قوله الإسناد أنه فعل من أفعال النفس).</div>
+                    </div>
+                    <div class="tree-node">
+                        <span class="tree-node-title">٢. المناطقة</span>
+                        <div class="tree-node-desc">إدراك أن النسبة واقعة أو ليست بواقعة، ويُسمى تصديقاً.</div>
+                    </div>
+                    <div class="tree-node">
+                        <span class="tree-node-title">٣. النسبة التامة</span>
+                        <div class="tree-node-desc">النسبة الخبرية التي فيها إسناد حكمي (في مقابل الناقصة: التقييدية، الوصفية، الإضافية).</div>
+                    </div>
+                    <div class="tree-node node-gold">
+                        <span class="tree-node-title">٤. الوقوع واللاوقوع</span>
+                        <div class="tree-node-desc">عند بعض المتأخرين: وقوع النسبة وحصولها في نفس الأمر، لا مجرد النسبة التي إدراكها تصور.</div>
+                    </div>
+                    <div class="tree-node">
+                        <span class="tree-node-title">٥. المحكوم به وعليه</span>
+                        <div class="tree-node-desc">يُطلق أيضاً على المحكوم به، وعلى المحكوم عليه.</div>
+                    </div>
+                    <div class="tree-node node-gold">
+                        <span class="tree-node-title">٦. الأصوليون</span>
+                        <div class="tree-node-desc">خطاب الله المتعلق بأفعال المكلفين (راجع إلى كلام الله القديم، خارج عن حقيقة الحكم عند البشر).</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="callout callout-navy">
+                <div class="callout-title"><span>تحرير: الفرق بين النسبة التامة والناقصة، وبين النسبة ووقوعها</span> <span class="time-badge">00:15:17</span></div>
+                <ul class="content-list">
+                    <li><strong><span class="term">النسبة التامة</span>:</strong> هي النسبة الخبرية التي فيها إسناد حكمي، وهي مورد السلب والإيجاب.</li>
+                    <li><strong><span class="term">النسبة الناقصة</span>:</strong> هي النسبة التقييدية أو الوصفية أو الإضافية.</li>
+                    <li><strong>النسبة ووقوعها:</strong> قد يُطلق الحكم على وقوع النسبة لا مجرد النسبة التي إدراكها يُعد تصوراً؛ كأن أقول «الحكم كذا» أي إن نسبة كذا إلى كذا واقعة في نفس الأمر، متكلماً عن حصولها لا عن إدراكي ولا مجرد النسبة.</li>
+                </ul>
+            </div>
+
+            <h3 class="matn-subsection" id="sec-4-3" data-section="٣. ترجيح المعنى المناسب لتقسيم الحكم">٣. ترجيح المعنى المناسب لتقسيم الحكم <span class="time-badge">00:17:51</span></h3>
+
+            <p>طيب، ما هو الأرجح من هذه الاحتمالات الكثيرة؟ قال الدسوقي: «والظاهر أن الشارح أراد المعنى الأول» الذي هو <span class="term">الإسناد</span>، والإسناد فعل من أفعال النفس. والشيخ يريد أن يأتي بمعنى يمكن حمله على الحكم العقلي والعادي والشرعي فيكون المقسم صادقاً على الأقسام:</p>
+            <ul class="content-list">
+                <li><strong>الحكم العادي:</strong> إسناد أمر إلى أمر بواسطة التكرر والتجربة.</li>
+                <li><strong>الحكم الشرعي:</strong> إسناد أمر إلى أمر بواسطة الوضع الإلهي أو بواسطة الشارع.</li>
+                <li><strong>الحكم العقلي:</strong> إسناد أمر إلى أمر من غير تكرر ولا وضع واضع.</li>
+            </ul>
+
+            <p>فحتى لو كان هذا الإسناد فعلاً من أفعال النفس، فنحن نقول لهذا الفعل سبب، وبناءً على هذا السبب تنوّع إلى إسناد شرعي وإسناد عقلي وإسناد عادي. بهذا المعنى صحت القسمة أو كانت القسمة حقيقية بمعنى أن المقسم صادق على الأقسام. وأما لما جاء الشيخ وعرّف الحكم الشرعي بأنه خطاب الله إلى آخره، فهذا يُعتبر نوعاً من الاستطراد؛ لأن هذا التعريف قطعاً لا يستقيم مع أن يكون المقسم هو الإسناد ثم ينقسم إلى العقلي والعادي والشرعي.</p>
+
+            <blockquote class="quote-sharh">
+                <span class="quote-label">حاشية الدسوقي</span>
+                «والظاهر أن الشارح أراد المعنى الأول، وحذف متعلَّقَ إثباتٍ ونفيٍ اتكالاً على ظهور المراد؛ والمعنى إثبات أمر لأمر أو نفي أمر عن أمر، فرجع ما قاله الشارح للمعنى الأول؛ فإثبات أمر لآخر كقولك زيد قائم والقدرة واجبة لله، ونفي أمر عن آخر كقولك زيد ليس بقائم وشريك الله غير موجود.»
+            </blockquote>
+
+            <p>إلى هنا يُقال الآتي: لمَ لا يكون الشيخ أطلق «الإثبات» وأراد <span class="term">الثبوت</span>؟ لأننا لا نتكلم مثلاً في المنطق، بل في معنى نريد أن نجعله مقسماً للأحكام الثلاثة: العقلي والعادي والشرعي. فعندنا إثبات بمعنى ثبوت، ثبوت أمر لأمر؛ كأني أتحدث عن ثبوت النسبة في نفسها أو الثبوت بحسب نفس الأمر، بغض النظر عن فعل النفس المسمى إسناداً أو إثباتاً — بل ولو لم يوجد حاكم ولو لم يوجد مدرك ولو لم يوجد عقل — فأقول «ثبوت أمر لأمر» يحتمل المعاني الثلاثة: أن يكون على وجه شرعي أو عادي أو عقلي.</p>
+
+            <p>وهذا قريب أصلاً مما يريده المحشي؛ لأنه حين قال «إسناد» فكأنه يقول ما من شأنه أن يُسند ولا يتوقف على مسند أو مدرك أو وجود عقل. وهذا يتصل اتصالاً وثيقاً باحتمال النسبة التامة أو وقوع النسبة التامة الذي يمكن أن يُسمى بالثبوت، فيكون قوله «إثبات أمر لأمر» أي «ثبوت أمر لأمر»، فالمعنى متقارب.</p>
+
+            <div class="callout callout-gold">
+                <div class="callout-title"><span>قاعدة منهجية: مدار المناقشات في الحواشي</span> <span class="time-badge">00:23:37</span></div>
+                <p>يمكن أن ينشرح الخاطر للاحتمال الذي يعبّر عنه بالإسناد، ويمكن أن ينشرح عند شخص آخر للاحتمال الذي هو الثبوت — حتى لو اختار احتمالاً ثالثاً. المهم أن يكون قد سوّغ عند نفسه هذا الترتيب وعرف وجهه؛ فهذا هو الذي يجري في الحواشي: أن المناقشة تدور على <span class="term">وجوب الانسجام</span> بين المقسم والأقسام، وبين المقدمات والنتائج، وبين ما يذكره الشيخ في موضع وما يذكره في موضع آخر. فالبحث عن المسوغات هو المقصود هنا.</p>
+            </div>
+
+            <p>وتتمة عبارة الحاشية في ذلك:</p>
+            <blockquote class="quote-sharh">
+                <span class="quote-label">حاشية الدسوقي</span>
+                «فخرج قولك زيد وقولك لا زيد، فلا يُسمى واحد منهما حكماً؛ لأن الأول وإن كان إثبات أمر لكن ليس لأمر آخر، والثاني وإن كان نفياً لأمر لكن ليس عن آخر.»
+            </blockquote>
+        </section>
+
+        <!-- خامساً -->
+        <section>
+            <div class="section-head-wrap">
+                <h2 class="matn-section" id="sec-5" data-section="خامساً: البحث اللغوي في عود الضمير من «أو نفيه»">خامساً: البحث اللغوي في عود الضمير من «أو نفيه» <span class="time-badge">00:25:36</span></h2>
+                <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                    <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                    <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                    <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                </svg>
+            </div>
+
+            <p>هنا بحث لغوي أختم به: الشيخ يقول «الحكم إثبات أمر لأمر أو نفي أمر عن أمر» إذا ما صرحنا بالمراد، لكن لفظه قال: <span class="term">«أو نفيه»</span>. الضمير عائد على ماذا؟ واضح أن الضمير لا مرجع له هنا إلا قوله «أمر». وإذا كان الضمير عائداً على «أمر»، فهذا يُشكل بأن الحكم الذي يُبتدأ به سلباً لا يصدق عليه هذا التعريف — لا يجمع التعريف النفي الذي لم يتقدمه إثبات، نحو قولك <span class="example">«زيد ليس بقائم»</span> ابتداءً — لأن عود الضمير على قوله «أمر» يشعر بأن المعنى: «أو نفي الأمر الذي أُثبت»، وكأنه يشعر — وليس صريحاً في هذا — بأن السلب يلزمه أن يكون مسبوقاً بالإثبات. والحكم إيجاب أو سلب، ليس من شرط الإيجاب أن يتقدمه سلب وليس من شرط السلب أن يتقدمه إيجاب.</p>
+
+            <div class="dialectic-flow">
+                <div class="dialectic-title"><span>الإشكال اللغوي في عود الضمير من «أو نفيه» وجواب الدسوقي</span> <span class="time-badge">00:28:06</span></div>
+                <div class="dialectic-item role-obj">
+                    <span class="dialectic-role">الاعتراض</span>
+                    <div class="dialectic-body">إذا كان الضمير في «نفيه» عائداً على «الأمر» الأول المقيَّد بكونه مثبتاً، فالنفي السلبي الابتدائي من دون أن يسبقه إثبات غير داخل، فيكون التعريف غير جامع.</div>
+                </div>
+                <div class="dialectic-item role-ans">
+                    <span class="dialectic-role">جواب الدسوقي</span>
+                    <div class="dialectic-body">الضمير عائد على قوله «أمر»، لا بقيد كونه مثبتاً، بل عائد على <span class="term">مطلق الأمر</span> كان مثبتاً أم لا؛ فيصدق التعريف بقولك ابتداءً «ليس زيد قائماً» كما يصدق به بعد قولك «زيد قائم».</div>
+                </div>
+                <div class="dialectic-item role-sup">
+                    <span class="dialectic-role">دفع التنظير بـ«عندي درهم ونصفه»</span>
+                    <div class="dialectic-body">ليس هذا من باب «عندي درهم ونصفه»؛ لأن الضمير هناك لا يصح عوده على الدرهم السابق ولا على مطلق الدرهم الصادق بالأول كما هنا، وإنما يتعين فيه عود الضمير لدرهم آخر غير السابق.</div>
+                </div>
+            </div>
+
+            <blockquote class="quote-sharh">
+                <span class="quote-label">حاشية الدسوقي</span>
+                «وقول الشارح أو نفيه الضمير عائد على الأمر لا بقيد كونه مثبتاً، بل عائد على مطلق الأمر كان مثبتاً أم لا؛ فيصدق التعريف بقولك ابتداءً ليس زيد قائماً كما يصدق به بعد قولك زيد قائم. وهذا ليس من باب عندي درهم ونصفه؛ لأن الضمير فيه لا يصح عوده على الدرهم السابق ولا على مطلق الدرهم الصادق بالأول كما هنا، وإنما يتعين فيه عود الضمير لدرهم آخر غير السابق.»
+            </blockquote>
+
+            <p>وهذه مسألة لغوية: فالضمير لا بد له من مرجع، لكن المرجع قد يُرتكب فيه شيء من التأويل؛ فتارة يكون مرجعه سابقاً، وتارة يكون مصدراً متصيداً، وتارة يكون متأخراً لفظاً لا رتبةً، وتارة يكون أمراً قد سبق لكن مع لزوم شيء من التأويل.</p>
+
+            <p>وقد أشار الشيخ الدسوقي إلى أن هذا ليس من قبيل قولهم: <span class="example-bad">«عندي درهم ونصفه»</span>. فلما تقول «عندي درهم ونصفه»، فـ«درهم» نكرة مفيدة للوحدة، ولو عاد الضمير في «نصفه» على ذلك الدرهم بعينه لكان المعنى «عندي درهم ونصف ذلك الدرهم» — وإن كان يمكن أن يُتسمّح فيقال وفي ضمن ملكي له أني أملك نصفه، لكن هذا ليس مراد القائل؛ بل مراد القائل عندي درهم ونصف درهم آخر، فالأصل: «عندي درهم ونصف درهم» على التنكير فحُذف الدرهم الثاني وأُضمر فقيل «ونصفه». فلا يصح عوده على الدرهم الأول لأن ذلك يبطل مراد المتكلم (وهو: عندي واحد ونصف).</p>
+
+            <div class="callout callout-navy">
+                <div class="callout-title"><span>تنبيه بلاغي: صلة المسألة بمبحث «الاستخدام» في البديع</span> <span class="time-badge">00:32:45</span></div>
+                <p>ما قاله الشيخ الدسوقي هو المسمى بـ<span class="term">الاستخدام</span> عند أهل البلاغة في مباحث البديع: إذا ذُكر لفظ له معنيان — حقيقي ومجازي أو مشترك — وأُعيد عليه الضمير مع إرادة المعنى الآخر للفظ، فهذا هو الاستخدام. وهنا تقريباً هذا هو المراد للشيخ: «الحكم إثبات أمر أو نفيه» أي أو نفي الأمر من حيث هو أمر، سواء تقدمه إثبات أو لا، ففيه ما يشبه الاستخدام.</p>
+            </div>
+        </section>
+
+        <!-- سادساً: الأسئلة والمداخلات -->
+        <section>
+            <div class="section-head-wrap">
+                <h2 class="matn-section" id="sec-6" data-section="سادساً: الأسئلة والمداخلات العلمية">سادساً: الأسئلة والمداخلات العلمية <span class="time-badge">00:34:55</span></h2>
+                <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                    <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                    <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                    <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                </svg>
+            </div>
+
+            <div class="qa-box" id="qa-1" data-section="١. أثر قراءتَي «يَتَصوَّر» و«يُتَصوَّر» في حذف «في العقل»">
+                <div class="qa-title"><span>السؤال الأول: أثر قراءتَي «يَتَصوَّر» و«يُتَصوَّر» في حذف قيد «في العقل»</span> <span class="time-badge">00:34:55</span></div>
+                <div class="qa-question"><strong>السؤال:</strong> ورد في حاشية الدسوقي أن قوله «في العقل» الأولى حذفه لأن الواجب لا يمكن ولا يتأتى عدمه وُجد العقل أم لا. وبما أن التصور فُسِّر بالتصديق، والتصديق فرع الإدراك، والإدراك لا يكون إلا بواسطة عقل؛ فهل يلزم الاعتراض نفسه حتى مع حذف «في العقل»، وهل يختلف الحكم بين قراءة البناء للفاعل والبناء للمفعول؟</div>
+                <div class="qa-answer">
+                    <p>إذا قُرئ بالبناء للفاعل (<span class="term">لا يَتَصوَّرُ</span>) بمعنى لا يمكن، فلا يُقال الأولى حذفه فحسب، بل يكون في وجوده إشكال؛ لأنه لا مدخل للعقل أصلاً في الإمكان العقلي (فقولك «لا يمكن في العقل عدمه» قيد يؤثر في صحة التعريف، لا معنى له)، فكان اللازم والمفترض حذفه.</p>
+                    <p>أما إذا قُرئ بالبناء للمفعول (<span class="term">لا يُتَصوَّرُ</span>)، والتصور أصلاً إدراك والإدراك لا يكون إلا في العقل، فلا يلزم حذفه بل يكون ذكره فضلة، فيُحسن حذفه. فالفارق بين أن يقال: <strong>يُحسن حذفه</strong> على «يُتَصوَّر»، أو <strong>يلزم حذفه</strong> على «يَتَصوَّر».</p>
+                </div>
+            </div>
+
+            <div class="qa-box" id="qa-2" data-section="٢. توجيه «وجوده أي خارجاً، وأما ذهناً فقد يصدّق بوجوده»">
+                <div class="qa-title"><span>السؤال الثاني: توجيه عبارة «وجوده أي خارجاً، وأما ذهناً فقد يصدّق بوجوده» في المستحيل</span> <span class="time-badge">00:37:26</span></div>
+                <div class="qa-question"><strong>السؤال:</strong> في حاشية الدسوقي عند تعريف المستحيل «ما لا يتصور في العقل وجوده»، قال: «وجوده أي خارجاً، وأما ذهناً فقد يصدّق بوجوده». كيف يُوجَّه تصديق الذهن بوجود المستحيل، كمفهوم النقيضين أو شريك الباري، مع أن الإشكال ليس في مجرد التصور بل في لفظ «يصدّق»؟</div>
+                <div class="qa-answer">
+                    <p>أولاً: «قد» في قوله «فقد يصدّق بوجوده» إشارة إلى <span class="term">الجزئية</span>؛ فهذه قضية جزئية تفيد أن بعض المستحيل قد يقع ذلك فيه. وحتى لو قيل ليست جزئية، فإن مفهوم المستحيل لا يتحقق إلا إذا حملنا الوجود أو الثبوت على الأفراد الخارجية.</p>
+                    <p>أما التصديق بوجود المستحيل في الذهن — فيُنظر إليه من وجوه:</p>
+                    <ul class="content-list">
+                        <li><strong>وجه الفرض:</strong> أن يُحمل على سبيل فرض وجود المستحيل في الذهن، كفرض وجود شريك الباري أو فرض اجتماع الضدين أو النقيضين في الذهن وإن كان فيه نوع عسر تخيّله؛ ولا استحالة في ذلك على سبيل الفرض، لا على سبيل التجويز والمطابقة.</li>
+                        <li><strong>وجه المطابقة وعدم المطابقة (والجهل المركب):</strong> نظير ما قيل في مقابله في الواجب («عدمه أي خارجاً، وأما ذهناً فقد يصدّق بعدمه»)؛ فليس المراد من أن العقل لا يصدق بانتفاء الواجب ولا بوجود المستحيل أنه لا يقع في أي ذهن من أذهان البشر ذلك التصديق، وإنما المراد لا يصدق العقل <strong>تصديقاً مطابقاً للواقع</strong> بوجود المستحيل أو بانتفاء الواجب. أما ما يقع عند بعض الأذهان — كالملحد الذي صدّق بانتفاء الواجب — فهذا تصديق ذهني غير مطابق، أي يقع الجهل بالواجب فيُصدق بانتفائه، ويقع الجهل بالمستحيل فيُصدق بوجوده؛ فوقف عند الإدراك الذهني غير المطابق (الجهل المركب). فلعل الشيخ الدسوقي قصد بقوله «خارجاً» و«ذهناً» هذا المعنى.</li>
+                    </ul>
+                    <p>ولو حملنا العبارة على المطابقة لما صحت؛ فالنقيضان لا يجتمعان في الخارج، وإنما الممتنع هو التصديق به خارجاً مطابقاً للواقع، وأما في الذهن فعلى الفرض أو على سبيل الجهل المركب.</p>
+                </div>
+            </div>
+
+            <div class="qa-box" id="qa-3" data-section="٣. شمول «إثبات أمر لأمر» للقضايا الشرطية وخلاف السكتاني والعدوي">
+                <div class="qa-title"><span>السؤال الثالث: شمول تعريف الحكم «إثبات أمر لأمر» للقضايا الشرطية، وخلاف السكتاني والعدوي</span> <span class="time-badge">00:49:50</span></div>
+                <div class="qa-question"><strong>السؤال:</strong> نقل الدسوقي كلام السكتاني والعلامة العدوي حول «الحكم هو إثبات أمر لأمر»، فذكر السكتاني أن التعريف لا يختص بالحملية بل يعم الشرطية المتصلة والمنفصلة («إما على وجه حمله أو على وجه غيره كإثبات طلوع الشمس لوجود النهار أو نفيه عنه كوجود الليل وكإثبات العناد بين وجود النهار وعدم طلوع الشمس»). ألا يلزم من كلام السكتاني رد الشرطية إلى حملية، وهل الفرق هنا يرجع إلى التعبير بـ«الإثبات» بدل «الإسناد» كما في كلام القطب والسيد في الشمسية؟</div>
+                <div class="qa-answer">
+                    <p>التعبير بـ«الإثبات» في كلام الشيخ العدوي يفهم منه اختصاص الحكم بهذا المعنى بالقضايا الحملية، وهو يقول: والمفهوم من كلامهم اختصاص الحكم بالمعنى المذكور بالحملية. ولا يضر في هذا المقام أن يكون الكلام عن القضايا الحملية من نحو «الله موجود» و«الله قادر»، فكل ما في هذا الكتاب والعقائد يُعبَّر عنه بالقضايا الحملية، فلا نحتاج إلى التعميم لأن المقصود بالذات في العقائد قضايا حملية.</p>
+                    <p>أما اعتراض العدوي على السكتاني، فلا يلزم من كلام السكتاني إرجاع القضايا الشرطية إلى حملية؛ فليس ظاهراً في كلام السكتاني قضية الإرجاع. بل عبارته في البداية تقول إن تعريفه للحكم «شامل لما إذا أثبت الأمر للأمر على وجه حمله أو على وجه غيره» — أي الاتصال، وإثبات العناد. فقد جعل الحملية وجهاً للإثبات، والعناد وجهاً آخر مغايراً للحملي؛ فكأنه يقول الإثبات أنواع: إثبات على سبيل الحمل، أو على سبيل الاتصال، أو على سبيل العناد، وكل واحد منها يصح أن يسمى إثباتاً.</p>
+                    <p>وكذلك في المنطق: القضايا الحملية إيجابية وسلبية، والقضايا الشرطية فيها اتصال إثباتي واتصال سلبي؛ فالشيخ لما قال «إثبات» يشير إلى القضية الموجبة، و«النفي» إلى القضية السالبة، وقطعاً يُقال: أثبتُّ الاتصال ونفيتُ الاتصال. وليس ظاهراً أن الشيخ يفرق هنا بين الإسناد والإثبات؛ وغاية الأمر أن الاتصال والانفصال يتضمنان إثباتاً ونفياً، وهذا مسلَّم به.</p>
+                </div>
+            </div>
+
+            <div class="qa-box" id="qa-4" data-section="٤. سبب العدول من «ما لا يقبل الانتفاء» إلى «ما لا يتصور في العقل عدمه»">
+                <div class="qa-title"><span>السؤال الرابع: هل صُرِّح بسبب عدول الإمام السنوسي عن «ما لا يقبل الانتفاء» إلى «ما لا يتصور في العقل عدمه»؟</span> <span class="time-badge">00:56:19</span></div>
+                <div class="qa-question"><strong>السؤال:</strong> ذُكر أن الأصل في تعريف الواجب هو «ما لا يقبل الانتفاء»، وأنه علة للتعريف الذي ذكره المصنف «ما لا يتصور في العقل عدمه». فهل هناك سبب مصرح به عند الإمام السنوسي لعدوله إلى هذا التعبير؟</div>
+                <div class="qa-answer">
+                    <p>لا، لم يصرِّح هو بسبب العدول، ولا أذكر أنني وقفت على من صرّح بسبب العدول؛ لكن لعله يرى أن ربط الحكم بقضية الإدراك العقلي ربما يكون أفيد في هذا المقام، فيقول: لا يدرك العقل، لا يصدق العقل بكذا وكذا، جاعلاً التعاريف دائرةً على قضية الإدراك العقلي وعدم تصديق العقل؛ ربما يقصد إلى إظهار هذا المعنى.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- سابعاً: الملخص العلمي المركز -->
+        <section>
+            <div class="section-head-wrap">
+                <h2 class="matn-section" id="sec-summary" data-section="سابعاً: الملخص العلمي المركز">سابعاً: الملخص العلمي المركز</h2>
+                <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                    <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                    <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                    <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                </svg>
+            </div>
+
+            <div class="summary-block">
+                <div class="summary-axis">
+                    <span class="summary-axis-title">المحور الأول: المدخل ودلالة ألفاظ أقسام الحكم العقلي</span>
+                    <ul>
+                        <li>ذِكر مطلق الحكم ومقابلي الحكم العقلي (الشرعي والعادي) ليس استطراداً، لأن لمباحث الكلام مدخلاً في الثلاثة: السمعيات بالشرعي، والسببية والمعجزات بالعادي، وإن كان العقلي هو الأكثر.</li>
+                        <li>الحدود الظاهرة: الوجوب (عدم قبول الانتفاء)، والاستحالة (عدم قبول الثبوت)، والجواز (قبول الثبوت والانتفاء). وهي مفاهيم بدهية وإنما التسمية هي الجديدة.</li>
+                        <li>ألفاظ «الواجب والمستحيل والجائز» وإن جاءت على صورة اسم الفاعل إلا أن معانيها معاني <span class="term">الصفات المشبهة</span>؛ لأنها تدل على صفات ثبوتية لازمة دائمة لا تتبدل، لا على حدث متجدد كشارب وماشٍ ومائت.</li>
+                    </ul>
+                </div>
+
+                <div class="summary-axis">
+                    <span class="summary-axis-title">المحور الثاني: تحليل تعريف الواجب وأقسام الوجوب</span>
+                    <ul>
+                        <li>لفظ «ما» في التعريف نكرة موصوفة (أو اسم موصول) تقع على جنس «أمر» (أعم من «شيء» عند أهل السنة إذ يعم الموجود والمعدوم)، ويصدق على النسبة والمحكوم به والمحكوم عليه، ويشمل الذات والصفة الوجودية والسلبية والاعتبارية والحال.</li>
+                        <li>الوجوب الذاتي (مادة نسبته في نفس الأمر الوجوب) ينقسم إلى مطلق (كصفات الباري) ومقيد (كوجوب الحيز للجسم)، ويقابله الوجوب العرضي (مادة نسبته الإمكان ثم عرض الوجوب بعلم الله أو إرادته أو الحصول في نفس الأمر). والمراد في التعريف هو الذاتي الشامل للمطلق والمقيد.</li>
+                        <li>بين «عدم قبول الانتفاء» و«لا يتصور في العقل عدمه» علاقة تعليل وتقديم وتأخير بين أوصاف المعرَّف (نظير الخبر والإنسان): فما لا يقبل الانتفاء لا يدركه العقل منتفياً.</li>
+                    </ul>
+                </div>
+
+                <div class="summary-axis">
+                    <span class="summary-axis-title">المحور الثالث: قراءتَا «لا يتصور» ومسألة القرينة و«في العقل» و«المستحيل»</span>
+                    <ul>
+                        <li>بضم الياء («لا يُتَصوَّر»): المراد الإدراك التصديقي؛ إما لكونه حقيقة عرفية (فيدفع الإشكال ابتداءً)، أو مجازاً/مشتركاً مفتقراً إلى قرينة. وجعل السكتاني القرينة لفظية متأخرة (لفظ «يصح» في تعريف الجائز)، وضعّفه اليوسي والدسوقي (مؤيداً بقول ابن الأمير) لاشتراط اتصال القرينة بالمجاز، ورجّح الدسوقي القرينة المعنوية.</li>
+                        <li>بفتح الياء («لا يَتَصوَّر»): يُرفض معنى «صار ذا صورة»، ويُعتمد المعنى اللازم «أمكن وتأتى» وهو صريح في الحكم التصديقي.</li>
+                        <li>قيد «في العقل»: على قراءة البناء للفاعل يلزم حذفه لأنه يؤثر في صحة التعريف؛ وعلى قراءة البناء للمفعول يُحسن حذفه لأنه فضلة إذ الإدراك لا يكون إلا بالعقل، والظرفية فيه على التسمح أو بتفسير العقل بالمعنى المصدري (العلم والإدراك).</li>
+                        <li>في تعريف المستحيل: «وجوده» يناسب الذوات والصفات الوجودية، وعند مثبتي الأحوال الأنسب «ثبوته». والفرق بين «العدمي» (ماله علاقة بموجود خارجي كالوجوب والسلوب) و«المعدوم» (ما لا حظ له من الوجود البتة كشريك الباري).</li>
+                    </ul>
+                </div>
+
+                <div class="summary-axis">
+                    <span class="summary-axis-title">المحور الرابع: إطلاقات الحكم وعود الضمير في «أو نفيه»</span>
+                    <ul>
+                        <li>للحكم إطلاقات متعددة: الإسناد عند أهل العرف العام، والإدراك التصديقي عند المناطقة، والنسبة التامة (في مقابل الناقصة)، والوقوع واللاوقوع عند بعض المتأخرين، والمحكوم به وعليه، وخطاب الله عند الأصوليين.</li>
+                        <li>الراجح عند الدسوقي أن الشارح أراد المعنى الأول (الإسناد) ليصح كونه مقسماً للعقلي والعادي والشرعي، أو يُحتمل إرادة «الثبوت» (ثبوت النسبة في نفس الأمر). وحُذف المتعلقان اتكالاً على الظهور لإخراج «زيد» و«لا زيد».</li>
+                        <li>في «أو نفيه»: الضمير عائد على «مطلق الأمر» لا بقيد كونه مثبتاً، ليشمل النفي الابتدائي نحو «ليس زيد قائماً»؛ وليس من باب «عندي درهم ونصفه» بل يُقرب من مبحث «الاستخدام» في البديع.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ثامناً: اختبر فهمك -->
+        <section>
+            <div class="section-head-wrap">
+                <h2 class="matn-section" id="sec-quiz" data-section="ثامناً: اختبر فهمك">ثامناً: اختبر فهمك</h2>
+                <svg class="ornament-svg" width="180" height="12" viewBox="0 0 180 12" aria-hidden="true">
+                    <line x1="0" y1="6" x2="76" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                    <path d="M90 2 L94 6 L90 10 L86 6 Z" fill="currentColor" fill-opacity="0.75"/>
+                    <line x1="104" y1="6" x2="180" y2="6" stroke="currentColor" stroke-width="1" stroke-opacity="0.5"/>
+                </svg>
+            </div>
+
+            <details class="quiz-item">
+                <summary>١. لِمَ تُعَدُّ ألفاظ «الواجب والمستحيل والجائز» من قبيل الصفات المشبهة لا أسماء الفاعلين وإن كانت على صورة اسم الفاعل؟</summary>
+                <div class="quiz-answer">
+                    <p>لأن اسم الفاعل (كشارب وقائم وماشٍ ومائت) يدل على ذات قام بها حدث متجدد، أما هذه الألفاظ فلا يدل الوجوب والاستحالة والجواز فيها على حدث متجدد قام بالذات، وإنما تعبّر عن اتصاف الذات بصفة ثبوتية لازمة دائمة لا تتبدل إلى غيرها؛ وهو معنى الصفة المشبهة (كحسن وكريم وشجاع).</p>
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٢. ما الفرق بين الوجوب الذاتي (المطلق والمقيد) والوجوب العرضي؟ وأيّها المراد في تعريف الواجب هنا؟</summary>
+                <div class="quiz-answer">
+                    <p>الوجوب الذاتي ما كانت مادة نسبته في نفس الأمر هي الوجوب ولا تنفك عنه، وينقسم إلى مطلق غير مقيد بغيره (كصفات الباري تعالى) ومقيد بوجود شيء خارجاً (كوجوب الحيز للجسم عند وجود الجسم). أما العرضي فمادة نسبته في نفس الأمر الإمكان، ثم عرض عليها الوجوب لا من ذاتها (كالوجوب باعتبار ما علم الله أو أراد أو الوقوع خارجاً). والمراد في التعريف هو الوجوب الذاتي الشامل للمطلق والمقيد.</p>
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٣. ما الفرق بين مذهب السكتاني واعتراض اليوسي والدسوقي في تعيين القرينة على إرادة التصديق من لفظ «يتصور»؟</summary>
+                <div class="quiz-answer">
+                    <p>ذهب السكتاني إلى أن القرينة لفظية متأخرة، وهي قوله في تعريف الجائز: «ما يصح في العقل وجوده وعدمه»، إذ الصحة تلائم التصديق. وضعّفه اليوسي والدسوقي (مستأنساً بقول ابن الأمير) بأنه يشترط في القرينة اللفظية اتصالها بالمجاز وفي نفس التعريف، لاحتمال فصل التعاريف وذكر أحدها دون الآخر. ورجّح الدسوقي أن القرينة معنوية، وهي ما عُلم بالضرورة والعرف أن الواجب يُتصوّر عدمه تصوراً ساذجاً، ونزاهة الإمام عن الحمل على الفاسد.</p>
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٤. ما الفرق بين أثر قراءة «لا يَتَصوَّر» (مبنياً للفاعل) وقراءة «لا يُتَصوَّر» (مبنياً للمفعول) في حذف قيد «في العقل»؟</summary>
+                <div class="quiz-answer">
+                    <p>على البناء للفاعل («يَتَصوَّر» بمعنى يمكن ويتأتى): لا مدخل للعقل في الإمكان، فيكون قيد «في العقل» مؤثراً في صحة التعريف ويلزم حذفه. أما على البناء للمفعول («يُتَصوَّر» بمعنى يُدرك إدراكاً تصديقياً): فالإدراك لا يكون إلا بالعقل، فيكون ذكر «في العقل» فضلة لا تقدح في الصحة وإنما يُحسن حذفه.</p>
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٥. لماذا اختار الدسوقي حمل لفظ «الحكم» في الشرح على الإسناد (أو قريبه الثبوت) لا على الإدراك التصديقي أو خطاب الله؟</summary>
+                <div class="quiz-answer">
+                    <p>لأن المطلوب هنا تعريف مقسم يصدق على الأقسام الثلاثة: العقلي والعادي والشرعي. فإن فُسِّر بالإدراك لم يصدق على الحكم الشرعي الراجع إلى خطاب الله وكلامه القديم، وإن فُسِّر بخطاب الله لم يصدق على العقلي والعادي. أما الإسناد فيصدق على الثلاثة باختلاف الواسطة (بالتكرر والتجربة في العادي، وبالوضع الإلهي في الشرعي، ومن غيرهما في العقلي).</p>
+                </div>
+            </details>
+
+            <details class="quiz-item">
+                <summary>٦. كيف حلّ الدسوقي إشكال عود الضمير في «أو نفيه» على «أمر»، ولماذا فرّق بينه وبين «عندي درهم ونصفه»؟</summary>
+                <div class="quiz-answer">
+                    <p>جعل الضمير عائداً على «مطلق الأمر» لا بقيد كونه مثبتاً، فيشمل التعريف النفي الابتدائي (نحو «ليس زيد قائماً») كما يشمل النفي بعد الإثبات، ويقرب من باب الاستخدام البلاغي. أما «عندي درهم ونصفه» فلا يصح فيه عود الضمير على الدرهم السابق ولا على مطلق الدرهم الصادق بالأول، بل يتعين عوده إلى درهم آخر غير السابق لأن أصل العبارة «عندي درهم ونصف درهم».</p>
+                </div>
+            </details>
+        </section>
+
+        <div class="closing-box">
+            <p>نقف إلى هنا، وهذا مدخل للأبحاث الآتية إن شاء الله تعالى.</p>
+            <p>وصلى الله على سيدنا محمد وعلى آله وصحبه أجمعين.</p>
+            <p>نلقاكم على خير بإذن الله تعالى.</p>
+        </div>
+
+        <nav class="lesson-nav no-print" aria-label="التنقل بين الدروس">
+            <a class="btn" href="06.html">→ الدرس السابق (٦)</a>
+            <a class="btn" href="#top">العودة لأعلى الدرس</a>
+            <a class="btn" href="08.html">الدرس التالي (٨) ←</a>
+        </nav>
+    </main>
+
+    <footer>
+        <span>تفريغ علمي للدرس السابع من شرح الإمام السنوسي مع حاشية الدسوقي</span>
+        <button type="button" class="btn no-print" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">العودة إلى الأعلى ↑</button>
+    </footer>
+</div>
+<!--
+توثيق المواضع المشتبهة نصياً والفجوات وتنبيهات المصدر (ملف 07.txt — مكوَّن من جزأين متتاليين، توقيتات الجزء الثاني محلية تبدأ من 00:00:00 بدون إزاحة عالمية معطاة في المصدر):
+
+أولاً — الجزء الأول (00:00:00 إلى 00:59:58 حيث ينقطع النص عند عبارة غير مكتملة تُستكمل مباشرة في أول الجزء الثاني):
+1. [00:02:42] «شي كي» — تردد/تقطع في التفريغ الأولي (حُرر بما يقتضيه السياق: «حيث ما وقفنا عليه»).
+2. [00:04:06] «ونو وعلى مع على» — تقطع/تفريغ آلي غير واضح.
+3. [00:05:57] «كان يقال» — المحتمل سياقياً: «كأن يقال».
+4. [00:06:11] «وماشن» — المحتمل سياقياً: «وماشٍ».
+5. [00:08:13] سبق لسان «لا أسماء الأفعال» — السياق واضح أنه يقصد «لا أسماء الفاعلين» كما في [00:05:20]–[00:07:09].
+6. [00:10:17] «يعني بلا لفظ آخر» — المحتمل سياقياً: «أو بلفظ آخر».
+7. [00:11:04] و[00:11:07] «الماء» — المحتمل سياقياً: «الـ ما» / «ما».
+8. [00:11:44] و[00:11:45] و[00:12:00] «محتملاً / محتمل» — المحتمل سياقياً: «ما احتمل».
+9. [00:13:06] و[00:13:09] «فليسم» — المحتمل سياقياً: «في الاسم».
+10. [00:14:40] و[00:20:46] «المناطق» — المحتمل سياقياً: «المناطقة».
+11. [00:17:51] «بلا شكل أنها» — المحتمل سياقياً: «بلا شك لأنه».
+12. [00:20:17] «مدوله» — المحتمل سياقياً: «مدلوله».
+13. [00:27:55] «فلا في كلا الحالتين من القرينة» — المحتمل سياقياً: «فلا بد في كلا الحالتين من القرينة».
+14. [00:28:36] «أن صحا صححا» — المحتمل سياقياً: «صحّ إطلاق».
+15. [00:28:58] «هارب» — المحتمل سياقياً: «قارب».
+16. [00:30:04] سبق لسان «والتصديق الذي هو إدراك المفرد» — السياق الصحيح «إدراك المركب» كما في [00:25:22].
+17. [00:30:41] «فيستمل على فيستمل» — المحتمل سياقياً: «فيشتمل».
+18. [00:37:42] «لماذا نقول النسبة فقط؟» — المحتمل سياقياً: «ولماذا لا نقول النسبة فقط؟».
+19. [00:41:46]–[00:42:55] اضطراب لفظي في تقديم «المبني للفاعل» ثم استدراكه بالمبني للمجهول؛ حُرر بحسب مراد السياق المتسق مع نقل الدسوقي في [00:47:26].
+20. [00:58:50]–[00:59:58] انقطع الجزء الأول عند «فيجب أن يكون العلم يعني متضمناً...»، واتصل مباشرة بأول الجزء الثاني [00:00:00].
+
+ثانياً — الجزء الثاني (توقيتات محلية من 00:00:00 إلى 00:57:42؛ آخر نص مفرغ [00:57:32]):
+1. [00:00:47] «إذا مريد» — المحتمل سياقياً: «ما نريد» أو «ما قلنا».
+2. [00:01:47–00:02:00] فجوة توقيتية بلا نص بعد قول الشيخ «يقول الشيخ».
+3. [00:03:11] سبق لسان «ألا يقال في تعريف الواجب ما لا يتصور في العقل وجوده» — السياق في تعريف «المستحيل».
+4. [00:11:08] تنحنح/كلمة غير واضحة نصياً قبل «لأن لماذا يعني هذا الكلام لا بد منه».
+5. [00:19:39–00:19:41] فجوة توقيتية قصيرة بلا نص بعد كلمة «تنوع».
+6. [00:20:17] «والظاهر أن الشارع» — المحتمل سياقياً: «الشارح».
+7. [00:27:47] «لا بد أن يتقدمه نفي» — سبق لسان والمحتمل سياقياً: «إثبات».
+8. [00:34:48] «حياكم الله سيدنا» — تعارض نصي خفيف في بداية المداخلة، محذوف مع التحية والمجاملات.
+9. [00:41:36] «لاستحالة في ذلك» — المحتمل سياقياً: «لا استحالة في ذلك».
+10. [00:54:57] ورد اسم السائل في خطاب الشيخ، وحُذف امتثالاً لضابط حذف أسماء السائلين.
+11. [00:56:15] «آسف نشفتها وياك الشباب» — عبارة عامية/موضع مشتبه، محذوف مع المجاملات.
+12. [00:56:38] «في العقل عنه» — المحتمل سياقياً: «في العقل عدمه».
+
+ثالثاً — ملاحظات المراجعة:
+- لم يُتح التحقق السماعي من المواضع المشتبهة أو الفجوات لكون المصدر المتاح نصاً مفرّغاً مسبقاً فقط دون ملف صوتي أو مرئي.
+-->
+<script>
+    // الفهرس التفاعلي
+    function toggleToc() {
+        const panel = document.getElementById('tocPanel');
+        const btn = document.getElementById('btnToc');
+        const isOpen = panel.classList.toggle('open');
+        btn.classList.toggle('active', isOpen);
+        if (isOpen) {
+            document.getElementById('stickyBar').classList.remove('toolbar-hidden');
+        }
+    }
+
+    function closeTocOnSelect() {
+        document.getElementById('tocPanel').classList.remove('open');
+        document.getElementById('btnToc').classList.remove('active');
+    }
+
+    // وضعا القراءة (النهاري والليلي)
+    function applyTheme(theme) {
+        const html = document.documentElement;
+        const btn = document.getElementById('btnTheme');
+        if (theme === 'dark') {
+            html.setAttribute('data-theme', 'dark');
+            if (btn) {
+                btn.textContent = 'الوضع النهاري ☀';
+                btn.classList.add('active');
+            }
+        } else {
+            html.removeAttribute('data-theme');
+            if (btn) {
+                btn.textContent = 'الوضع الليلي ☾';
+                btn.classList.remove('active');
+            }
+        }
+    }
+
+    function toggleTheme() {
+        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        const nextTheme = isDark ? 'light' : 'dark';
+        applyTheme(nextTheme);
+        try { localStorage.setItem('lesson_07_theme', nextTheme); } catch (e) {}
+    }
+
+    // حجم الخط
+    let currentFontSize = 20;
+    function changeFontSize(delta) {
+        currentFontSize = Math.min(28, Math.max(15, currentFontSize + delta));
+        document.documentElement.style.setProperty('--font-size-base', currentFontSize + 'px');
+        try { localStorage.setItem('lesson_07_fontSize', currentFontSize); } catch (e) {}
+    }
+
+    // تباعد الأسطر
+    const lineHeights = [
+        { val: '1.95', label: 'التباعد: معتدل' },
+        { val: '2.15', label: 'التباعد: مريح' },
+        { val: '2.45', label: 'التباعد: واسع' }
+    ];
+    let lhIdx = 1;
+    function applyLineHeight(idx) {
+        lhIdx = idx;
+        document.documentElement.style.setProperty('--line-height-base', lineHeights[lhIdx].val);
+        document.getElementById('btnLineHeight').textContent = lineHeights[lhIdx].label;
+    }
+    function cycleLineHeight() {
+        applyLineHeight((lhIdx + 1) % lineHeights.length);
+        try { localStorage.setItem('lesson_07_lhIdx', lhIdx); } catch (e) {}
+    }
+
+    // عرض عمود القراءة
+    const colWidths = [
+        { val: '44.5rem', label: 'العرض: قياسي' },
+        { val: '54rem', label: 'العرض: عريض' }
+    ];
+    let widthIdx = 1;
+    function applyWidth(idx) {
+        widthIdx = idx;
+        document.documentElement.style.setProperty('--main-max-width', colWidths[widthIdx].val);
+        document.getElementById('btnWidth').textContent = colWidths[widthIdx].label;
+    }
+    function cycleWidth() {
+        applyWidth((widthIdx + 1) % colWidths.length);
+        try { localStorage.setItem('lesson_07_widthIdx', widthIdx); } catch (e) {}
+    }
+
+    // تتبّع الموضع الحالي + الإخفاء التلقائي لشريط الأدوات + حفظ موضع القراءة
+    const stickyBar = document.getElementById('stickyBar');
+    const tocPanel = document.getElementById('tocPanel');
+    const sections = Array.from(document.querySelectorAll('[data-section]'));
+    const tocLinks = Array.from(document.querySelectorAll('.toc-tree a'));
+    const currentLocationLabel = document.getElementById('currentLocationLabel');
+    const mainBlocks = Array.from(document.querySelectorAll('#mainContent section > p, #mainContent section > h3, #mainContent section > .section-head-wrap, #mainContent section > blockquote, #mainContent section > .callout, #mainContent section > .logic-proof, #mainContent section > .logic-tree, #mainContent section > .dialectic-flow, #mainContent section > .qa-box, #mainContent section > .summary-block, #mainContent section > details.quiz-item'));
+
+    let saveTimer = null;
+    let lastScrollY = Math.max(0, window.scrollY || document.documentElement.scrollTop || 0);
+
+    function updateReadingState() {
+        const winScroll = Math.max(0, window.scrollY || document.documentElement.scrollTop || document.body.scrollTop || 0);
+        const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+        document.getElementById('progressBar').style.width = scrolled + '%';
+
+        const isTocOpen = tocPanel.classList.contains('open');
+        if (winScroll <= 120 || isTocOpen) {
+            stickyBar.classList.remove('toolbar-hidden');
+        } else if (winScroll > lastScrollY + 8 && winScroll > 150) {
+            stickyBar.classList.add('toolbar-hidden');
+        } else if (winScroll < lastScrollY - 5) {
+            stickyBar.classList.remove('toolbar-hidden');
+        }
+        lastScrollY = winScroll;
+
+        let activeSec = null;
+        const threshold = 135;
+        for (const sec of sections) {
+            if (sec.offsetParent === null) continue;
+            const rect = sec.getBoundingClientRect();
+            if (rect.top <= threshold) {
+                activeSec = sec;
+            }
+        }
+
+        const label = activeSec ? activeSec.getAttribute('data-section') : 'مُستهلّ الدرس';
+        currentLocationLabel.textContent = label;
+
+        tocLinks.forEach(a => {
+            const hrefId = a.getAttribute('href').slice(1);
+            a.classList.toggle('active-toc', activeSec && activeSec.id === hrefId);
+        });
+
+        clearTimeout(saveTimer);
+        saveTimer = setTimeout(() => {
+            if (winScroll < 160) return;
+            let topIdx = mainBlocks.length - 1;
+            for (let i = 0; i < mainBlocks.length; i++) {
+                if (mainBlocks[i].offsetParent === null) continue;
+                if (mainBlocks[i].getBoundingClientRect().top >= 85) {
+                    topIdx = i;
+                    break;
+                }
+            }
+            if (topIdx > 1) {
+                try {
+                    localStorage.setItem('lesson_07_bookmark', JSON.stringify({ idx: topIdx, label: label }));
+                } catch (e) {}
+            }
+        }, 350);
+    }
+
+    window.addEventListener('scroll', updateReadingState, { passive: true });
+
+    let savedBookmark = null;
+    function resumeReading() {
+        if (savedBookmark && mainBlocks[savedBookmark.idx]) {
+            const el = mainBlocks[savedBookmark.idx];
+            const y = el.getBoundingClientRect().top + window.scrollY - 115;
+            window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+        }
+        dismissResume();
+    }
+    function dismissResume() {
+        document.getElementById('resumeBanner').classList.remove('show');
+    }
+
+    // فتح أسئلة المراجعة تلقائياً عند الطباعة
+    let printQuizStates = null;
+    window.addEventListener('beforeprint', () => {
+        if (printQuizStates !== null) return;
+        printQuizStates = Array.from(document.querySelectorAll('details.quiz-item'), el => [el, el.open]);
+        printQuizStates.forEach(([el]) => { el.open = true; });
+    });
+    window.addEventListener('afterprint', () => {
+        if (printQuizStates === null) return;
+        printQuizStates.forEach(([el, wasOpen]) => { el.open = wasOpen; });
+        printQuizStates = null;
+    });
+
+    // استعادة التفضيلات وموضع القراءة عند التحميل
+    (function initPreferences() {
+        try {
+            const savedTheme = localStorage.getItem('lesson_07_theme');
+            applyTheme(savedTheme === 'dark' ? 'dark' : 'light');
+            const savedSize = parseInt(localStorage.getItem('lesson_07_fontSize'), 10);
+            if (savedSize >= 15 && savedSize <= 28) {
+                currentFontSize = savedSize;
+                document.documentElement.style.setProperty('--font-size-base', currentFontSize + 'px');
+            }
+            const savedLh = parseInt(localStorage.getItem('lesson_07_lhIdx'), 10);
+            if (savedLh >= 0 && savedLh < lineHeights.length) {
+                applyLineHeight(savedLh);
+            }
+            const savedW = parseInt(localStorage.getItem('lesson_07_widthIdx'), 10);
+            if (savedW >= 0 && savedW < colWidths.length) {
+                applyWidth(savedW);
+            }
+            const rawBm = localStorage.getItem('lesson_07_bookmark');
+            if (rawBm) {
+                const parsed = JSON.parse(rawBm);
+                if (parsed && parsed.idx > 2 && mainBlocks[parsed.idx]) {
+                    savedBookmark = parsed;
+                    document.getElementById('resumeLabel').textContent = parsed.label || 'موضع سابق';
+                    document.getElementById('resumeBanner').classList.add('show');
+                }
+            }
+        } catch (e) {}
+        updateReadingState();
+    })();
+</script>
+</body>
+</html>
+```
+
+نسبة تفريغ الملف من كلمات النص الأصلي: 76.5٪ (تقديري) — مع الإشارة إلى أن المصدر (`07.txt`) يتألف من تفريغ نصي مسبق بجزأين متتاليين (توقيتات الجزء الثاني محلية تبدأ من `00:00:00`) ويحتوي على فجوتين توقيتيتين قصيرتين ومواضع مشتبهة نصياً تعذر التحقق السماعي منها لغياب الملف الصوتي، وقد وُثّقت جميعها وتوقيتاتها في تعليق HTML المخفي في آخر الملف.
